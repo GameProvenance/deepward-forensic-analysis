@@ -1,0 +1,313 @@
+{
+  "exact_stats": {
+    "bank_sha256": {
+      "shared_groups": 310,
+      "itch_records_with_match": 316,
+      "steam_records_with_match": 316,
+      "steam_labelled_records_with_match": 0
+    },
+    "encoded_frames_sha256": {
+      "shared_groups": 309,
+      "itch_records_with_match": 316,
+      "steam_records_with_match": 316,
+      "steam_labelled_records_with_match": 0
+    },
+    "pcm_s16le_sha256": {
+      "shared_groups": 309,
+      "itch_records_with_match": 316,
+      "steam_records_with_match": 316,
+      "steam_labelled_records_with_match": 0
+    },
+    "unity_name": {
+      "shared_groups": 382,
+      "itch_records_with_match": 393,
+      "steam_records_with_match": 393,
+      "steam_labelled_records_with_match": 0
+    }
+  },
+  "strongest_per_asset_state": {
+    "itch": {
+      "identical_bank": 316,
+      "probable_reencoding": 66,
+      "no_exact_or_same_name_match": 13,
+      "same_name_similar_waveform": 8,
+      "same_name_different_or_unresolved_audio": 3
+    },
+    "steam": {
+      "identical_bank": 316,
+      "probable_reencoding": 66,
+      "no_exact_or_same_name_match": 49,
+      "same_name_similar_waveform": 8,
+      "same_name_different_or_unresolved_audio": 3
+    }
+  },
+  "names_absent_in_other_build": {
+    "itch": [
+      [
+        "resources.assets:1017",
+        "STEPS Wood, Creaky, Run 03"
+      ],
+      [
+        "resources.assets:1041",
+        "STEPS Wood, Creaky, Run 02"
+      ],
+      [
+        "resources.assets:1050",
+        "STEPS Wood, Creaky, Run 04"
+      ],
+      [
+        "resources.assets:1067",
+        "Heavy_Footstep_Wood_Creaky_walk_16"
+      ],
+      [
+        "resources.assets:1124",
+        "STEPS Wood, Creaky, Run 01"
+      ],
+      [
+        "resources.assets:1222",
+        "Heavy_Footstep_Wood_Creaky_walk_30"
+      ],
+      [
+        "resources.assets:1237",
+        "HeavyFootStep"
+      ],
+      [
+        "resources.assets:1255",
+        "Heavy_Footstep_Wood_Creaky_walk_07"
+      ],
+      [
+        "resources.assets:1276",
+        "STEPS Wood, Creaky, Run 24"
+      ],
+      [
+        "resources.assets:1283",
+        "Heavy_Footstep_Wood_Creaky_walk_05"
+      ],
+      [
+        "resources.assets:1303",
+        "STEPS Wood, Creaky, Run 21"
+      ],
+      [
+        "resources.assets:1335",
+        "STEPS Wood, Creaky, Run 22"
+      ],
+      [
+        "resources.assets:1353",
+        "STEPS Wood, Creaky, Run 23"
+      ]
+    ],
+    "steam": [
+      [
+        "resources.assets:1283",
+        "monster_angry_05_eleven_labs"
+      ],
+      [
+        "resources.assets:1284",
+        "monster_injury_01_eleven_labs"
+      ],
+      [
+        "resources.assets:1286",
+        "Short_zombie_dying_1_ElvenLabs"
+      ],
+      [
+        "resources.assets:1293",
+        "gun_shotgun_pickup_01"
+      ],
+      [
+        "resources.assets:1308",
+        "Shotgun Draw"
+      ],
+      [
+        "resources.assets:1322",
+        "monster_injury_03_eleven_labs"
+      ],
+      [
+        "resources.assets:1338",
+        "Short_zombie_dying_3_ElvenLabs"
+      ],
+      [
+        "resources.assets:1344",
+        "magic_flame_of_light_03"
+      ],
+      [
+        "resources.assets:1359",
+        "monster_angry_07_eleven_labs"
+      ],
+      [
+        "resources.assets:1384",
+        "monster_claw_woosh_eleven_labs"
+      ],
+      [
+        "resources.assets:1386",
+        "CinmaticWoosh_reversed_customized_Elevenlabs"
+      ],
+      [
+        "resources.assets:1391",
+        "monster_death_03_eleven_labs"
+      ],
+      [
+        "resources.assets:1398",
+        "Short_zombie_dying_4_ElvenLabs"
+      ],
+      [
+        "resources.assets:1399",
+        "Short_zombie_dying_2_ElvenLabs"
+      ],
+      [
+        "resources.assets:1432",
+        "footstep_wood_very_loud_3_Elevenlabs"
+      ],
+      [
+        "resources.assets:1440",
+        "Shotgun Holster"
+      ],
+      [
+        "resources.assets:1453",
+        "Shotgun_PumpEnd 01"
+      ],
+      [
+        "resources.assets:1470",
+        "monster_injury_00_eleven_labs"
+      ],
+      [
+        "resources.assets:1483",
+        "monster_angry_06_eleven_labs"
+      ],
+      [
+        "resources.assets:1501",
+        "footstep_wood_very_loud_3_1_Elevenlabs"
+      ],
+      [
+        "resources.assets:1505",
+        "monster_claw_hit_00_eleven_labs"
+      ],
+      [
+        "resources.assets:1512",
+        "monster_claw_woosh_02_eleven_labs"
+      ],
+      [
+        "resources.assets:1522",
+        "Gun_LoadCartridge 01"
+      ],
+      [
+        "resources.assets:1525",
+        "monster_angry_04_eleven_labs"
+      ],
+      [
+        "resources.assets:1528",
+        "monster_claw_woosh_01_eleven_labs"
+      ],
+      [
+        "resources.assets:1529",
+        "Shotgun1_Shoot 02"
+      ],
+      [
+        "resources.assets:1533",
+        "Shotgun_PumpStart 01"
+      ],
+      [
+        "resources.assets:1537",
+        "Powerful_Zombie_Scream_4_ElevenLabs"
+      ],
+      [
+        "resources.assets:1542",
+        "Back_v1_Elevenlabs"
+      ],
+      [
+        "resources.assets:1544",
+        "monster_death_02_eleven_labs"
+      ],
+      [
+        "resources.assets:1564",
+        "EXPLOSION_Medium_Blast_Scatter_Debris_stereo"
+      ],
+      [
+        "resources.assets:1570",
+        "Powerful_Zombie_Scream_ElevenLabs"
+      ],
+      [
+        "resources.assets:1589",
+        "Shotgun1_Shoot 01"
+      ],
+      [
+        "resources.assets:1593",
+        "CinematicSlowingWoosh_Elevenlabs"
+      ],
+      [
+        "resources.assets:1596",
+        "monster_footstep_00_eleven_labs"
+      ],
+      [
+        "resources.assets:1605",
+        "Shotgun1_ShootTail 01"
+      ],
+      [
+        "resources.assets:1643",
+        "stomp4"
+      ],
+      [
+        "resources.assets:1648",
+        "Powerful_Zombie_Scream_2_ElevenLabs"
+      ],
+      [
+        "resources.assets:1654",
+        "Powerful_Zombie_Scream_3_ElevenLabs"
+      ],
+      [
+        "sharedassets3.assets:31",
+        "deep_ui_notification_ElevenLabs"
+      ],
+      [
+        "sharedassets4.assets:952",
+        "Hit_Wood 03"
+      ],
+      [
+        "sharedassets4.assets:954",
+        "electric_sparks_lightning_out"
+      ],
+      [
+        "sharedassets4.assets:958",
+        "WOOD_PLANK1"
+      ],
+      [
+        "sharedassets4.assets:960",
+        "Wood Light 6"
+      ],
+      [
+        "sharedassets4.assets:978",
+        "WOOD_PLANK3"
+      ],
+      [
+        "sharedassets4.assets:982",
+        "Hit_Wood 04"
+      ],
+      [
+        "sharedassets4.assets:983",
+        "WOOD_PLANK2"
+      ],
+      [
+        "sharedassets4.assets:989",
+        "Hit_Wood 05"
+      ],
+      [
+        "sharedassets7.assets:302",
+        "dripping-water-in-cave-114694"
+      ]
+    ]
+  },
+  "explicit_label_comparisons": {
+    "steam_labels": 28,
+    "exact_name": 0,
+    "exact_bank": 0,
+    "exact_decoded": 0,
+    "baseline_waveform_context_weighted_max": 0.520237,
+    "baseline_waveform_pairs_abs_r_85_overlap_85": 0,
+    "speed_waveform_pairs_abs_r_85_overlap_both_85": 0
+  },
+  "matrix_pairs": 179452,
+  "matrix_control_pairs": 336,
+  "waveform_nonexact_flagged_pairs": 175,
+  "pairs_with_bank_pcm_or_name": 423,
+  "exact_bank_pairs_across_different_names": 0,
+  "exact_pcm_pairs_across_different_names": 2
+}

@@ -1,0 +1,17 @@
+# Keep game copies and derived media outside the publication tree.
+.local/
+work/
+scratch/
+__pycache__/
+.DS_Store
+*.acfs
+*.dll
+*.exe
+*.fsb
+*.wav
+*.s16
+*.m4v
+*.mp4
+*.pdb
+*.pyc
+*.zip

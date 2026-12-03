@@ -1,0 +1,42 @@
+{
+  "all_clips": 442,
+  "labelled_clips": 28,
+  "name_classification": {
+    "no_match": 403,
+    "related_family_name": 11,
+    "labelled": 28
+  },
+  "labelled_suffixes": {
+    "_eleven_labs": 14,
+    "_ElvenLabs": 4,
+    "_Elevenlabs": 5,
+    "_ElevenLabs": 5
+  },
+  "bank_codecs": {
+    "Vorbis": 169,
+    "PCM16LE": 223,
+    "IMA ADPCM": 50
+  },
+  "bank_name_table_counts": {
+    "0": 442
+  },
+  "duplicate_full_bank_groups": [
+    [
+      "resources.assets:1312:[320001] Joseph",
+      "resources.assets:1337:[320001] Joseph",
+      "resources.assets:1361:[320001] Joseph"
+    ],
+    [
+      "resources.assets:1430:[320008] Baron",
+      "resources.assets:1436:[320008] Baron",
+      "resources.assets:1498:[320008] Baron"
+    ],
+    [
+      "resources.assets:1442:[320020] Joseph",
+      "resources.assets:1514:[320020] Joseph",
+      "resources.assets:1602:[320020] Joseph"
+    ]
+  ],
+  "duplicate_pcm_sample_groups": [],
+  "payload_marker_candidates": 0
+}

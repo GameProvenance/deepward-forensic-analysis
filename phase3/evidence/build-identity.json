@@ -1,0 +1,136 @@
+{
+  "itch": {
+    "app_info": {
+      "product": "DEEPWARD_Beta",
+      "publisher_field": "omitted in publication projection"
+    },
+    "unity_version": "6000.3.18f1",
+    "unity_version_offset": "0x30",
+    "metadata_header_hex": "af 1b b1 fa 27 00 00 00",
+    "metadata_version": 39,
+    "boot_config": [
+      "gfx-enable-gfx-jobs=1",
+      "gfx-threading-mode=6",
+      "wait-for-native-debugger=0",
+      "hdr-display-enabled=0",
+      "gc-max-time-slice=3",
+      "build-guid=9222e3dd8d524af1aa9f9232bdccbe89"
+    ],
+    "pe_identity": {
+      "DEEPWARD_Beta.exe": {
+        "machine": "0x8664",
+        "pe_optional_header": "0x20b",
+        "timestamp_offset": "0x118",
+        "timestamp_raw": 1781031895,
+        "timestamp_utc": "2026-06-09T19:04:55+00:00",
+        "clr_header": [
+          0,
+          0
+        ]
+      },
+      "GameAssembly.dll": {
+        "machine": "0x8664",
+        "pe_optional_header": "0x20b",
+        "timestamp_offset": "0x138",
+        "timestamp_raw": 1784923197,
+        "timestamp_utc": "2026-07-24T19:59:57+00:00",
+        "clr_header": [
+          0,
+          0
+        ]
+      },
+      "UnityPlayer.dll": {
+        "machine": "0x8664",
+        "pe_optional_header": "0x20b",
+        "timestamp_offset": "0x150",
+        "timestamp_raw": 1781032607,
+        "timestamp_utc": "2026-06-09T19:16:47+00:00",
+        "clr_header": [
+          0,
+          0
+        ]
+      }
+    },
+    "game_assembly_codeview_pdb": {
+      "raw_offset": "0x3a40080",
+      "recorded_path": "<BUILD_PATH>/GameAssembly.pdb"
+    },
+    "readme_sha256": "88c73f8d0737ee450da9117b8fea5186b4c9d435c1528d12f319f844a1c20ef0",
+    "readme_title_at_0x0": "DEEPWARD Beta v0.1.0",
+    "member_dates": {
+      "DEEPWARD_Beta.exe": {
+        "zip_dos_timestamp_with_unspecified_zone": "2026-07-24 22:36:08",
+        "zip_extended_utc_timestamp": "2026-07-24T20:36:09+00:00"
+      },
+      "DEEPWARD_Beta_Data/globalgamemanagers": {
+        "zip_dos_timestamp_with_unspecified_zone": "2026-07-24 22:36:10",
+        "zip_extended_utc_timestamp": "2026-07-24T20:36:10+00:00"
+      },
+      "GameAssembly.dll": {
+        "zip_dos_timestamp_with_unspecified_zone": "2026-07-24 22:37:22",
+        "zip_extended_utc_timestamp": "2026-07-24T20:37:22+00:00"
+      },
+      "README.txt": {
+        "zip_dos_timestamp_with_unspecified_zone": "2026-07-24 22:37:24",
+        "zip_extended_utc_timestamp": "2026-07-24T20:37:24+00:00"
+      }
+    }
+  },
+  "steam": {
+    "app_info": {
+      "product": "DEEPWARD_Demo",
+      "publisher_field": "omitted in publication projection"
+    },
+    "unity_version": "6000.3.25f1",
+    "unity_version_offset": "0x30",
+    "metadata_header_hex": "af 1b b1 fa 27 00 00 00",
+    "metadata_version": 39,
+    "boot_config": [
+      "gfx-enable-gfx-jobs=1",
+      "gfx-threading-mode=6",
+      "wait-for-native-debugger=0",
+      "hdr-display-enabled=0",
+      "gc-max-time-slice=3",
+      "build-guid=c370f89e0efe464a8a422968bbb01d05"
+    ],
+    "pe_identity": {
+      "DEEPWARD_Demo.exe": {
+        "machine": "0x8664",
+        "pe_optional_header": "0x20b",
+        "timestamp_offset": "0x118",
+        "timestamp_raw": 1789222360,
+        "timestamp_utc": "2026-09-12T14:12:40+00:00",
+        "clr_header": [
+          0,
+          0
+        ]
+      },
+      "GameAssembly.dll": {
+        "machine": "0x8664",
+        "pe_optional_header": "0x20b",
+        "timestamp_offset": "0x130",
+        "timestamp_raw": 1792942462,
+        "timestamp_utc": "2026-10-25T15:34:22+00:00",
+        "clr_header": [
+          0,
+          0
+        ]
+      },
+      "UnityPlayer.dll": {
+        "machine": "0x8664",
+        "pe_optional_header": "0x20b",
+        "timestamp_offset": "0x140",
+        "timestamp_raw": 1789223337,
+        "timestamp_utc": "2026-09-12T14:28:57+00:00",
+        "clr_header": [
+          0,
+          0
+        ]
+      }
+    },
+    "game_assembly_codeview_pdb": {
+      "raw_offset": "0x3ae8d54",
+      "recorded_path": "<BUILD_PATH>/GameAssembly.pdb"
+    }
+  }
+}

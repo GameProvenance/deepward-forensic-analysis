@@ -1,0 +1,176 @@
+itch_key	itch_name	steam_key	steam_name	direction	longer_overlap	abs_full_r	signed_window_r	lag_ms	query_window_ms	itch_codec	steam_codec	itch_seconds	steam_seconds	same_name
+resources.assets:1109	Hit_Wood 02	sharedassets4.assets:982	Hit_Wood 04	forward	0.998478	0.995463	0.995997	0	180	PCM16LE	IMA ADPCM	1.502653061	1.504943311	False
+resources.assets:1216	Ghoul Screams 2	resources.assets:1547	Ghoul_Short & Raw 15	forward	0.902907	0.984236	0.987043	72	180	Vorbis	PCM16LE	2.653395833	2.395770833	False
+resources.assets:1247	Ghoul_Short & Raw 15	resources.assets:1509	Ghoul Screams 2	forward	0.902907	0.984236	0.987017	72	180	Vorbis	PCM16LE	2.395770833	2.653395833	False
+sharedassets4.assets:649	Asylum_Deep_Breath_Slam_2	sharedassets4.assets:968	Asylum_Deep_Breath_Slam_1	forward	0.927367	0.974063	0.999718	0	180	Vorbis	IMA ADPCM	9.247708333	9.972000000	False
+resources.assets:1196	Asylum_Gore_Slash_2	sharedassets4.assets:957	Asylum_Deep_Crunch_Hit	forward	0.973427	0.972281	0.988329	0	180	Vorbis	IMA ADPCM	6.183854167	6.352666667	False
+sharedassets4.assets:644	Asylum_Deep_Crunch_Hit	resources.assets:1487	Asylum_Gore_Slash_2	forward	0.973491	0.97215	0.98886	0	180	Vorbis	IMA ADPCM	6.352395833	6.184000000	False
+sharedassets4.assets:653	Asylum_Deep_Breath_Slam_1	sharedassets4.assets:964	Asylum_Deep_Breath_Slam_2	forward	0.927418	0.971447	0.999529	0	180	Vorbis	IMA ADPCM	9.971770833	9.248000000	False
+resources.assets:1065	gun_machinegun_auto_heavy_shot_05	resources.assets:1412	gun_machinegun_auto_heavy_shot_03	forward	0.96842	0.970782	0.975749	6.5	146.5	PCM16LE	PCM16LE	0.200625000	0.195791667	False
+resources.assets:1126	gun_machinegun_auto_heavy_shot_03	resources.assets:1347	gun_machinegun_auto_heavy_shot_05	forward	0.96842	0.970782	0.975749	6.5	146.5	PCM16LE	PCM16LE	0.195791667	0.200625000	False
+resources.assets:1065	gun_machinegun_auto_heavy_shot_05	resources.assets:1530	gun_machinegun_auto_heavy_shot_07	forward	0.95721	0.965326	0.972854	8.5	148.5	PCM16LE	PCM16LE	0.200625000	0.198541667	False
+resources.assets:1233	gun_machinegun_auto_heavy_shot_07	resources.assets:1347	gun_machinegun_auto_heavy_shot_05	forward	0.95721	0.965326	0.972854	8.5	148.5	PCM16LE	PCM16LE	0.198541667	0.200625000	False
+resources.assets:1126	gun_machinegun_auto_heavy_shot_03	resources.assets:1530	gun_machinegun_auto_heavy_shot_07	forward	0.976061	0.964323	0.966446	-2	146.5	PCM16LE	PCM16LE	0.195791667	0.198541667	False
+resources.assets:1233	gun_machinegun_auto_heavy_shot_07	resources.assets:1412	gun_machinegun_auto_heavy_shot_03	forward	0.976061	0.964323	0.966446	-2	146.5	PCM16LE	PCM16LE	0.198541667	0.195791667	False
+resources.assets:1161	gun_machinegun_auto_heavy_shot_08	resources.assets:1530	gun_machinegun_auto_heavy_shot_07	forward	0.95582	0.958305	0.978704	-0.5	142.5	PCM16LE	PCM16LE	0.190270833	0.198541667	False
+resources.assets:1233	gun_machinegun_auto_heavy_shot_07	resources.assets:1449	gun_machinegun_auto_heavy_shot_08	forward	0.95582	0.958305	0.978704	-0.5	142.5	PCM16LE	PCM16LE	0.198541667	0.190270833	False
+sharedassets1.assets:25	gun_machinegun_auto_heavy_shot_00_last_with_tail_01	resources.assets:1347	gun_machinegun_auto_heavy_shot_05	forward	0.099528	0.956525	0.981157	5	150	Vorbis	PCM16LE	2.015770833	0.200625000	False
+resources.assets:1065	gun_machinegun_auto_heavy_shot_05	sharedassets1.assets:388	gun_machinegun_auto_heavy_shot_00_last_with_tail_01	forward	0.099528	0.956221	0.981079	5	150	PCM16LE	PCM16LE	0.200625000	2.015770833	False
+resources.assets:1126	gun_machinegun_auto_heavy_shot_03	resources.assets:1449	gun_machinegun_auto_heavy_shot_08	forward	0.971803	0.953044	0.978558	1.5	142.5	PCM16LE	PCM16LE	0.195791667	0.190270833	False
+resources.assets:1161	gun_machinegun_auto_heavy_shot_08	resources.assets:1412	gun_machinegun_auto_heavy_shot_03	forward	0.971803	0.953044	0.978558	1.5	142.5	PCM16LE	PCM16LE	0.190270833	0.195791667	False
+resources.assets:1065	gun_machinegun_auto_heavy_shot_05	resources.assets:1449	gun_machinegun_auto_heavy_shot_08	forward	0.94839	0.952656	0.978827	8	142.5	PCM16LE	PCM16LE	0.200625000	0.190270833	False
+resources.assets:1161	gun_machinegun_auto_heavy_shot_08	resources.assets:1347	gun_machinegun_auto_heavy_shot_05	forward	0.94839	0.952656	0.978827	8	142.5	PCM16LE	PCM16LE	0.190270833	0.200625000	False
+sharedassets1.assets:25	gun_machinegun_auto_heavy_shot_00_last_with_tail_01	resources.assets:1412	gun_machinegun_auto_heavy_shot_03	forward	0.09713	0.946806	0.972276	11.5	146.5	Vorbis	PCM16LE	2.015770833	0.195791667	False
+resources.assets:1126	gun_machinegun_auto_heavy_shot_03	sharedassets1.assets:388	gun_machinegun_auto_heavy_shot_00_last_with_tail_01	forward	0.09713	0.94648	0.972186	11.5	146.5	PCM16LE	PCM16LE	0.195791667	2.015770833	False
+sharedassets1.assets:25	gun_machinegun_auto_heavy_shot_00_last_with_tail_01	resources.assets:1530	gun_machinegun_auto_heavy_shot_07	forward	0.098494	0.940704	0.969554	13.5	148.5	Vorbis	PCM16LE	2.015770833	0.198541667	False
+resources.assets:1233	gun_machinegun_auto_heavy_shot_07	sharedassets1.assets:388	gun_machinegun_auto_heavy_shot_00_last_with_tail_01	forward	0.098494	0.940305	0.969415	13.5	148.5	PCM16LE	PCM16LE	0.198541667	2.015770833	False
+resources.assets:1059	gun_machinegun_auto_heavy_shot_01	resources.assets:1347	gun_machinegun_auto_heavy_shot_05	forward	0.959928	0.935394	0.95328	2	150	PCM16LE	PCM16LE	0.209000000	0.200625000	False
+resources.assets:1065	gun_machinegun_auto_heavy_shot_05	resources.assets:1340	gun_machinegun_auto_heavy_shot_01	forward	0.959928	0.935394	0.95328	2	150	PCM16LE	PCM16LE	0.200625000	0.209000000	False
+resources.assets:1048	gun_machinegun_auto_heavy_shot_02	resources.assets:1412	gun_machinegun_auto_heavy_shot_03	forward	0.942012	0.932873	0.930381	-0.5	146.5	PCM16LE	PCM16LE	0.207312500	0.195791667	False
+resources.assets:1126	gun_machinegun_auto_heavy_shot_03	resources.assets:1329	gun_machinegun_auto_heavy_shot_02	forward	0.942012	0.932873	0.930381	-0.5	146.5	PCM16LE	PCM16LE	0.195791667	0.207312500	False
+sharedassets1.assets:25	gun_machinegun_auto_heavy_shot_00_last_with_tail_01	resources.assets:1449	gun_machinegun_auto_heavy_shot_08	forward	0.094391	0.928552	0.964066	13	142.5	Vorbis	PCM16LE	2.015770833	0.190270833	False
+resources.assets:1161	gun_machinegun_auto_heavy_shot_08	sharedassets1.assets:388	gun_machinegun_auto_heavy_shot_00_last_with_tail_01	forward	0.094391	0.928373	0.964003	13	142.5	PCM16LE	PCM16LE	0.190270833	2.015770833	False
+resources.assets:1059	gun_machinegun_auto_heavy_shot_01	resources.assets:1530	gun_machinegun_auto_heavy_shot_07	forward	0.94996	0.927918	0.94381	10.5	148.5	PCM16LE	PCM16LE	0.209000000	0.198541667	False
+resources.assets:1233	gun_machinegun_auto_heavy_shot_07	resources.assets:1340	gun_machinegun_auto_heavy_shot_01	forward	0.94996	0.927918	0.94381	10.5	148.5	PCM16LE	PCM16LE	0.198541667	0.209000000	False
+resources.assets:1153	footstep_concrete_run_01	resources.assets:1518	footstep_concrete_run_05	forward	0.776597	0.926336	0.926611	0.5	174	Vorbis	Vorbis	0.232979167	0.300000000	False
+resources.assets:1225	footstep_concrete_run_05	resources.assets:1441	footstep_concrete_run_01	forward	0.776597	0.926336	0.926611	0.5	174	Vorbis	Vorbis	0.300000000	0.232979167	False
+resources.assets:1059	gun_machinegun_auto_heavy_shot_01	resources.assets:1412	gun_machinegun_auto_heavy_shot_03	forward	0.936802	0.925421	0.93115	8	146.5	PCM16LE	PCM16LE	0.209000000	0.195791667	False
+resources.assets:1126	gun_machinegun_auto_heavy_shot_03	resources.assets:1340	gun_machinegun_auto_heavy_shot_01	forward	0.936802	0.925421	0.93115	8	146.5	PCM16LE	PCM16LE	0.195791667	0.209000000	False
+resources.assets:1048	gun_machinegun_auto_heavy_shot_02	resources.assets:1347	gun_machinegun_auto_heavy_shot_05	forward	0.933955	0.924667	0.954572	-7	150	PCM16LE	PCM16LE	0.207312500	0.200625000	False
+resources.assets:1065	gun_machinegun_auto_heavy_shot_05	resources.assets:1329	gun_machinegun_auto_heavy_shot_02	forward	0.933955	0.924667	0.954572	-7	150	PCM16LE	PCM16LE	0.200625000	0.207312500	False
+resources.assets:1166	footstep_concrete_walk_20	resources.assets:1538	footstep_concrete_walk_21	forward	0.84945	0.923236	0.923405	1.5	180	Vorbis	Vorbis	0.302687500	0.356333333	False
+resources.assets:1240	footstep_concrete_walk_21	resources.assets:1455	footstep_concrete_walk_20	forward	0.84945	0.923236	0.923405	1.5	180	Vorbis	Vorbis	0.356333333	0.302687500	False
+resources.assets:1048	gun_machinegun_auto_heavy_shot_02	resources.assets:1530	gun_machinegun_auto_heavy_shot_07	forward	0.957693	0.921856	0.933266	1.5	148.5	PCM16LE	PCM16LE	0.207312500	0.198541667	False
+resources.assets:1233	gun_machinegun_auto_heavy_shot_07	resources.assets:1329	gun_machinegun_auto_heavy_shot_02	forward	0.957693	0.921856	0.933266	1.5	148.5	PCM16LE	PCM16LE	0.198541667	0.207312500	False
+resources.assets:1028	footstep_concrete_run_04	resources.assets:1456	footstep_concrete_run_06	forward	0.864773	0.921778	0.922004	0	180	PCM16LE	PCM16LE	0.285375000	0.330000000	False
+resources.assets:1167	footstep_concrete_run_06	resources.assets:1309	footstep_concrete_run_04	forward	0.864773	0.921778	0.922004	0	180	PCM16LE	PCM16LE	0.330000000	0.285375000	False
+resources.assets:1145	gun_machinegun_auto_heavy_shot_06	resources.assets:1449	gun_machinegun_auto_heavy_shot_08	forward	0.892243	0.91794	0.956029	4.5	142.5	PCM16LE	PCM16LE	0.213250000	0.190270833	False
+resources.assets:1161	gun_machinegun_auto_heavy_shot_08	resources.assets:1431	gun_machinegun_auto_heavy_shot_06	forward	0.892243	0.91794	0.956029	4.5	142.5	PCM16LE	PCM16LE	0.190270833	0.213250000	False
+resources.assets:1048	gun_machinegun_auto_heavy_shot_02	resources.assets:1340	gun_machinegun_auto_heavy_shot_01	forward	0.958383	0.916149	0.928251	9	155	PCM16LE	PCM16LE	0.207312500	0.209000000	False
+resources.assets:1059	gun_machinegun_auto_heavy_shot_01	resources.assets:1329	gun_machinegun_auto_heavy_shot_02	forward	0.958383	0.916149	0.928251	9	155	PCM16LE	PCM16LE	0.209000000	0.207312500	False
+resources.assets:1005	footstep_wood_walk_01	resources.assets:1560	footstep_wood_walk_04	forward	0.961001	0.915305	0.91532	0	175	Vorbis	PCM16LE	0.233583333	0.243062500	False
+resources.assets:1059	gun_machinegun_auto_heavy_shot_01	resources.assets:1387	gun_machinegun_auto_heavy_shot_04	forward	0.949063	0.915094	0.924787	8.5	148.5	PCM16LE	PCM16LE	0.209000000	0.198354167	False
+resources.assets:1103	gun_machinegun_auto_heavy_shot_04	resources.assets:1340	gun_machinegun_auto_heavy_shot_01	forward	0.949063	0.915094	0.924787	8.5	148.5	PCM16LE	PCM16LE	0.198354167	0.209000000	False
+resources.assets:1261	footstep_wood_walk_04	resources.assets:1282	footstep_wood_walk_01	forward	0.961001	0.914486	0.9145	0	175	Vorbis	PCM16LE	0.243062500	0.233583333	False
+resources.assets:1285	footstep_concrete_walk_16	resources.assets:1616	footstep_concrete_run_21	forward	0.911426	0.913872	0.915483	0.5	180	PCM16LE	Vorbis	0.253604167	0.278250000	False
+resources.assets:1314	footstep_concrete_run_21	resources.assets:1584	footstep_concrete_walk_16	forward	0.911426	0.913872	0.915483	0.5	180	Vorbis	PCM16LE	0.278250000	0.253604167	False
+resources.assets:1086	unsheathe_sword_with_ringout	resources.assets:1595	sword_ringout	forward	0.689952	0.913744	0.990913	740.5	180	Vorbis	PCM16LE	2.404666667	1.659104167	False
+resources.assets:1294	sword_ringout	resources.assets:1368	unsheathe_sword_with_ringout	forward	0.689952	0.913744	0.990913	740.5	180	PCM16LE	Vorbis	1.659104167	2.404666667	False
+sharedassets1.assets:25	gun_machinegun_auto_heavy_shot_00_last_with_tail_01	resources.assets:1329	gun_machinegun_auto_heavy_shot_02	forward	0.102845	0.912837	0.945228	12	155	Vorbis	PCM16LE	2.015770833	0.207312500	False
+resources.assets:1048	gun_machinegun_auto_heavy_shot_02	sharedassets1.assets:388	gun_machinegun_auto_heavy_shot_00_last_with_tail_01	forward	0.102845	0.912389	0.945097	12	155	PCM16LE	PCM16LE	0.207312500	2.015770833	False
+sharedassets1.assets:25	gun_machinegun_auto_heavy_shot_00_last_with_tail_01	resources.assets:1340	gun_machinegun_auto_heavy_shot_01	forward	0.103682	0.909552	0.943225	3	156.5	Vorbis	PCM16LE	2.015770833	0.209000000	False
+resources.assets:1059	gun_machinegun_auto_heavy_shot_01	sharedassets1.assets:388	gun_machinegun_auto_heavy_shot_00_last_with_tail_01	forward	0.103682	0.909038	0.942978	3	156.5	PCM16LE	PCM16LE	0.209000000	2.015770833	False
+resources.assets:1059	gun_machinegun_auto_heavy_shot_01	resources.assets:1449	gun_machinegun_auto_heavy_shot_08	forward	0.910387	0.90675	0.913385	9.5	142.5	PCM16LE	PCM16LE	0.209000000	0.190270833	False
+resources.assets:1161	gun_machinegun_auto_heavy_shot_08	resources.assets:1340	gun_machinegun_auto_heavy_shot_01	forward	0.910387	0.90675	0.913385	9.5	142.5	PCM16LE	PCM16LE	0.190270833	0.209000000	False
+resources.assets:1126	gun_machinegun_auto_heavy_shot_03	resources.assets:1431	gun_machinegun_auto_heavy_shot_06	forward	0.918132	0.900201	0.900525	3	146.5	PCM16LE	PCM16LE	0.195791667	0.213250000	False
+resources.assets:1145	gun_machinegun_auto_heavy_shot_06	resources.assets:1412	gun_machinegun_auto_heavy_shot_03	forward	0.918132	0.900201	0.900525	3	146.5	PCM16LE	PCM16LE	0.213250000	0.195791667	False
+resources.assets:1048	gun_machinegun_auto_heavy_shot_02	resources.assets:1449	gun_machinegun_auto_heavy_shot_08	forward	0.917797	0.896704	0.934453	1	142.5	PCM16LE	PCM16LE	0.207312500	0.190270833	False
+resources.assets:1161	gun_machinegun_auto_heavy_shot_08	resources.assets:1329	gun_machinegun_auto_heavy_shot_02	forward	0.917797	0.896704	0.934453	1	142.5	PCM16LE	PCM16LE	0.190270833	0.207312500	False
+resources.assets:1145	gun_machinegun_auto_heavy_shot_06	resources.assets:1530	gun_machinegun_auto_heavy_shot_07	forward	0.931028	0.892995	0.914997	5.5	148.5	PCM16LE	PCM16LE	0.213250000	0.198541667	False
+resources.assets:1233	gun_machinegun_auto_heavy_shot_07	resources.assets:1431	gun_machinegun_auto_heavy_shot_06	forward	0.931028	0.892995	0.914997	5.5	148.5	PCM16LE	PCM16LE	0.198541667	0.213250000	False
+resources.assets:1153	footstep_concrete_run_01	resources.assets:1557	footstep_concrete_run_03	forward	0.701348	0.89236	0.892605	0	174	Vorbis	Vorbis	0.232979167	0.332187500	False
+resources.assets:1258	footstep_concrete_run_03	resources.assets:1441	footstep_concrete_run_01	forward	0.701348	0.89236	0.892605	0	174	Vorbis	Vorbis	0.332187500	0.232979167	False
+resources.assets:1137	gun_revolver_pistol_shot_01	resources.assets:1429	gun_revolver_pistol_shot_03	forward	0.962006	0.890623	0.897003	-14	180	Vorbis	PCM16LE	2.245375000	2.319500000	False
+resources.assets:1143	gun_revolver_pistol_shot_03	resources.assets:1423	gun_revolver_pistol_shot_01	forward	0.962006	0.890399	0.896775	-14	180	Vorbis	PCM16LE	2.319500000	2.245375000	False
+resources.assets:1065	gun_machinegun_auto_heavy_shot_05	resources.assets:1431	gun_machinegun_auto_heavy_shot_06	forward	0.92672	0.885222	0.920369	-3	150	PCM16LE	PCM16LE	0.200625000	0.213250000	False
+resources.assets:1145	gun_machinegun_auto_heavy_shot_06	resources.assets:1347	gun_machinegun_auto_heavy_shot_05	forward	0.92672	0.885222	0.920369	-3	150	PCM16LE	PCM16LE	0.213250000	0.200625000	False
+resources.assets:1316	footstep_wood_run_01	resources.assets:1421	footstep_wood_walk_03	forward	0.726413	0.881227	-0.88123	75	153.5	Vorbis	PCM16LE	0.275437500	0.205083333	False
+resources.assets:1135	footstep_wood_walk_03	resources.assets:1618	footstep_wood_run_01	forward	0.726413	0.88055	-0.880553	75	153.5	Vorbis	PCM16LE	0.205083333	0.275437500	False
+resources.assets:1048	gun_machinegun_auto_heavy_shot_02	resources.assets:1431	gun_machinegun_auto_heavy_shot_06	forward	0.972157	0.875156	0.876116	4	155	PCM16LE	PCM16LE	0.207312500	0.213250000	False
+resources.assets:1145	gun_machinegun_auto_heavy_shot_06	resources.assets:1329	gun_machinegun_auto_heavy_shot_02	forward	0.972157	0.875156	0.876116	4	155	PCM16LE	PCM16LE	0.213250000	0.207312500	False
+resources.assets:1048	gun_machinegun_auto_heavy_shot_02	resources.assets:1387	gun_machinegun_auto_heavy_shot_04	forward	0.954372	0.869649	0.878164	-0.5	148.5	PCM16LE	PCM16LE	0.207312500	0.198354167	False
+resources.assets:1103	gun_machinegun_auto_heavy_shot_04	resources.assets:1329	gun_machinegun_auto_heavy_shot_02	forward	0.954372	0.869649	0.878164	-0.5	148.5	PCM16LE	PCM16LE	0.198354167	0.207312500	False
+resources.assets:1225	footstep_concrete_run_05	resources.assets:1538	footstep_concrete_walk_21	forward	0.841908	0.868368	0.869963	1	180	Vorbis	Vorbis	0.300000000	0.356333333	False
+resources.assets:1240	footstep_concrete_walk_21	resources.assets:1518	footstep_concrete_run_05	forward	0.841908	0.868368	0.869963	1	180	Vorbis	Vorbis	0.356333333	0.300000000	False
+sharedassets1.assets:25	gun_machinegun_auto_heavy_shot_00_last_with_tail_01	resources.assets:1431	gun_machinegun_auto_heavy_shot_06	forward	0.105791	0.865377	0.886594	8.5	159.5	Vorbis	PCM16LE	2.015770833	0.213250000	False
+resources.assets:1145	gun_machinegun_auto_heavy_shot_06	sharedassets1.assets:388	gun_machinegun_auto_heavy_shot_00_last_with_tail_01	forward	0.105791	0.864977	0.886506	8.5	159.5	PCM16LE	PCM16LE	0.213250000	2.015770833	False
+resources.assets:1065	gun_machinegun_auto_heavy_shot_05	resources.assets:1387	gun_machinegun_auto_heavy_shot_04	forward	0.968708	0.863539	0.865546	6.5	148.5	PCM16LE	PCM16LE	0.200625000	0.198354167	False
+resources.assets:1103	gun_machinegun_auto_heavy_shot_04	resources.assets:1347	gun_machinegun_auto_heavy_shot_05	forward	0.968708	0.863539	0.865546	6.5	148.5	PCM16LE	PCM16LE	0.198354167	0.200625000	False
+resources.assets:1143	gun_revolver_pistol_shot_03	resources.assets:1554	gun_revolver_pistol_shot_02	forward	0.947833	0.862632	0.902454	-1.5	180	Vorbis	PCM16LE	2.319500000	2.200000000	False
+resources.assets:1254	gun_revolver_pistol_shot_02	resources.assets:1429	gun_revolver_pistol_shot_03	forward	0.947833	0.862495	0.902246	-1.5	180	Vorbis	PCM16LE	2.200000000	2.319500000	False
+resources.assets:1013	footstep_concrete_run_18	resources.assets:1456	footstep_concrete_run_06	forward	0.859975	0.861273	0.86219	0	180	Vorbis	PCM16LE	0.283791667	0.330000000	False
+resources.assets:1167	footstep_concrete_run_06	resources.assets:1294	footstep_concrete_run_18	forward	0.859975	0.861273	0.86219	0	180	PCM16LE	Vorbis	0.330000000	0.283791667	False
+resources.assets:1103	gun_machinegun_auto_heavy_shot_04	resources.assets:1412	gun_machinegun_auto_heavy_shot_03	forward	0.987081	0.860771	0.868042	0	146.5	PCM16LE	PCM16LE	0.198354167	0.195791667	False
+resources.assets:1126	gun_machinegun_auto_heavy_shot_03	resources.assets:1387	gun_machinegun_auto_heavy_shot_04	forward	0.987081	0.860771	0.868042	0	146.5	PCM16LE	PCM16LE	0.195791667	0.198354167	False
+sharedassets1.assets:25	gun_machinegun_auto_heavy_shot_00_last_with_tail_01	resources.assets:1387	gun_machinegun_auto_heavy_shot_04	forward	0.098401	0.855578	0.871554	11.5	148.5	Vorbis	PCM16LE	2.015770833	0.198354167	False
+resources.assets:1103	gun_machinegun_auto_heavy_shot_04	sharedassets1.assets:388	gun_machinegun_auto_heavy_shot_00_last_with_tail_01	forward	0.098401	0.855155	0.87131	11.5	148.5	PCM16LE	PCM16LE	0.198354167	2.015770833	False
+resources.assets:1103	gun_machinegun_auto_heavy_shot_04	resources.assets:1530	gun_machinegun_auto_heavy_shot_07	forward	0.988964	0.853244	0.852441	-2	148.5	PCM16LE	PCM16LE	0.198354167	0.198541667	False
+resources.assets:1233	gun_machinegun_auto_heavy_shot_07	resources.assets:1387	gun_machinegun_auto_heavy_shot_04	forward	0.988964	0.853244	0.852441	-2	148.5	PCM16LE	PCM16LE	0.198541667	0.198354167	False
+resources.assets:1135	footstep_wood_walk_03	resources.assets:1545	[320012] Joseph	reverse	0.05269	0.850449	0.876559	1048.5	153.5	Vorbis	Vorbis	0.205083333	3.892244898	False
+resources.assets:1245	[320012] Joseph	resources.assets:1421	footstep_wood_walk_03	reverse	0.05269	0.850038	0.876183	1048.5	153.5	Vorbis	PCM16LE	3.892244898	0.205083333	False
+resources.assets:1178	[320208] Baron	resources.assets:1478	[320208] Baron	forward	0.8625	1.0	1	0	180	Vorbis	Vorbis	2.089795918	1.802448980	True
+resources.assets:1188	[320208] Baron	resources.assets:1467	[320208] Baron	forward	0.8625	1.0	1	0	180	Vorbis	Vorbis	1.802448980	2.089795918	True
+resources.assets:1005	footstep_wood_walk_01	resources.assets:1282	footstep_wood_walk_01	forward	1.0	0.999995	0.999995	0	175	Vorbis	PCM16LE	0.233583333	0.233583333	True
+resources.assets:1135	footstep_wood_walk_03	resources.assets:1421	footstep_wood_walk_03	forward	1.0	0.999994	0.999994	0	153.5	Vorbis	PCM16LE	0.205083333	0.205083333	True
+resources.assets:1262	footstep_wood_walk_02	resources.assets:1561	footstep_wood_walk_02	forward	1.0	0.999993	0.999993	0	180	Vorbis	PCM16LE	0.277958333	0.277958333	True
+resources.assets:1091	Fire bolt 2	resources.assets:1373	Fire bolt 2	forward	1.0	0.999992	0.999994	0	180	Vorbis	PCM16LE	2.769229025	2.769229025	True
+resources.assets:1129	Fire bolt 3	resources.assets:1415	Fire bolt 3	forward	1.0	0.999992	0.999992	0	180	Vorbis	PCM16LE	2.769229025	2.769229025	True
+resources.assets:1332	Fire bolt 1	resources.assets:1634	Fire bolt 1	forward	1.0	0.999992	0.999993	0	180	Vorbis	PCM16LE	2.769229025	2.769229025	True
+resources.assets:1055	footstep_wood_run_03	resources.assets:1335	footstep_wood_run_03	forward	1.0	0.999991	0.999991	0	151	Vorbis	PCM16LE	0.201979167	0.201979167	True
+resources.assets:1244	footstep_wood_run_02	resources.assets:1543	footstep_wood_run_02	forward	1.0	0.999991	0.999991	0	158	Vorbis	PCM16LE	0.211166667	0.211166667	True
+resources.assets:1261	footstep_wood_walk_04	resources.assets:1560	footstep_wood_walk_04	forward	1.0	0.999991	0.99999	0	180	Vorbis	PCM16LE	0.243062500	0.243062500	True
+resources.assets:1301	Fire bolt 15	resources.assets:1603	Fire bolt 15	forward	1.0	0.99999	0.999993	0	180	Vorbis	PCM16LE	2.769229025	2.769229025	True
+sharedassets1.assets:25	gun_machinegun_auto_heavy_shot_00_last_with_tail_01	sharedassets1.assets:388	gun_machinegun_auto_heavy_shot_00_last_with_tail_01	forward	1.0	0.99999	0.999995	0	180	Vorbis	PCM16LE	2.015770833	2.015770833	True
+resources.assets:1254	gun_revolver_pistol_shot_02	resources.assets:1554	gun_revolver_pistol_shot_02	forward	1.0	0.999988	0.999991	0	180	Vorbis	PCM16LE	2.200000000	2.200000000	True
+resources.assets:1143	gun_revolver_pistol_shot_03	resources.assets:1429	gun_revolver_pistol_shot_03	forward	1.0	0.999987	0.999992	0	180	Vorbis	PCM16LE	2.319500000	2.319500000	True
+resources.assets:1184	Zombie_4 - Growl	resources.assets:1474	Zombie_4 - Growl	forward	1.0	0.999984	0.99999	0	180	Vorbis	PCM16LE	2.690083333	2.690083333	True
+resources.assets:1081	gun_revolver_pistol_shot_04	resources.assets:1363	gun_revolver_pistol_shot_04	forward	1.0	0.999982	0.999992	0	180	Vorbis	PCM16LE	2.200000000	2.200000000	True
+resources.assets:1137	gun_revolver_pistol_shot_01	resources.assets:1423	gun_revolver_pistol_shot_01	forward	1.0	0.999977	0.999985	0	180	Vorbis	PCM16LE	2.245375000	2.245375000	True
+resources.assets:1316	footstep_wood_run_01	resources.assets:1618	footstep_wood_run_01	forward	1.0	0.999967	0.999967	0	180	Vorbis	PCM16LE	0.275437500	0.275437500	True
+resources.assets:1203	gun_machinegun_auto_heavy_shot_00_tail_only_01	resources.assets:1494	gun_machinegun_auto_heavy_shot_00_tail_only_01	forward	1.0	0.999964	0.999982	0	180	Vorbis	PCM16LE	2.015458333	2.015458333	True
+resources.assets:1196	Asylum_Gore_Slash_2	resources.assets:1487	Asylum_Gore_Slash_2	forward	0.999976	0.999963	0.999969	0	180	Vorbis	IMA ADPCM	6.183854167	6.184000000	True
+resources.assets:1216	Ghoul Screams 2	resources.assets:1509	Ghoul Screams 2	forward	1.0	0.999963	0.999964	0	180	Vorbis	PCM16LE	2.653395833	2.653395833	True
+resources.assets:1051	Alien Hit_01	resources.assets:1331	Alien Hit_01	forward	1.0	0.999942	0.999976	0	180	Vorbis	PCM16LE	4.038458050	4.038458050	True
+resources.assets:1247	Ghoul_Short & Raw 15	resources.assets:1547	Ghoul_Short & Raw 15	forward	1.0	0.999942	0.999972	0	180	Vorbis	PCM16LE	2.395770833	2.395770833	True
+resources.assets:1323	Zombie_3 - Growl	resources.assets:1625	Zombie_3 - Growl	forward	1.0	0.999941	0.999984	0	180	Vorbis	PCM16LE	2.388937500	2.388937500	True
+sharedassets4.assets:644	Asylum_Deep_Crunch_Hit	sharedassets4.assets:957	Asylum_Deep_Crunch_Hit	forward	0.999957	0.99994	0.999954	0	180	Vorbis	IMA ADPCM	6.352395833	6.352666667	True
+resources.assets:1111	Ghoul Long Scream 1	resources.assets:1396	Ghoul Long Scream 1	forward	1.0	0.999939	0.999977	0	180	Vorbis	PCM16LE	2.140479167	2.140479167	True
+resources.assets:1308	Zombie_6	resources.assets:1610	Zombie_6	forward	1.0	0.999929	0.999976	0	180	Vorbis	PCM16LE	1.844833333	1.844833333	True
+resources.assets:1355	Zombie_22 - Growl	resources.assets:1658	Zombie_22 - Growl	forward	1.0	0.999929	0.999938	0	180	Vorbis	PCM16LE	2.362750000	2.362750000	True
+resources.assets:1211	Alien Attack_03	resources.assets:1503	Alien Attack_03	forward	1.0	0.999923	0.999946	0	180	Vorbis	PCM16LE	5.653854875	5.653854875	True
+resources.assets:1016	Torch Swing 6	resources.assets:1297	Torch Swing 6	forward	1.0	0.999868	0.999915	0	180	Vorbis	PCM16LE	2.145396825	2.145396825	True
+resources.assets:1155	Male running loop (Brething) 3	resources.assets:1443	Male running loop (Brething) 3	forward	1.0	0.999851	0.99992	0	180	Vorbis	PCM16LE	3.250680272	3.250680272	True
+resources.assets:1224	M134 Rotate [LOOP]	resources.assets:1517	M134 Rotate [LOOP]	forward	1.0	0.999847	0.999883	0	180	Vorbis	PCM16LE	8.810583333	8.810583333	True
+resources.assets:1336	Alien Aggro_01	resources.assets:1637	Alien Aggro_01	forward	1.0	0.999845	0.99998	0	180	Vorbis	PCM16LE	2.855759637	2.855759637	True
+resources.assets:1140	Alien Growl_04	resources.assets:1426	Alien Growl_04	forward	1.0	0.999818	0.999809	0	180	Vorbis	PCM16LE	2.740385488	2.740385488	True
+resources.assets:1179	Alien Die!	resources.assets:1468	Alien Die!	forward	1.0	0.999813	0.999779	0	180	Vorbis	PCM16LE	2.711541950	2.711541950	True
+resources.assets:1351	Male running loop (Brething) 1	resources.assets:1655	Male running loop (Brething) 1	forward	1.0	0.999791	0.999802	0	180	Vorbis	PCM16LE	5.824013605	5.824013605	True
+sharedassets4.assets:660	Hit_Wood 06	sharedassets4.assets:975	Hit_Wood 06	forward	0.999939	0.999754	0.999873	0	180	PCM16LE	IMA ADPCM	1.494693878	1.494784580	True
+resources.assets:1200	Alien Attack_02	resources.assets:1491	Alien Attack_02	forward	1.0	0.999739	0.999754	0	180	Vorbis	PCM16LE	5.653854875	5.653854875	True
+resources.assets:1162	Alien Death_01	resources.assets:1450	Alien Death_01	forward	1.0	0.999733	0.999679	0	180	Vorbis	PCM16LE	4.240385488	4.240385488	True
+resources.assets:1090	Alien Death_02	resources.assets:1372	Alien Death_02	forward	1.0	0.999731	0.999741	0	180	Vorbis	PCM16LE	4.240385488	4.240385488	True
+resources.assets:1242	Alien Death_04	resources.assets:1540	Alien Death_04	forward	1.0	0.999726	0.999782	0	180	Vorbis	PCM16LE	5.653854875	5.653854875	True
+resources.assets:1284	Alien Attack_01	resources.assets:1583	Alien Attack_01	forward	1.0	0.999723	0.999761	0	180	Vorbis	PCM16LE	4.240385488	4.240385488	True
+sharedassets4.assets:665	Asylum_Zombie_Gasp_Hit	sharedassets4.assets:981	Asylum_Zombie_Gasp_Hit	forward	0.999946	0.999677	0.999866	0	180	Vorbis	IMA ADPCM	5.061062500	5.061333333	True
+sharedassets6.assets:355	Dark Empty LOOP	sharedassets6.assets:385	Dark Empty LOOP	forward	1.0	0.999672	0.999884	0	180	Vorbis	IMA ADPCM	3.720997732	3.720997732	True
+resources.assets:1346	Hit_Wood 01	resources.assets:1649	Hit_Wood 01	forward	0.999759	0.999528	0.999569	0	180	PCM16LE	IMA ADPCM	1.503129252	1.503492063	True
+resources.assets:1164	FireExplosion4	resources.assets:1452	FireExplosion4	forward	0.999929	0.999454	0.99967	0	180	Vorbis	IMA ADPCM	2.571428571	2.571609977	True
+resources.assets:1218	FIRE_Campfire_Active_Smooth_01_loop_mono	resources.assets:1511	FIRE_Campfire_Active_Smooth_01_loop_mono	forward	1.0	0.999115	0.998676	0	180	Vorbis	PCM16LE	5.981315193	5.981315193	True
+sharedassets4.assets:651	Asylum_Enemy_In_the_Dark_Hit	sharedassets4.assets:966	Asylum_Enemy_In_the_Dark_Hit	forward	0.999984	0.999096	0.999926	0	180	Vorbis	IMA ADPCM	9.156520833	9.156666667	True
+sharedassets4.assets:666	Asylum_Horror_Cinematic_Whoosh_2	sharedassets4.assets:984	Asylum_Horror_Cinematic_Whoosh_2	forward	0.99998	0.998901	0.998726	0	180	Vorbis	IMA ADPCM	7.159854167	7.160000000	True
+sharedassets4.assets:654	Asylum_Deep_Door_Slam	sharedassets4.assets:969	Asylum_Deep_Door_Slam	forward	0.999891	0.998335	0.999594	0	180	Vorbis	IMA ADPCM	3.998229167	3.998666667	True
+resources.assets:1109	Hit_Wood 02	resources.assets:1394	Hit_Wood 02	forward	0.999442	0.998174	0.998419	0	180	PCM16LE	IMA ADPCM	1.502653061	1.503492063	True
+resources.assets:1099	voice_female_a_breath_run_loop	resources.assets:1381	voice_female_a_breath_run_loop	forward	1.0	0.996551	0.996701	0	180	Vorbis	PCM16LE	5.699270833	5.699270833	True
+sharedassets4.assets:642	Asylum_Dense_Harp_Hit	sharedassets4.assets:955	Asylum_Dense_Harp_Hit	forward	0.999947	0.996375	0.999709	0	180	Vorbis	IMA ADPCM	5.115062500	5.115333333	True
+resources.assets:1213	Asylum_Gore_Slash	resources.assets:1506	Asylum_Gore_Slash	forward	0.999881	0.994953	0.997299	0	180	Vorbis	IMA ADPCM	3.143625000	3.144000000	True
+resources.assets:1280	fear_confuse_horror_spell_02	resources.assets:1580	fear_confuse_horror_spell_02	forward	0.999823	0.994254	0.995658	0	180	Vorbis	IMA ADPCM	3.760666667	3.761333333	True
+resources.assets:1238	PortalIn	resources.assets:1535	PortalIn	forward	0.999791	0.993587	0.997966	0	180	Vorbis	IMA ADPCM	3.441281250	3.442000000	True
+sharedassets4.assets:667	Ayslum_Double_Edged_Woosh	sharedassets4.assets:985	Ayslum_Double_Edged_Woosh	forward	0.999899	0.993508	0.992227	0	180	Vorbis	IMA ADPCM	5.980062500	5.980666667	True
+sharedassets4.assets:659	Asylum_Echo_Anvil_Hit	sharedassets4.assets:974	Asylum_Echo_Anvil_Hit	forward	0.99991	0.992459	0.99415	0	180	Vorbis	IMA ADPCM	5.575500000	5.576000000	True
+sharedassets4.assets:653	Asylum_Deep_Breath_Slam_1	sharedassets4.assets:968	Asylum_Deep_Breath_Slam_1	forward	0.999977	0.991909	0.999738	0	180	Vorbis	IMA ADPCM	9.971770833	9.972000000	True
+sharedassets4.assets:656	FireIdleLoop	sharedassets4.assets:971	FireIdleLoop	forward	0.999903	0.991564	0.99971	0.5	180	Vorbis	IMA ADPCM	9.858820862	9.859773243	True
+resources.assets:1321	Explosion W Sweep_01	resources.assets:1623	Explosion W Sweep_01	forward	0.999145	0.99097	0.992017	0	180	PCM16LE	IMA ADPCM	1.563106576	1.564444444	True
+sharedassets4.assets:635	Asylum_Talking_Ghosts_Woosh_4	sharedassets4.assets:946	Asylum_Talking_Ghosts_Woosh_4	forward	0.999966	0.990503	0.993381	0	180	Vorbis	IMA ADPCM	6.693104167	6.693333333	True
+resources.assets:1110	PostEffect2	resources.assets:1395	PostEffect2	forward	0.999756	0.989178	0.998096	0	180	Vorbis	IMA ADPCM	5.571428571	5.572789116	True
+sharedassets4.assets:663	etfx_explosion_lightning	sharedassets4.assets:979	etfx_explosion_lightning	forward	0.999648	0.984979	0.993464	0	180	PCM16LE	IMA ADPCM	1.064958333	1.065333333	True
+sharedassets4.assets:649	Asylum_Deep_Breath_Slam_2	sharedassets4.assets:964	Asylum_Deep_Breath_Slam_2	forward	0.999968	0.984957	0.999503	0	180	Vorbis	IMA ADPCM	9.247708333	9.248000000	True
+sharedassets4.assets:658	Asylum_Deep_Cinematic_Horror_Whoosh_1	sharedassets4.assets:973	Asylum_Deep_Cinematic_Horror_Whoosh_1	forward	0.999909	0.983462	0.985582	0	180	Vorbis	IMA ADPCM	7.086020833	7.086666667	True
+resources.assets:1201	Glass 3	resources.assets:1492	Glass 3	forward	0.999844	0.981743	0.996245	0	180	PCM16LE	IMA ADPCM	1.018616780	1.018775510	True
+sharedassets4.assets:647	Asylum_Fast_Spectre_Woosh_2	sharedassets4.assets:962	Asylum_Fast_Spectre_Woosh_2	forward	0.999974	0.966457	0.965172	0	180	Vorbis	IMA ADPCM	8.083125000	8.083333333	True
+sharedassets4.assets:668	Asylum_Stroke_Of_Midnight_Hit	sharedassets4.assets:986	Asylum_Stroke_Of_Midnight_Hit	forward	0.999902	0.951432	0.991016	0	180	Vorbis	IMA ADPCM	5.338812500	5.339333333	True
+sharedassets4.assets:645	FireExplosion2	sharedassets4.assets:959	FireExplosion2	forward	0.999781	0.948572	0.949591	0.5	180	Vorbis	IMA ADPCM	2.571437500	2.572000000	True
+sharedassets4.assets:643	Asylum_Metal_Whoosh_1	sharedassets4.assets:956	Asylum_Metal_Whoosh_1	forward	0.999861	0.942485	0.992704	0	180	Vorbis	IMA ADPCM	3.894125000	3.894666667	True
+sharedassets4.assets:661	Asylum_Talking_Ghosts_Woosh_3	sharedassets4.assets:976	Asylum_Talking_Ghosts_Woosh_3	forward	0.999914	0.933643	0.929487	0	180	Vorbis	IMA ADPCM	5.340875000	5.341333333	True
+resources.assets:1037	item_pickup_swipe_01	resources.assets:1318	item_pickup_swipe_01	forward	0.998135	0.930663	0.931156	0.5	180	PCM16LE	IMA ADPCM	0.412562500	0.413333333	True
+sharedassets4.assets:646	Asylum_Horror_Synth_Whoosh_1	sharedassets4.assets:961	Asylum_Horror_Synth_Whoosh_1	forward	0.999945	0.923724	0.938379	0	180	Vorbis	IMA ADPCM	7.963562500	7.964000000	True
+sharedassets4.assets:672	Asylum_Horror_Synth_Whoosh_2	sharedassets4.assets:991	Asylum_Horror_Synth_Whoosh_2	forward	0.997479	0.921976	0.970784	-17	180	Vorbis	IMA ADPCM	6.951479167	6.952000000	True

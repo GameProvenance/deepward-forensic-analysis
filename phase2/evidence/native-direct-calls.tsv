@@ -1,0 +1,7 @@
+source_symbol	source_va	callsite_va	callsite_raw_offset	target_va	possible_target_symbols
+HUDActivableItemControl.UpdateCooldown	0x18062add0	0x18062ae61	0x62a261	0x18062aa70	HUDActivableItemControl.ReadyEffect
+HUDActivableItemControl.ReadyEffect	0x18062aa70	0x18062ab23	0x629f23	0x182b43790	AudioSource.PlayOneShot
+ComponentFootSteps.PlayFootstepSound	0x1806a8330	0x1806a8498	0x6a7898	0x182b43790	AudioSource.PlayOneShot
+StompGadget.OnSpawned	0x1807041a0	0x180704471	0x703871	0x1806f7b00	GadgetBase.PlaySound
+SpawnManager.SpawnEnemy	0x180761630	0x1807616f9	0x760af9	0x18075eef0	SpawnManager.GetOrCreateAgent
+SpawnZone.SpawnScheme	0x180764980	0x180764f3b	0x76433b	0x180761630	SpawnManager.SpawnEnemy

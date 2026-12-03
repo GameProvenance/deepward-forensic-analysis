@@ -1,0 +1,10 @@
+{
+  "archive": "deepward-win-64.zip",
+  "sha256": "921f5a5925d9ea602d357493c23c8484d38ca6817a7f220dd8fe0e363406d244",
+  "archive_bytes": 2017492238,
+  "members": 83,
+  "files": 70,
+  "directories": 13,
+  "uncompressed_bytes": 3770850304,
+  "dest_relative_to_phase3": "work/itch-build"
+}

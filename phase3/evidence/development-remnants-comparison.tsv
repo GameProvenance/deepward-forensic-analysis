@@ -1,0 +1,10 @@
+build	serialized_file	path_id	payload_offset	textasset_name	bytes	sha256	first_line_excerpt
+itch	DEEPWARD_Beta_Data/resources.assets	850	0x7d695b4	BuildInfo	2	7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6	
+itch	DEEPWARD_Beta_Data/resources.assets	854	0x7d78854	MC2_BoneCloth_Ribbon_Demo	4995	c0e1661c4e7d7033adb070e333662681edf360ce0d795fceff6fe4e54a8587ee	"{""clothType"":1,""sourceRenderers"":[],""paintMode"":0,""paintMaps"":[],""rootBones"":[{""instanceID"":-1922},{""instanceID"":-1974}],""connectionMod"
+itch	DEEPWARD_Beta_Data/resources.assets	860	0x7d954d0	PerformanceTestRunInfo	3600	1957b948441ee640e74a54aa0ba40bf0510887342f46d432f5da7029fb2fee74	"{""TestSuite"":"""",""Date"":0,""Player"":{""Development"":false,""ScreenWidth"":0,""ScreenHeight"":0,""ScreenRefreshRate"":0,""Fullscreen"":false,""Vsync"
+itch	DEEPWARD_Beta_Data/resources.assets	862	0x7d96394	PerformanceTestRunSettings	23	600c5c3dab7e18e51c28aad096457da91fcf60a3eedd908b6bf30194dae2b55b	"{""MeasurementCount"":-1}"
+steam	DEEPWARD_Demo_Data/resources.assets	1063	0x527f1e4	PerformanceTestRunSettings	23	600c5c3dab7e18e51c28aad096457da91fcf60a3eedd908b6bf30194dae2b55b	"{""MeasurementCount"":-1}"
+steam	DEEPWARD_Demo_Data/resources.assets	1065	0x52893c4	BuildInfo	2	7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6	
+steam	DEEPWARD_Demo_Data/resources.assets	1066	0x52893f4	MC2_BoneCloth_Ribbon_Demo	4995	c0e1661c4e7d7033adb070e333662681edf360ce0d795fceff6fe4e54a8587ee	"{""clothType"":1,""sourceRenderers"":[],""paintMode"":0,""paintMaps"":[],""rootBones"":[{""instanceID"":-1922},{""instanceID"":-1974}],""connectionMod"
+steam	DEEPWARD_Demo_Data/resources.assets	1070	0x52ac310	PerformanceTestRunInfo	3660	e5bbe8ebfc678c50bf5c793a794f34e03146111e5cd8a6f7cc256ebc147a9b50	"{""TestSuite"":"""",""Date"":0,""Player"":{""Development"":false,""ScreenWidth"":0,""ScreenHeight"":0,""ScreenRefreshRate"":0,""Fullscreen"":false,""Vsync"
+steam	DEEPWARD_Demo_Data/sharedassets1.assets	373	0x122ed20	TutorialSanityRecording	4456	311330e9708a581fa327d783b742419d5891790be0a20100912da88b6ba19dd8	# Video_Sanity: 30 fps, 1920x1080, 523 frames

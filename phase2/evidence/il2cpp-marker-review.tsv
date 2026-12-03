@@ -1,0 +1,36 @@
+match_class	kind	assembly	raw_metadata_offset	native_va	term	symbol_or_literal
+context_control	type	Assembly-CSharp.dll	0xb33d70		RuntimeLogConsole	Assembly-CSharp.dll.Game.RuntimeLogConsole
+context_control	type	Assembly-CSharp.dll	0xb49f04		NavMesh	Assembly-CSharp.dll.Game.Gameplay.AI.NavMeshUtils
+context_control	method	Assembly-CSharp.dll	0x3a635c	0x180528b00	Generation	Assembly-CSharp.dll.Game.GameFrameGeneration.get_IsFeatureIncluded
+context_control	method	Assembly-CSharp.dll	0x3a72d4	0x1805f1ed0	RuntimeLogConsole	Assembly-CSharp.dll.Game.RuntimeLogConsole.get_IsAvailable
+context_control	method	Assembly-CSharp.dll	0x3a72f2	0x1805f2020	RuntimeLogConsole	Assembly-CSharp.dll.Game.RuntimeLogConsole.get_IsOpen
+context_control	method	Assembly-CSharp.dll	0x3a7310	0x1805f1f50	RuntimeLogConsole	Assembly-CSharp.dll.Game.RuntimeLogConsole.get_IsMinimized
+context_control	method	Assembly-CSharp.dll	0x3a732e	0x1805f1d40	RuntimeLogConsole	Assembly-CSharp.dll.Game.RuntimeLogConsole.get_BlocksInput
+context_control	method	Assembly-CSharp.dll	0x3a734c	0x1805f1070	RuntimeLogConsole	Assembly-CSharp.dll.Game.RuntimeLogConsole.ResetSession
+context_control	method	Assembly-CSharp.dll	0x3a736a	0x1805f08c0	RuntimeLogConsole	Assembly-CSharp.dll.Game.RuntimeLogConsole.RegisterExistingConsoles
+context_control	method	Assembly-CSharp.dll	0x3a7388	0x1805f00a0	RuntimeLogConsole	Assembly-CSharp.dll.Game.RuntimeLogConsole.ReceiveLog
+context_control	method	Assembly-CSharp.dll	0x3a73a6	0x1805ed2f0	RuntimeLogConsole	Assembly-CSharp.dll.Game.RuntimeLogConsole.Awake
+context_control	method	Assembly-CSharp.dll	0x3a73c4	0x1805ed2f0	RuntimeLogConsole	Assembly-CSharp.dll.Game.RuntimeLogConsole.OnEnable
+context_control	method	Assembly-CSharp.dll	0x3a73e2	0x1805f0960	RuntimeLogConsole	Assembly-CSharp.dll.Game.RuntimeLogConsole.RegisterInstance
+context_control	method	Assembly-CSharp.dll	0x3a7400	0x1805f1850	RuntimeLogConsole	Assembly-CSharp.dll.Game.RuntimeLogConsole.Update
+context_control	method	Assembly-CSharp.dll	0x3a741e	0x1805eec10	RuntimeLogConsole	Assembly-CSharp.dll.Game.RuntimeLogConsole.LateUpdate
+context_control	method	Assembly-CSharp.dll	0x3a743c	0x1805f1410	RuntimeLogConsole	Assembly-CSharp.dll.Game.RuntimeLogConsole.SetOpen
+context_control	method	Assembly-CSharp.dll	0x3a745a	0x1805eec80	RuntimeLogConsole	Assembly-CSharp.dll.Game.RuntimeLogConsole.Minimize
+context_control	method	Assembly-CSharp.dll	0x3a7478	0x1805f0130	RuntimeLogConsole	Assembly-CSharp.dll.Game.RuntimeLogConsole.RefreshMinimizedText
+context_control	method	Assembly-CSharp.dll	0x3a7496	0x1805ee370	RuntimeLogConsole	Assembly-CSharp.dll.Game.RuntimeLogConsole.CaptureInputs
+context_control	method	Assembly-CSharp.dll	0x3a74b4	0x1805ee920	RuntimeLogConsole	Assembly-CSharp.dll.Game.RuntimeLogConsole.InputModeChanged
+context_control	method	Assembly-CSharp.dll	0x3a74d2	0x1805f0080	RuntimeLogConsole	Assembly-CSharp.dll.Game.RuntimeLogConsole.OnSceneChanged
+context_control	method	Assembly-CSharp.dll	0x3a74f0	0x1805eecc0	RuntimeLogConsole	Assembly-CSharp.dll.Game.RuntimeLogConsole.OnDestroy
+context_control	method	Assembly-CSharp.dll	0x3a750e	0x1805eed60	RuntimeLogConsole	Assembly-CSharp.dll.Game.RuntimeLogConsole.OnDisable
+context_control	method	Assembly-CSharp.dll	0x3a752c	0x1805f0e20	RuntimeLogConsole	Assembly-CSharp.dll.Game.RuntimeLogConsole.ReleaseInstance
+context_control	method	Assembly-CSharp.dll	0x3a754a	0x1805eed70	RuntimeLogConsole	Assembly-CSharp.dll.Game.RuntimeLogConsole.OnGUI
+context_control	method	Assembly-CSharp.dll	0x3a7568	0x1805f0460	RuntimeLogConsole	Assembly-CSharp.dll.Game.RuntimeLogConsole.RefreshText
+context_control	method	Assembly-CSharp.dll	0x3a7586	0x1805ed300	RuntimeLogConsole	Assembly-CSharp.dll.Game.RuntimeLogConsole.BuildDiagnostics
+context_control	method	Assembly-CSharp.dll	0x3a75a4	0x1805ee860	RuntimeLogConsole	Assembly-CSharp.dll.Game.RuntimeLogConsole.FrameGenStatus
+context_control	method	Assembly-CSharp.dll	0x3a75c2	0x1805edfe0	RuntimeLogConsole	Assembly-CSharp.dll.Game.RuntimeLogConsole.BuildReport
+context_control	method	Assembly-CSharp.dll	0x3a75e0	0x1805ed130	RuntimeLogConsole	Assembly-CSharp.dll.Game.RuntimeLogConsole.AppendEntry
+context_control	method	Assembly-CSharp.dll	0x3a75fe	0x1805ee7d0	RuntimeLogConsole	Assembly-CSharp.dll.Game.RuntimeLogConsole.CopyReport
+context_control	method	Assembly-CSharp.dll	0x3a761c	0x1805f1200	RuntimeLogConsole	Assembly-CSharp.dll.Game.RuntimeLogConsole.SaveReport
+context_control	method	Assembly-CSharp.dll	0x3a763a	0x1805f1b60	RuntimeLogConsole	Assembly-CSharp.dll.Game.RuntimeLogConsole..ctor
+context_control	method	Assembly-CSharp.dll	0x3a7658	0x1805f1a70	RuntimeLogConsole	Assembly-CSharp.dll.Game.RuntimeLogConsole..cctor
+context_control	method	Assembly-CSharp.dll	0x3b283c	0x1805f8930	Prompt	Assembly-CSharp.dll.Game.GUI.RebindActionControl.get_rebindPrompt

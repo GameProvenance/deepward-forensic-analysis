@@ -1,0 +1,1828 @@
+[
+  {
+    "component": [
+      "resources.assets",
+      10303
+    ],
+    "script": "Assembly-CSharp/Game.Gameplay.SlowTimeGadget",
+    "owner": "GadgetDeadtime",
+    "clips": [
+      "CinematicSlowingWoosh_Elevenlabs",
+      "CinmaticWoosh_reversed_customized_Elevenlabs"
+    ],
+    "id": "Gadget.Deadtime",
+    "settings_path": {
+      "id": "Gadget.Deadtime",
+      "settings": {
+        "file": "resources.assets",
+        "path_id": 10261,
+        "class_id": 114,
+        "object_offset": "0x76ee2b0",
+        "script": "Assembly-CSharp/Game.Settings.SimpleGadgetSettings",
+        "enabled": true,
+        "serialized_name": "Gadget.Deadtime",
+        "resources_aliases": [
+          "settings/settings_gadgets"
+        ]
+      },
+      "prefab_path": "Prefabs/Gadgets/GadgetDeadtime",
+      "path_string_offset": "0x76ee314",
+      "resource_manager_pointer_offset": "0x3ac84",
+      "prefab": {
+        "file": "resources.assets",
+        "path_id": 3152,
+        "class_id": 1,
+        "object_offset": "0x72ad5f0",
+        "owner": "GadgetDeadtime",
+        "owner_pathid": 3152,
+        "owner_active": true,
+        "resources_aliases": [
+          "prefabs/gadgets/gadgetdeadtime"
+        ]
+      }
+    },
+    "direct_scene_occurrences": [],
+    "settings_indirection": [
+      {
+        "through_id": "Agent.Tony",
+        "settings_reference_offset": "0x753b4a4",
+        "settings_referencing_object": {
+          "file": "resources.assets",
+          "path_id": 9924,
+          "class_id": 114,
+          "object_offset": "0x753b3f0",
+          "script": "Assembly-CSharp/Game.Settings.PlayerAgentSettings",
+          "enabled": true,
+          "serialized_name": "Agent.Tony",
+          "resources_aliases": [
+            "settings/settings_agents"
+          ]
+        },
+        "anchor": {
+          "object": {
+            "file": "level4",
+            "path_id": 44106,
+            "class_id": 114,
+            "object_offset": "0x2338dc0",
+            "scene": "Assets/Scenes/<SCENE_DIRECTORY>/Level_Mission_0_Prototype v2.unity",
+            "script": "Assembly-CSharp/Game.Gameplay.GameplayDirector",
+            "enabled": true,
+            "serialized_name": "",
+            "owner": "Scene",
+            "owner_pathid": 242,
+            "owner_active": true
+          },
+          "id_string_offset": "0x2338e10",
+          "active": true,
+          "hierarchy": [
+            [
+              "Scene",
+              true
+            ]
+          ]
+        }
+      },
+      {
+        "through_id": "Agent.Tony",
+        "settings_reference_offset": "0x753b4a4",
+        "settings_referencing_object": {
+          "file": "resources.assets",
+          "path_id": 9924,
+          "class_id": 114,
+          "object_offset": "0x753b3f0",
+          "script": "Assembly-CSharp/Game.Settings.PlayerAgentSettings",
+          "enabled": true,
+          "serialized_name": "Agent.Tony",
+          "resources_aliases": [
+            "settings/settings_agents"
+          ]
+        },
+        "anchor": {
+          "object": {
+            "file": "level5",
+            "path_id": 42936,
+            "class_id": 114,
+            "object_offset": "0x19b8de0",
+            "scene": "Assets/Scenes/<SCENE_DIRECTORY>/Level_Mission_1_Prototype v2.unity",
+            "script": "Assembly-CSharp/Game.Gameplay.GameplayDirector",
+            "enabled": true,
+            "serialized_name": "",
+            "owner": "Scene",
+            "owner_pathid": 219,
+            "owner_active": true
+          },
+          "id_string_offset": "0x19b8e30",
+          "active": true,
+          "hierarchy": [
+            [
+              "Scene",
+              true
+            ]
+          ]
+        }
+      },
+      {
+        "through_id": "Agent.Tony",
+        "settings_reference_offset": "0x753b4a4",
+        "settings_referencing_object": {
+          "file": "resources.assets",
+          "path_id": 9924,
+          "class_id": 114,
+          "object_offset": "0x753b3f0",
+          "script": "Assembly-CSharp/Game.Settings.PlayerAgentSettings",
+          "enabled": true,
+          "serialized_name": "Agent.Tony",
+          "resources_aliases": [
+            "settings/settings_agents"
+          ]
+        },
+        "anchor": {
+          "object": {
+            "file": "level6",
+            "path_id": 62898,
+            "class_id": 114,
+            "object_offset": "0x28b5fa0",
+            "scene": "Assets/Scenes/<SCENE_DIRECTORY>/Level_Mission_2_Prototype v2.unity",
+            "script": "Assembly-CSharp/Game.Gameplay.GameplayDirector",
+            "enabled": true,
+            "serialized_name": "",
+            "owner": "Scene",
+            "owner_pathid": 513,
+            "owner_active": true
+          },
+          "id_string_offset": "0x28b5ff0",
+          "active": true,
+          "hierarchy": [
+            [
+              "Scene",
+              true
+            ]
+          ]
+        }
+      },
+      {
+        "through_id": "Agent.Tony",
+        "settings_reference_offset": "0x753b4a4",
+        "settings_referencing_object": {
+          "file": "resources.assets",
+          "path_id": 9924,
+          "class_id": 114,
+          "object_offset": "0x753b3f0",
+          "script": "Assembly-CSharp/Game.Settings.PlayerAgentSettings",
+          "enabled": true,
+          "serialized_name": "Agent.Tony",
+          "resources_aliases": [
+            "settings/settings_agents"
+          ]
+        },
+        "anchor": {
+          "object": {
+            "file": "level7",
+            "path_id": 53905,
+            "class_id": 114,
+            "object_offset": "0x1bd80b0",
+            "scene": "Assets/Scenes/<SCENE_DIRECTORY>/Sklepeni_1.unity",
+            "script": "Assembly-CSharp/Game.Gameplay.GameplayDirector",
+            "enabled": true,
+            "serialized_name": "",
+            "owner": "Scene",
+            "owner_pathid": 767,
+            "owner_active": true
+          },
+          "id_string_offset": "0x1bd8100",
+          "active": true,
+          "hierarchy": [
+            [
+              "Scene",
+              true
+            ]
+          ]
+        }
+      }
+    ],
+    "direct_scene_occurrences_count": 0,
+    "settings_indirection_count": 4
+  },
+  {
+    "component": [
+      "resources.assets",
+      10452
+    ],
+    "script": "Assembly-CSharp/Game.Gameplay.ComponentFootSteps",
+    "owner": "Bruno",
+    "clips": [
+      "footstep_wood_very_loud_3_1_Elevenlabs",
+      "footstep_wood_very_loud_3_Elevenlabs"
+    ],
+    "id": "Agent.Baron",
+    "settings_path": {
+      "id": "Agent.Baron",
+      "settings": {
+        "file": "resources.assets",
+        "path_id": 9878,
+        "class_id": 114,
+        "object_offset": "0x7538890",
+        "script": "Assembly-CSharp/Game.Settings.PlayerAgentSettings",
+        "enabled": true,
+        "serialized_name": "Agent.Baron",
+        "resources_aliases": [
+          "settings/settings_agents"
+        ]
+      },
+      "prefab_path": "Prefabs/Agents/Bruno",
+      "path_string_offset": "0x75388ec",
+      "resource_manager_pointer_offset": "0x3a884",
+      "prefab": {
+        "file": "resources.assets",
+        "path_id": 2849,
+        "class_id": 1,
+        "object_offset": "0x72a8670",
+        "owner": "Bruno",
+        "owner_pathid": 2849,
+        "owner_active": true,
+        "resources_aliases": [
+          "prefabs/agents/bruno"
+        ]
+      }
+    },
+    "direct_scene_occurrences": [
+      {
+        "object": {
+          "file": "level2",
+          "path_id": 3399,
+          "class_id": 114,
+          "object_offset": "0x77f90",
+          "scene": "Assets/Scenes/Sanctuary.unity",
+          "script": "Assembly-CSharp/Game.GUI.SanctuaryHeroItem",
+          "enabled": true,
+          "serialized_name": "",
+          "owner": "SanctuaryHeroItem_Baron",
+          "owner_pathid": 847,
+          "owner_active": true
+        },
+        "id_string_offset": "0x77fb4",
+        "active": true,
+        "note": "Other gameplay-scene script field"
+      }
+    ],
+    "settings_indirection": [],
+    "direct_scene_occurrences_count": 1,
+    "settings_indirection_count": 0
+  },
+  {
+    "component": [
+      "resources.assets",
+      10452
+    ],
+    "script": "Assembly-CSharp/Game.Gameplay.ComponentFootSteps",
+    "owner": "Bruno",
+    "clips": [
+      "footstep_wood_very_loud_3_1_Elevenlabs",
+      "footstep_wood_very_loud_3_Elevenlabs"
+    ],
+    "id": "Agent.Bruno",
+    "settings_path": {
+      "id": "Agent.Bruno",
+      "settings": {
+        "file": "resources.assets",
+        "path_id": 10183,
+        "class_id": 114,
+        "object_offset": "0x76e9a80",
+        "script": "Assembly-CSharp/Game.Settings.PlayerAgentSettings",
+        "enabled": true,
+        "serialized_name": "Agent.Bruno",
+        "resources_aliases": [
+          "settings/settings_agents"
+        ]
+      },
+      "prefab_path": "Prefabs/Agents/Bruno",
+      "path_string_offset": "0x76e9adc",
+      "resource_manager_pointer_offset": "0x3a884",
+      "prefab": {
+        "file": "resources.assets",
+        "path_id": 2849,
+        "class_id": 1,
+        "object_offset": "0x72a8670",
+        "owner": "Bruno",
+        "owner_pathid": 2849,
+        "owner_active": true,
+        "resources_aliases": [
+          "prefabs/agents/bruno"
+        ]
+      }
+    },
+    "direct_scene_occurrences": [
+      {
+        "object": {
+          "file": "level4",
+          "path_id": 44106,
+          "class_id": 114,
+          "object_offset": "0x2338dc0",
+          "scene": "Assets/Scenes/<SCENE_DIRECTORY>/Level_Mission_0_Prototype v2.unity",
+          "script": "Assembly-CSharp/Game.Gameplay.GameplayDirector",
+          "enabled": true,
+          "serialized_name": "",
+          "owner": "Scene",
+          "owner_pathid": 242,
+          "owner_active": true
+        },
+        "id_string_offset": "0x2338e00",
+        "active": true,
+        "hierarchy": [
+          [
+            "Scene",
+            true
+          ]
+        ]
+      },
+      {
+        "object": {
+          "file": "level5",
+          "path_id": 42936,
+          "class_id": 114,
+          "object_offset": "0x19b8de0",
+          "scene": "Assets/Scenes/<SCENE_DIRECTORY>/Level_Mission_1_Prototype v2.unity",
+          "script": "Assembly-CSharp/Game.Gameplay.GameplayDirector",
+          "enabled": true,
+          "serialized_name": "",
+          "owner": "Scene",
+          "owner_pathid": 219,
+          "owner_active": true
+        },
+        "id_string_offset": "0x19b8e20",
+        "active": true,
+        "hierarchy": [
+          [
+            "Scene",
+            true
+          ]
+        ]
+      },
+      {
+        "object": {
+          "file": "level6",
+          "path_id": 62898,
+          "class_id": 114,
+          "object_offset": "0x28b5fa0",
+          "scene": "Assets/Scenes/<SCENE_DIRECTORY>/Level_Mission_2_Prototype v2.unity",
+          "script": "Assembly-CSharp/Game.Gameplay.GameplayDirector",
+          "enabled": true,
+          "serialized_name": "",
+          "owner": "Scene",
+          "owner_pathid": 513,
+          "owner_active": true
+        },
+        "id_string_offset": "0x28b5fe0",
+        "active": true,
+        "hierarchy": [
+          [
+            "Scene",
+            true
+          ]
+        ]
+      },
+      {
+        "object": {
+          "file": "level7",
+          "path_id": 53905,
+          "class_id": 114,
+          "object_offset": "0x1bd80b0",
+          "scene": "Assets/Scenes/<SCENE_DIRECTORY>/Sklepeni_1.unity",
+          "script": "Assembly-CSharp/Game.Gameplay.GameplayDirector",
+          "enabled": true,
+          "serialized_name": "",
+          "owner": "Scene",
+          "owner_pathid": 767,
+          "owner_active": true
+        },
+        "id_string_offset": "0x1bd80f0",
+        "active": true,
+        "hierarchy": [
+          [
+            "Scene",
+            true
+          ]
+        ]
+      },
+      {
+        "object": {
+          "file": "level2",
+          "path_id": 2785,
+          "class_id": 114,
+          "object_offset": "0x531e0",
+          "scene": "Assets/Scenes/Sanctuary.unity",
+          "script": "Assembly-CSharp/Game.GUI.SanctuaryHeroItem",
+          "enabled": true,
+          "serialized_name": "",
+          "owner": "SanctuaryHeroItem_Bruno",
+          "owner_pathid": 233,
+          "owner_active": true
+        },
+        "id_string_offset": "0x53204",
+        "active": true,
+        "note": "Other gameplay-scene script field"
+      }
+    ],
+    "settings_indirection": [],
+    "direct_scene_occurrences_count": 5,
+    "settings_indirection_count": 0
+  },
+  {
+    "component": [
+      "resources.assets",
+      10567
+    ],
+    "script": "Assembly-CSharp/Game.Gameplay.AIConfig",
+    "owner": "Enemy_ZombieGrayBeard_OneHanded",
+    "clips": [
+      "Powerful_Zombie_Scream_2_ElevenLabs",
+      "Powerful_Zombie_Scream_3_ElevenLabs",
+      "Powerful_Zombie_Scream_4_ElevenLabs",
+      "Powerful_Zombie_Scream_ElevenLabs"
+    ],
+    "id": "Agent.EnemyZombieGrayBeard_HandAxe",
+    "settings_path": {
+      "id": "Agent.EnemyZombieGrayBeard_HandAxe",
+      "settings": {
+        "file": "resources.assets",
+        "path_id": 10213,
+        "class_id": 114,
+        "object_offset": "0x76eb050",
+        "script": "Assembly-CSharp/Game.Settings.EnemyAgentSettings",
+        "enabled": true,
+        "serialized_name": "Agent.EnemyZombieGrayBeard_HandAxe",
+        "resources_aliases": [
+          "settings/settings_agents"
+        ]
+      },
+      "prefab_path": "Prefabs/Agents/Enemy_ZombieGrayBeard_OneHanded",
+      "path_string_offset": "0x76eb0d8",
+      "resource_manager_pointer_offset": "0x3a9d8",
+      "prefab": {
+        "file": "resources.assets",
+        "path_id": 3969,
+        "class_id": 1,
+        "object_offset": "0x72b98d0",
+        "owner": "Enemy_ZombieGrayBeard_OneHanded",
+        "owner_pathid": 3969,
+        "owner_active": true,
+        "resources_aliases": [
+          "prefabs/agents/enemy_zombiegraybeard_onehanded"
+        ]
+      }
+    },
+    "direct_scene_occurrences": [
+      {
+        "object": {
+          "file": "level4",
+          "path_id": 44036,
+          "class_id": 114,
+          "object_offset": "0x2336330",
+          "scene": "Assets/Scenes/<SCENE_DIRECTORY>/Level_Mission_0_Prototype v2.unity",
+          "script": "Assembly-CSharp/Game.Gameplay.SpawnZone",
+          "enabled": true,
+          "serialized_name": "",
+          "owner": "Zone_Room_4b",
+          "owner_pathid": 138,
+          "owner_active": true
+        },
+        "id_string_offset": "0x2336398",
+        "active": true,
+        "hierarchy": [
+          [
+            "Scene",
+            true
+          ],
+          [
+            "ENEMY SPAWN",
+            true
+          ],
+          [
+            "Zone_Room_4b",
+            true
+          ]
+        ]
+      },
+      {
+        "object": {
+          "file": "level5",
+          "path_id": 42876,
+          "class_id": 114,
+          "object_offset": "0x19b6d20",
+          "scene": "Assets/Scenes/<SCENE_DIRECTORY>/Level_Mission_1_Prototype v2.unity",
+          "script": "Assembly-CSharp/Game.Gameplay.SpawnZone",
+          "enabled": true,
+          "serialized_name": "",
+          "owner": "Zone_Room_10",
+          "owner_pathid": 117,
+          "owner_active": true
+        },
+        "id_string_offset": "0x19b6db0",
+        "active": true,
+        "hierarchy": [
+          [
+            "Scene",
+            true
+          ],
+          [
+            "ENEMY SPAWN",
+            true
+          ],
+          [
+            "Zone_Room_10",
+            true
+          ]
+        ]
+      },
+      {
+        "object": {
+          "file": "level5",
+          "path_id": 42877,
+          "class_id": 114,
+          "object_offset": "0x19b6e80",
+          "scene": "Assets/Scenes/<SCENE_DIRECTORY>/Level_Mission_1_Prototype v2.unity",
+          "script": "Assembly-CSharp/Game.Gameplay.SpawnZone",
+          "enabled": true,
+          "serialized_name": "",
+          "owner": "Zone_Room_0",
+          "owner_pathid": 118,
+          "owner_active": false
+        },
+        "id_string_offset": "0x19b6f14",
+        "active": false,
+        "hierarchy": [
+          [
+            "Scene",
+            true
+          ],
+          [
+            "ENEMY SPAWN",
+            true
+          ],
+          [
+            "Zone_Room_0",
+            false
+          ]
+        ]
+      },
+      {
+        "object": {
+          "file": "level6",
+          "path_id": 62684,
+          "class_id": 114,
+          "object_offset": "0x28ae140",
+          "scene": "Assets/Scenes/<SCENE_DIRECTORY>/Level_Mission_2_Prototype v2.unity",
+          "script": "Assembly-CSharp/Game.Gameplay.SpawnZone",
+          "enabled": true,
+          "serialized_name": "",
+          "owner": "Zone_Room_10f",
+          "owner_pathid": 177,
+          "owner_active": true
+        },
+        "id_string_offset": "0x28ae17c",
+        "active": true,
+        "hierarchy": [
+          [
+            "Scene",
+            true
+          ],
+          [
+            "ENEMY SPAWN",
+            true
+          ],
+          [
+            "SpawnZones_Room_10",
+            true
+          ],
+          [
+            "Zone_Room_10f",
+            true
+          ]
+        ]
+      },
+      {
+        "object": {
+          "file": "level6",
+          "path_id": 63042,
+          "class_id": 114,
+          "object_offset": "0x28bb3f0",
+          "scene": "Assets/Scenes/<SCENE_DIRECTORY>/Level_Mission_2_Prototype v2.unity",
+          "script": "Assembly-CSharp/Game.Gameplay.SpawnZone",
+          "enabled": true,
+          "serialized_name": "",
+          "owner": "Zone_Room_7b",
+          "owner_pathid": 724,
+          "owner_active": false
+        },
+        "id_string_offset": "0x28bb42c",
+        "active": false,
+        "hierarchy": [
+          [
+            "Scene",
+            true
+          ],
+          [
+            "ENEMY SPAWN",
+            true
+          ],
+          [
+            "SpawnZones_Room_7",
+            true
+          ],
+          [
+            "Zone_Room_7b",
+            false
+          ]
+        ]
+      },
+      {
+        "object": {
+          "file": "level7",
+          "path_id": 53819,
+          "class_id": 114,
+          "object_offset": "0x1bd5020",
+          "scene": "Assets/Scenes/<SCENE_DIRECTORY>/Sklepeni_1.unity",
+          "script": "Assembly-CSharp/Game.Gameplay.SpawnZone",
+          "enabled": true,
+          "serialized_name": "",
+          "owner": "Zone_Room_1b",
+          "owner_pathid": 96,
+          "owner_active": true
+        },
+        "id_string_offset": "0x1bd505c",
+        "active": true,
+        "hierarchy": [
+          [
+            "Scene",
+            true
+          ],
+          [
+            "ENEMY SPAWN",
+            true
+          ],
+          [
+            "SpawnZones_Room_3",
+            true
+          ],
+          [
+            "Zone_Room_1b",
+            true
+          ]
+        ]
+      }
+    ],
+    "settings_indirection": [],
+    "direct_scene_occurrences_count": 145,
+    "settings_indirection_count": 0
+  },
+  {
+    "component": [
+      "resources.assets",
+      10668
+    ],
+    "script": "Assembly-CSharp/Game.Gameplay.Enemy",
+    "owner": "Enemy_ZombieGrayBeard_OneHanded",
+    "clips": [
+      "Short_zombie_dying_1_ElvenLabs",
+      "Short_zombie_dying_2_ElvenLabs",
+      "Short_zombie_dying_3_ElvenLabs",
+      "Short_zombie_dying_4_ElvenLabs"
+    ],
+    "id": "Agent.EnemyZombieGrayBeard_HandAxe",
+    "settings_path": {
+      "id": "Agent.EnemyZombieGrayBeard_HandAxe",
+      "settings": {
+        "file": "resources.assets",
+        "path_id": 10213,
+        "class_id": 114,
+        "object_offset": "0x76eb050",
+        "script": "Assembly-CSharp/Game.Settings.EnemyAgentSettings",
+        "enabled": true,
+        "serialized_name": "Agent.EnemyZombieGrayBeard_HandAxe",
+        "resources_aliases": [
+          "settings/settings_agents"
+        ]
+      },
+      "prefab_path": "Prefabs/Agents/Enemy_ZombieGrayBeard_OneHanded",
+      "path_string_offset": "0x76eb0d8",
+      "resource_manager_pointer_offset": "0x3a9d8",
+      "prefab": {
+        "file": "resources.assets",
+        "path_id": 3969,
+        "class_id": 1,
+        "object_offset": "0x72b98d0",
+        "owner": "Enemy_ZombieGrayBeard_OneHanded",
+        "owner_pathid": 3969,
+        "owner_active": true,
+        "resources_aliases": [
+          "prefabs/agents/enemy_zombiegraybeard_onehanded"
+        ]
+      }
+    },
+    "direct_scene_occurrences": [
+      {
+        "object": {
+          "file": "level4",
+          "path_id": 44036,
+          "class_id": 114,
+          "object_offset": "0x2336330",
+          "scene": "Assets/Scenes/<SCENE_DIRECTORY>/Level_Mission_0_Prototype v2.unity",
+          "script": "Assembly-CSharp/Game.Gameplay.SpawnZone",
+          "enabled": true,
+          "serialized_name": "",
+          "owner": "Zone_Room_4b",
+          "owner_pathid": 138,
+          "owner_active": true
+        },
+        "id_string_offset": "0x2336398",
+        "active": true,
+        "hierarchy": [
+          [
+            "Scene",
+            true
+          ],
+          [
+            "ENEMY SPAWN",
+            true
+          ],
+          [
+            "Zone_Room_4b",
+            true
+          ]
+        ]
+      },
+      {
+        "object": {
+          "file": "level5",
+          "path_id": 42876,
+          "class_id": 114,
+          "object_offset": "0x19b6d20",
+          "scene": "Assets/Scenes/<SCENE_DIRECTORY>/Level_Mission_1_Prototype v2.unity",
+          "script": "Assembly-CSharp/Game.Gameplay.SpawnZone",
+          "enabled": true,
+          "serialized_name": "",
+          "owner": "Zone_Room_10",
+          "owner_pathid": 117,
+          "owner_active": true
+        },
+        "id_string_offset": "0x19b6db0",
+        "active": true,
+        "hierarchy": [
+          [
+            "Scene",
+            true
+          ],
+          [
+            "ENEMY SPAWN",
+            true
+          ],
+          [
+            "Zone_Room_10",
+            true
+          ]
+        ]
+      },
+      {
+        "object": {
+          "file": "level5",
+          "path_id": 42877,
+          "class_id": 114,
+          "object_offset": "0x19b6e80",
+          "scene": "Assets/Scenes/<SCENE_DIRECTORY>/Level_Mission_1_Prototype v2.unity",
+          "script": "Assembly-CSharp/Game.Gameplay.SpawnZone",
+          "enabled": true,
+          "serialized_name": "",
+          "owner": "Zone_Room_0",
+          "owner_pathid": 118,
+          "owner_active": false
+        },
+        "id_string_offset": "0x19b6f14",
+        "active": false,
+        "hierarchy": [
+          [
+            "Scene",
+            true
+          ],
+          [
+            "ENEMY SPAWN",
+            true
+          ],
+          [
+            "Zone_Room_0",
+            false
+          ]
+        ]
+      },
+      {
+        "object": {
+          "file": "level6",
+          "path_id": 62684,
+          "class_id": 114,
+          "object_offset": "0x28ae140",
+          "scene": "Assets/Scenes/<SCENE_DIRECTORY>/Level_Mission_2_Prototype v2.unity",
+          "script": "Assembly-CSharp/Game.Gameplay.SpawnZone",
+          "enabled": true,
+          "serialized_name": "",
+          "owner": "Zone_Room_10f",
+          "owner_pathid": 177,
+          "owner_active": true
+        },
+        "id_string_offset": "0x28ae17c",
+        "active": true,
+        "hierarchy": [
+          [
+            "Scene",
+            true
+          ],
+          [
+            "ENEMY SPAWN",
+            true
+          ],
+          [
+            "SpawnZones_Room_10",
+            true
+          ],
+          [
+            "Zone_Room_10f",
+            true
+          ]
+        ]
+      },
+      {
+        "object": {
+          "file": "level6",
+          "path_id": 63042,
+          "class_id": 114,
+          "object_offset": "0x28bb3f0",
+          "scene": "Assets/Scenes/<SCENE_DIRECTORY>/Level_Mission_2_Prototype v2.unity",
+          "script": "Assembly-CSharp/Game.Gameplay.SpawnZone",
+          "enabled": true,
+          "serialized_name": "",
+          "owner": "Zone_Room_7b",
+          "owner_pathid": 724,
+          "owner_active": false
+        },
+        "id_string_offset": "0x28bb42c",
+        "active": false,
+        "hierarchy": [
+          [
+            "Scene",
+            true
+          ],
+          [
+            "ENEMY SPAWN",
+            true
+          ],
+          [
+            "SpawnZones_Room_7",
+            true
+          ],
+          [
+            "Zone_Room_7b",
+            false
+          ]
+        ]
+      },
+      {
+        "object": {
+          "file": "level7",
+          "path_id": 53819,
+          "class_id": 114,
+          "object_offset": "0x1bd5020",
+          "scene": "Assets/Scenes/<SCENE_DIRECTORY>/Sklepeni_1.unity",
+          "script": "Assembly-CSharp/Game.Gameplay.SpawnZone",
+          "enabled": true,
+          "serialized_name": "",
+          "owner": "Zone_Room_1b",
+          "owner_pathid": 96,
+          "owner_active": true
+        },
+        "id_string_offset": "0x1bd505c",
+        "active": true,
+        "hierarchy": [
+          [
+            "Scene",
+            true
+          ],
+          [
+            "ENEMY SPAWN",
+            true
+          ],
+          [
+            "SpawnZones_Room_3",
+            true
+          ],
+          [
+            "Zone_Room_1b",
+            true
+          ]
+        ]
+      }
+    ],
+    "settings_indirection": [],
+    "direct_scene_occurrences_count": 145,
+    "settings_indirection_count": 0
+  },
+  {
+    "component": [
+      "resources.assets",
+      10774
+    ],
+    "script": "Assembly-CSharp/Game.Gameplay.Enemy",
+    "owner": "Enemy_Mutant_OneArmed",
+    "clips": [
+      "monster_death_03_eleven_labs",
+      "monster_injury_00_eleven_labs",
+      "monster_injury_03_eleven_labs"
+    ],
+    "id": "Agent.Enemy_Mutant_OneArmed",
+    "settings_path": {
+      "id": "Agent.Enemy_Mutant_OneArmed",
+      "settings": {
+        "file": "resources.assets",
+        "path_id": 10301,
+        "class_id": 114,
+        "object_offset": "0x76f1c70",
+        "script": "Assembly-CSharp/Game.Settings.EnemyAgentSettings",
+        "enabled": true,
+        "serialized_name": "Agent.Enemy_Mutant_OneArmed",
+        "resources_aliases": [
+          "settings/settings_agents"
+        ]
+      },
+      "prefab_path": "Prefabs/Agents/Enemy_Mutant_OneArmed",
+      "path_string_offset": "0x76f1cec",
+      "resource_manager_pointer_offset": "0x3a958",
+      "prefab": {
+        "file": "resources.assets",
+        "path_id": 5071,
+        "class_id": 1,
+        "object_offset": "0x72c9b40",
+        "owner": "Enemy_Mutant_OneArmed",
+        "owner_pathid": 5071,
+        "owner_active": true,
+        "resources_aliases": [
+          "prefabs/agents/enemy_mutant_onearmed"
+        ]
+      }
+    },
+    "direct_scene_occurrences": [
+      {
+        "object": {
+          "file": "level7",
+          "path_id": 53819,
+          "class_id": 114,
+          "object_offset": "0x1bd5020",
+          "scene": "Assets/Scenes/<SCENE_DIRECTORY>/Sklepeni_1.unity",
+          "script": "Assembly-CSharp/Game.Gameplay.SpawnZone",
+          "enabled": true,
+          "serialized_name": "",
+          "owner": "Zone_Room_1b",
+          "owner_pathid": 96,
+          "owner_active": true
+        },
+        "id_string_offset": "0x1bd5164",
+        "active": true,
+        "hierarchy": [
+          [
+            "Scene",
+            true
+          ],
+          [
+            "ENEMY SPAWN",
+            true
+          ],
+          [
+            "SpawnZones_Room_3",
+            true
+          ],
+          [
+            "Zone_Room_1b",
+            true
+          ]
+        ]
+      }
+    ],
+    "settings_indirection": [],
+    "direct_scene_occurrences_count": 21,
+    "settings_indirection_count": 0
+  },
+  {
+    "component": [
+      "resources.assets",
+      10790
+    ],
+    "script": "Assembly-CSharp/Game.Gameplay.WeaponMelee",
+    "owner": "Weapon_Enemy_Monster_Claw_OneArmed",
+    "clips": [
+      "monster_claw_hit_00_eleven_labs",
+      "monster_claw_woosh_eleven_labs"
+    ],
+    "id": "Weapon.Mutant_One_Armed_Claw",
+    "settings_path": {
+      "id": "Weapon.Mutant_One_Armed_Claw",
+      "settings": {
+        "file": "resources.assets",
+        "path_id": 9965,
+        "class_id": 114,
+        "object_offset": "0x75563f0",
+        "script": "Assembly-CSharp/Game.Settings.MeleeWeaponSeettings",
+        "enabled": true,
+        "serialized_name": "Weapon.Mutant_One_Armed_Claw",
+        "resources_aliases": [
+          "settings/settings_weapons"
+        ]
+      },
+      "prefab_path": "Prefabs/Weapons/Weapon_Enemy_Monster_Claw_OneArmed",
+      "path_string_offset": "0x7556474",
+      "resource_manager_pointer_offset": "0x3b8ec",
+      "prefab": {
+        "file": "resources.assets",
+        "path_id": 4662,
+        "class_id": 1,
+        "object_offset": "0x72c3af0",
+        "owner": "Weapon_Enemy_Monster_Claw_OneArmed",
+        "owner_pathid": 4662,
+        "owner_active": true,
+        "resources_aliases": [
+          "prefabs/weapons/weapon_enemy_monster_claw_onearmed"
+        ]
+      }
+    },
+    "direct_scene_occurrences": [],
+    "settings_indirection": [
+      {
+        "through_id": "Agent.Enemy_Mutant_OneArmed",
+        "settings_reference_offset": "0x76f1d34",
+        "settings_referencing_object": {
+          "file": "resources.assets",
+          "path_id": 10301,
+          "class_id": 114,
+          "object_offset": "0x76f1c70",
+          "script": "Assembly-CSharp/Game.Settings.EnemyAgentSettings",
+          "enabled": true,
+          "serialized_name": "Agent.Enemy_Mutant_OneArmed",
+          "resources_aliases": [
+            "settings/settings_agents"
+          ]
+        },
+        "anchor": {
+          "object": {
+            "file": "level7",
+            "path_id": 53819,
+            "class_id": 114,
+            "object_offset": "0x1bd5020",
+            "scene": "Assets/Scenes/<SCENE_DIRECTORY>/Sklepeni_1.unity",
+            "script": "Assembly-CSharp/Game.Gameplay.SpawnZone",
+            "enabled": true,
+            "serialized_name": "",
+            "owner": "Zone_Room_1b",
+            "owner_pathid": 96,
+            "owner_active": true
+          },
+          "id_string_offset": "0x1bd5164",
+          "active": true,
+          "hierarchy": [
+            [
+              "Scene",
+              true
+            ],
+            [
+              "ENEMY SPAWN",
+              true
+            ],
+            [
+              "SpawnZones_Room_3",
+              true
+            ],
+            [
+              "Zone_Room_1b",
+              true
+            ]
+          ]
+        }
+      }
+    ],
+    "direct_scene_occurrences_count": 0,
+    "settings_indirection_count": 8
+  },
+  {
+    "component": [
+      "resources.assets",
+      10791
+    ],
+    "script": "Assembly-CSharp/Game.Gameplay.WeaponMelee",
+    "owner": "Weapon_Enemy_Monster_Claw_Mouthless",
+    "clips": [
+      "monster_claw_hit_00_eleven_labs",
+      "monster_claw_woosh_01_eleven_labs",
+      "monster_claw_woosh_02_eleven_labs"
+    ],
+    "id": "Weapon.Mutant_Mounthless_Claw",
+    "settings_path": {
+      "id": "Weapon.Mutant_Mounthless_Claw",
+      "settings": {
+        "file": "resources.assets",
+        "path_id": 10271,
+        "class_id": 114,
+        "object_offset": "0x76eec30",
+        "script": "Assembly-CSharp/Game.Settings.MeleeWeaponSeettings",
+        "enabled": true,
+        "serialized_name": "Weapon.Mutant_Mounthless_Claw",
+        "resources_aliases": [
+          "settings/settings_weapons"
+        ]
+      },
+      "prefab_path": "Prefabs/Weapons/Weapon_Enemy_Monster_Claw_Mouthless",
+      "path_string_offset": "0x76eecb8",
+      "resource_manager_pointer_offset": "0x3b8a8",
+      "prefab": {
+        "file": "resources.assets",
+        "path_id": 4663,
+        "class_id": 1,
+        "object_offset": "0x72c3b50",
+        "owner": "Weapon_Enemy_Monster_Claw_Mouthless",
+        "owner_pathid": 4663,
+        "owner_active": true,
+        "resources_aliases": [
+          "prefabs/weapons/weapon_enemy_monster_claw_mouthless"
+        ]
+      }
+    },
+    "direct_scene_occurrences": [],
+    "settings_indirection": [
+      {
+        "through_id": "Agent.Enemy_Mutant_Mounthless",
+        "settings_reference_offset": "0x75578cc",
+        "settings_referencing_object": {
+          "file": "resources.assets",
+          "path_id": 9992,
+          "class_id": 114,
+          "object_offset": "0x7557800",
+          "script": "Assembly-CSharp/Game.Settings.EnemyAgentSettings",
+          "enabled": true,
+          "serialized_name": "Agent.Enemy_Mutant_Mounthless",
+          "resources_aliases": [
+            "settings/settings_agents"
+          ]
+        },
+        "anchor": {
+          "object": {
+            "file": "level7",
+            "path_id": 53819,
+            "class_id": 114,
+            "object_offset": "0x1bd5020",
+            "scene": "Assets/Scenes/<SCENE_DIRECTORY>/Sklepeni_1.unity",
+            "script": "Assembly-CSharp/Game.Gameplay.SpawnZone",
+            "enabled": true,
+            "serialized_name": "",
+            "owner": "Zone_Room_1b",
+            "owner_pathid": 96,
+            "owner_active": true
+          },
+          "id_string_offset": "0x1bd510c",
+          "active": true,
+          "hierarchy": [
+            [
+              "Scene",
+              true
+            ],
+            [
+              "ENEMY SPAWN",
+              true
+            ],
+            [
+              "SpawnZones_Room_3",
+              true
+            ],
+            [
+              "Zone_Room_1b",
+              true
+            ]
+          ]
+        }
+      }
+    ],
+    "direct_scene_occurrences_count": 0,
+    "settings_indirection_count": 8
+  },
+  {
+    "component": [
+      "resources.assets",
+      10796
+    ],
+    "script": "Assembly-CSharp/Game.Gameplay.AIConfig",
+    "owner": "Enemy_Mutant_OneArmed",
+    "clips": [
+      "monster_angry_04_eleven_labs",
+      "monster_angry_05_eleven_labs"
+    ],
+    "id": "Agent.Enemy_Mutant_OneArmed",
+    "settings_path": {
+      "id": "Agent.Enemy_Mutant_OneArmed",
+      "settings": {
+        "file": "resources.assets",
+        "path_id": 10301,
+        "class_id": 114,
+        "object_offset": "0x76f1c70",
+        "script": "Assembly-CSharp/Game.Settings.EnemyAgentSettings",
+        "enabled": true,
+        "serialized_name": "Agent.Enemy_Mutant_OneArmed",
+        "resources_aliases": [
+          "settings/settings_agents"
+        ]
+      },
+      "prefab_path": "Prefabs/Agents/Enemy_Mutant_OneArmed",
+      "path_string_offset": "0x76f1cec",
+      "resource_manager_pointer_offset": "0x3a958",
+      "prefab": {
+        "file": "resources.assets",
+        "path_id": 5071,
+        "class_id": 1,
+        "object_offset": "0x72c9b40",
+        "owner": "Enemy_Mutant_OneArmed",
+        "owner_pathid": 5071,
+        "owner_active": true,
+        "resources_aliases": [
+          "prefabs/agents/enemy_mutant_onearmed"
+        ]
+      }
+    },
+    "direct_scene_occurrences": [
+      {
+        "object": {
+          "file": "level7",
+          "path_id": 53819,
+          "class_id": 114,
+          "object_offset": "0x1bd5020",
+          "scene": "Assets/Scenes/<SCENE_DIRECTORY>/Sklepeni_1.unity",
+          "script": "Assembly-CSharp/Game.Gameplay.SpawnZone",
+          "enabled": true,
+          "serialized_name": "",
+          "owner": "Zone_Room_1b",
+          "owner_pathid": 96,
+          "owner_active": true
+        },
+        "id_string_offset": "0x1bd5164",
+        "active": true,
+        "hierarchy": [
+          [
+            "Scene",
+            true
+          ],
+          [
+            "ENEMY SPAWN",
+            true
+          ],
+          [
+            "SpawnZones_Room_3",
+            true
+          ],
+          [
+            "Zone_Room_1b",
+            true
+          ]
+        ]
+      }
+    ],
+    "settings_indirection": [],
+    "direct_scene_occurrences_count": 21,
+    "settings_indirection_count": 0
+  },
+  {
+    "component": [
+      "resources.assets",
+      10925
+    ],
+    "script": "Assembly-CSharp/Game.Gameplay.AIConfig",
+    "owner": "Enemy_Mutant_Mouthless",
+    "clips": [
+      "monster_angry_04_eleven_labs",
+      "monster_angry_06_eleven_labs",
+      "monster_angry_07_eleven_labs"
+    ],
+    "id": "Agent.Enemy_Mutant_Mounthless",
+    "settings_path": {
+      "id": "Agent.Enemy_Mutant_Mounthless",
+      "settings": {
+        "file": "resources.assets",
+        "path_id": 9992,
+        "class_id": 114,
+        "object_offset": "0x7557800",
+        "script": "Assembly-CSharp/Game.Settings.EnemyAgentSettings",
+        "enabled": true,
+        "serialized_name": "Agent.Enemy_Mutant_Mounthless",
+        "resources_aliases": [
+          "settings/settings_agents"
+        ]
+      },
+      "prefab_path": "Prefabs/Agents/Enemy_Mutant_Mouthless",
+      "path_string_offset": "0x7557880",
+      "resource_manager_pointer_offset": "0x3a924",
+      "prefab": {
+        "file": "resources.assets",
+        "path_id": 4620,
+        "class_id": 1,
+        "object_offset": "0x72c3000",
+        "owner": "Enemy_Mutant_Mouthless",
+        "owner_pathid": 4620,
+        "owner_active": true,
+        "resources_aliases": [
+          "prefabs/agents/enemy_mutant_mouthless"
+        ]
+      }
+    },
+    "direct_scene_occurrences": [
+      {
+        "object": {
+          "file": "level7",
+          "path_id": 53819,
+          "class_id": 114,
+          "object_offset": "0x1bd5020",
+          "scene": "Assets/Scenes/<SCENE_DIRECTORY>/Sklepeni_1.unity",
+          "script": "Assembly-CSharp/Game.Gameplay.SpawnZone",
+          "enabled": true,
+          "serialized_name": "",
+          "owner": "Zone_Room_1b",
+          "owner_pathid": 96,
+          "owner_active": true
+        },
+        "id_string_offset": "0x1bd510c",
+        "active": true,
+        "hierarchy": [
+          [
+            "Scene",
+            true
+          ],
+          [
+            "ENEMY SPAWN",
+            true
+          ],
+          [
+            "SpawnZones_Room_3",
+            true
+          ],
+          [
+            "Zone_Room_1b",
+            true
+          ]
+        ]
+      }
+    ],
+    "settings_indirection": [],
+    "direct_scene_occurrences_count": 39,
+    "settings_indirection_count": 0
+  },
+  {
+    "component": [
+      "resources.assets",
+      11127
+    ],
+    "script": "Assembly-CSharp/Game.Gameplay.StompGadget",
+    "owner": "GadgetStomp",
+    "clips": [
+      "Back_v1_Elevenlabs"
+    ],
+    "id": "Gadget.Stomp",
+    "settings_path": {
+      "id": "Gadget.Stomp",
+      "settings": {
+        "file": "resources.assets",
+        "path_id": 9886,
+        "class_id": 114,
+        "object_offset": "0x75390f0",
+        "script": "Assembly-CSharp/Game.Settings.SimpleGadgetSettings",
+        "enabled": true,
+        "serialized_name": "Gadget.Stomp",
+        "resources_aliases": [
+          "settings/settings_gadgets"
+        ]
+      },
+      "prefab_path": "Prefabs/Gadgets/GadgetStomp",
+      "path_string_offset": "0x7539150",
+      "resource_manager_pointer_offset": "0x3ae78",
+      "prefab": {
+        "file": "resources.assets",
+        "path_id": 3158,
+        "class_id": 1,
+        "object_offset": "0x72ad7b0",
+        "owner": "GadgetStomp",
+        "owner_pathid": 3158,
+        "owner_active": true,
+        "resources_aliases": [
+          "prefabs/gadgets/gadgetstomp"
+        ]
+      }
+    },
+    "direct_scene_occurrences": [],
+    "settings_indirection": [
+      {
+        "through_id": "Agent.Bruno",
+        "settings_reference_offset": "0x76e9b80",
+        "settings_referencing_object": {
+          "file": "resources.assets",
+          "path_id": 10183,
+          "class_id": 114,
+          "object_offset": "0x76e9a80",
+          "script": "Assembly-CSharp/Game.Settings.PlayerAgentSettings",
+          "enabled": true,
+          "serialized_name": "Agent.Bruno",
+          "resources_aliases": [
+            "settings/settings_agents"
+          ]
+        },
+        "anchor": {
+          "object": {
+            "file": "level4",
+            "path_id": 44106,
+            "class_id": 114,
+            "object_offset": "0x2338dc0",
+            "scene": "Assets/Scenes/<SCENE_DIRECTORY>/Level_Mission_0_Prototype v2.unity",
+            "script": "Assembly-CSharp/Game.Gameplay.GameplayDirector",
+            "enabled": true,
+            "serialized_name": "",
+            "owner": "Scene",
+            "owner_pathid": 242,
+            "owner_active": true
+          },
+          "id_string_offset": "0x2338e00",
+          "active": true,
+          "hierarchy": [
+            [
+              "Scene",
+              true
+            ]
+          ]
+        }
+      },
+      {
+        "through_id": "Agent.Bruno",
+        "settings_reference_offset": "0x76e9b80",
+        "settings_referencing_object": {
+          "file": "resources.assets",
+          "path_id": 10183,
+          "class_id": 114,
+          "object_offset": "0x76e9a80",
+          "script": "Assembly-CSharp/Game.Settings.PlayerAgentSettings",
+          "enabled": true,
+          "serialized_name": "Agent.Bruno",
+          "resources_aliases": [
+            "settings/settings_agents"
+          ]
+        },
+        "anchor": {
+          "object": {
+            "file": "level5",
+            "path_id": 42936,
+            "class_id": 114,
+            "object_offset": "0x19b8de0",
+            "scene": "Assets/Scenes/<SCENE_DIRECTORY>/Level_Mission_1_Prototype v2.unity",
+            "script": "Assembly-CSharp/Game.Gameplay.GameplayDirector",
+            "enabled": true,
+            "serialized_name": "",
+            "owner": "Scene",
+            "owner_pathid": 219,
+            "owner_active": true
+          },
+          "id_string_offset": "0x19b8e20",
+          "active": true,
+          "hierarchy": [
+            [
+              "Scene",
+              true
+            ]
+          ]
+        }
+      },
+      {
+        "through_id": "Agent.Bruno",
+        "settings_reference_offset": "0x76e9b80",
+        "settings_referencing_object": {
+          "file": "resources.assets",
+          "path_id": 10183,
+          "class_id": 114,
+          "object_offset": "0x76e9a80",
+          "script": "Assembly-CSharp/Game.Settings.PlayerAgentSettings",
+          "enabled": true,
+          "serialized_name": "Agent.Bruno",
+          "resources_aliases": [
+            "settings/settings_agents"
+          ]
+        },
+        "anchor": {
+          "object": {
+            "file": "level6",
+            "path_id": 62898,
+            "class_id": 114,
+            "object_offset": "0x28b5fa0",
+            "scene": "Assets/Scenes/<SCENE_DIRECTORY>/Level_Mission_2_Prototype v2.unity",
+            "script": "Assembly-CSharp/Game.Gameplay.GameplayDirector",
+            "enabled": true,
+            "serialized_name": "",
+            "owner": "Scene",
+            "owner_pathid": 513,
+            "owner_active": true
+          },
+          "id_string_offset": "0x28b5fe0",
+          "active": true,
+          "hierarchy": [
+            [
+              "Scene",
+              true
+            ]
+          ]
+        }
+      },
+      {
+        "through_id": "Agent.Bruno",
+        "settings_reference_offset": "0x76e9b80",
+        "settings_referencing_object": {
+          "file": "resources.assets",
+          "path_id": 10183,
+          "class_id": 114,
+          "object_offset": "0x76e9a80",
+          "script": "Assembly-CSharp/Game.Settings.PlayerAgentSettings",
+          "enabled": true,
+          "serialized_name": "Agent.Bruno",
+          "resources_aliases": [
+            "settings/settings_agents"
+          ]
+        },
+        "anchor": {
+          "object": {
+            "file": "level7",
+            "path_id": 53905,
+            "class_id": 114,
+            "object_offset": "0x1bd80b0",
+            "scene": "Assets/Scenes/<SCENE_DIRECTORY>/Sklepeni_1.unity",
+            "script": "Assembly-CSharp/Game.Gameplay.GameplayDirector",
+            "enabled": true,
+            "serialized_name": "",
+            "owner": "Scene",
+            "owner_pathid": 767,
+            "owner_active": true
+          },
+          "id_string_offset": "0x1bd80f0",
+          "active": true,
+          "hierarchy": [
+            [
+              "Scene",
+              true
+            ]
+          ]
+        }
+      }
+    ],
+    "direct_scene_occurrences_count": 0,
+    "settings_indirection_count": 4
+  },
+  {
+    "component": [
+      "resources.assets",
+      11220
+    ],
+    "script": "Assembly-CSharp/Game.Gameplay.ComponentFootSteps",
+    "owner": "Enemy_Mutant_Mouthless",
+    "clips": [
+      "monster_footstep_00_eleven_labs"
+    ],
+    "id": "Agent.Enemy_Mutant_Mounthless",
+    "settings_path": {
+      "id": "Agent.Enemy_Mutant_Mounthless",
+      "settings": {
+        "file": "resources.assets",
+        "path_id": 9992,
+        "class_id": 114,
+        "object_offset": "0x7557800",
+        "script": "Assembly-CSharp/Game.Settings.EnemyAgentSettings",
+        "enabled": true,
+        "serialized_name": "Agent.Enemy_Mutant_Mounthless",
+        "resources_aliases": [
+          "settings/settings_agents"
+        ]
+      },
+      "prefab_path": "Prefabs/Agents/Enemy_Mutant_Mouthless",
+      "path_string_offset": "0x7557880",
+      "resource_manager_pointer_offset": "0x3a924",
+      "prefab": {
+        "file": "resources.assets",
+        "path_id": 4620,
+        "class_id": 1,
+        "object_offset": "0x72c3000",
+        "owner": "Enemy_Mutant_Mouthless",
+        "owner_pathid": 4620,
+        "owner_active": true,
+        "resources_aliases": [
+          "prefabs/agents/enemy_mutant_mouthless"
+        ]
+      }
+    },
+    "direct_scene_occurrences": [
+      {
+        "object": {
+          "file": "level7",
+          "path_id": 53819,
+          "class_id": 114,
+          "object_offset": "0x1bd5020",
+          "scene": "Assets/Scenes/<SCENE_DIRECTORY>/Sklepeni_1.unity",
+          "script": "Assembly-CSharp/Game.Gameplay.SpawnZone",
+          "enabled": true,
+          "serialized_name": "",
+          "owner": "Zone_Room_1b",
+          "owner_pathid": 96,
+          "owner_active": true
+        },
+        "id_string_offset": "0x1bd510c",
+        "active": true,
+        "hierarchy": [
+          [
+            "Scene",
+            true
+          ],
+          [
+            "ENEMY SPAWN",
+            true
+          ],
+          [
+            "SpawnZones_Room_3",
+            true
+          ],
+          [
+            "Zone_Room_1b",
+            true
+          ]
+        ]
+      }
+    ],
+    "settings_indirection": [],
+    "direct_scene_occurrences_count": 39,
+    "settings_indirection_count": 0
+  },
+  {
+    "component": [
+      "resources.assets",
+      11236
+    ],
+    "script": "Assembly-CSharp/Game.Gameplay.Enemy",
+    "owner": "Enemy_Mutant_Mouthless",
+    "clips": [
+      "monster_death_02_eleven_labs",
+      "monster_death_03_eleven_labs",
+      "monster_injury_01_eleven_labs",
+      "monster_injury_03_eleven_labs"
+    ],
+    "id": "Agent.Enemy_Mutant_Mounthless",
+    "settings_path": {
+      "id": "Agent.Enemy_Mutant_Mounthless",
+      "settings": {
+        "file": "resources.assets",
+        "path_id": 9992,
+        "class_id": 114,
+        "object_offset": "0x7557800",
+        "script": "Assembly-CSharp/Game.Settings.EnemyAgentSettings",
+        "enabled": true,
+        "serialized_name": "Agent.Enemy_Mutant_Mounthless",
+        "resources_aliases": [
+          "settings/settings_agents"
+        ]
+      },
+      "prefab_path": "Prefabs/Agents/Enemy_Mutant_Mouthless",
+      "path_string_offset": "0x7557880",
+      "resource_manager_pointer_offset": "0x3a924",
+      "prefab": {
+        "file": "resources.assets",
+        "path_id": 4620,
+        "class_id": 1,
+        "object_offset": "0x72c3000",
+        "owner": "Enemy_Mutant_Mouthless",
+        "owner_pathid": 4620,
+        "owner_active": true,
+        "resources_aliases": [
+          "prefabs/agents/enemy_mutant_mouthless"
+        ]
+      }
+    },
+    "direct_scene_occurrences": [
+      {
+        "object": {
+          "file": "level7",
+          "path_id": 53819,
+          "class_id": 114,
+          "object_offset": "0x1bd5020",
+          "scene": "Assets/Scenes/<SCENE_DIRECTORY>/Sklepeni_1.unity",
+          "script": "Assembly-CSharp/Game.Gameplay.SpawnZone",
+          "enabled": true,
+          "serialized_name": "",
+          "owner": "Zone_Room_1b",
+          "owner_pathid": 96,
+          "owner_active": true
+        },
+        "id_string_offset": "0x1bd510c",
+        "active": true,
+        "hierarchy": [
+          [
+            "Scene",
+            true
+          ],
+          [
+            "ENEMY SPAWN",
+            true
+          ],
+          [
+            "SpawnZones_Room_3",
+            true
+          ],
+          [
+            "Zone_Room_1b",
+            true
+          ]
+        ]
+      }
+    ],
+    "settings_indirection": [],
+    "direct_scene_occurrences_count": 39,
+    "settings_indirection_count": 0
+  },
+  {
+    "component": [
+      "resources.assets",
+      11437
+    ],
+    "script": "Assembly-CSharp/Game.Gameplay.ComponentFootSteps",
+    "owner": "Enemy_Mutant_OneArmed",
+    "clips": [
+      "monster_footstep_00_eleven_labs"
+    ],
+    "id": "Agent.Enemy_Mutant_OneArmed",
+    "settings_path": {
+      "id": "Agent.Enemy_Mutant_OneArmed",
+      "settings": {
+        "file": "resources.assets",
+        "path_id": 10301,
+        "class_id": 114,
+        "object_offset": "0x76f1c70",
+        "script": "Assembly-CSharp/Game.Settings.EnemyAgentSettings",
+        "enabled": true,
+        "serialized_name": "Agent.Enemy_Mutant_OneArmed",
+        "resources_aliases": [
+          "settings/settings_agents"
+        ]
+      },
+      "prefab_path": "Prefabs/Agents/Enemy_Mutant_OneArmed",
+      "path_string_offset": "0x76f1cec",
+      "resource_manager_pointer_offset": "0x3a958",
+      "prefab": {
+        "file": "resources.assets",
+        "path_id": 5071,
+        "class_id": 1,
+        "object_offset": "0x72c9b40",
+        "owner": "Enemy_Mutant_OneArmed",
+        "owner_pathid": 5071,
+        "owner_active": true,
+        "resources_aliases": [
+          "prefabs/agents/enemy_mutant_onearmed"
+        ]
+      }
+    },
+    "direct_scene_occurrences": [
+      {
+        "object": {
+          "file": "level7",
+          "path_id": 53819,
+          "class_id": 114,
+          "object_offset": "0x1bd5020",
+          "scene": "Assets/Scenes/<SCENE_DIRECTORY>/Sklepeni_1.unity",
+          "script": "Assembly-CSharp/Game.Gameplay.SpawnZone",
+          "enabled": true,
+          "serialized_name": "",
+          "owner": "Zone_Room_1b",
+          "owner_pathid": 96,
+          "owner_active": true
+        },
+        "id_string_offset": "0x1bd5164",
+        "active": true,
+        "hierarchy": [
+          [
+            "Scene",
+            true
+          ],
+          [
+            "ENEMY SPAWN",
+            true
+          ],
+          [
+            "SpawnZones_Room_3",
+            true
+          ],
+          [
+            "Zone_Room_1b",
+            true
+          ]
+        ]
+      }
+    ],
+    "settings_indirection": [],
+    "direct_scene_occurrences_count": 21,
+    "settings_indirection_count": 0
+  }
+]

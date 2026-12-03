@@ -1,0 +1,13 @@
+# Storefront disclosure evidence
+
+Observed on **3 December 2026**. The historical observations were retrieved from indexed copies of the publisher's Steam listing. These short excerpts are preserved with their source URLs. A link may now return newer content. No immutable copy or trustworthy timestamp for the disclosure edit was available.
+
+| Source | Observation |
+|---|---|
+| Older indexed English copy of parent App **4709270** | The AI Generated Content Disclosure section said “We used AI tools in Krita for a few placeholder assets that are still in the playtest.” The surrounding text described paint-over work and a planned replacement. It did not mention audio. [Parent Steam listing](https://store.steampowered.com/app/4709270/DEEPWARD/) |
+| Older indexed localized copy of parent App **4709270** | English disclosure text on the localized page also referred to using “an AI diffusion tool in Krita to help create the background for the small capsule shown in search results.” The item was described as temporary. The historical variants have different wording and cannot be confidently ordered. [Indexed localized listing URL](https://store.steampowered.com/app/4709270/DEEPWARD/?curator_clanid=46093913&l=malay) |
+| Later review of parent App **4709270** | The English page returned no match for the disclosure heading when checked. [English parent page](https://store.steampowered.com/app/4709270/DEEPWARD/?l=english) |
+| Review of demo App **5140530** | The accessible demo page also had no matching disclosure heading. No earlier disclosure was located on the demo's own page. [Demo listing](https://store.steampowered.com/app/5140530/?curator_clanid=4777282) |
+| Publisher's itch.io listing | The listed `deepward-win-64.zip` downloadable version was **0.1.3-beta**, shown as **24 July 2026 at 20:35 UTC**, with the content field “No generative AI was used.” [Itch.io listing](https://echofall-games.itch.io/deepward) · [Dated excerpt and archive version record](../phase3/evidence/itch-listing-observation.md) |
+
+The publisher's devlog identifies particular portrait and capsule artwork as hand-painted. That claim has a narrower scope than a claim about all game assets. The historical Steam text describes artwork in the playtest or store imagery. Its relationship to the exact July archive and October demo manifest remains unknown. The audio evidence cannot establish what was disclosed privately, who authored the sounds, or whether anyone omitted information deliberately. The July comparison did not establish that the itch.io disclosure was inaccurate. [Publisher devlog](https://echofallgames.com/devlog/) · [Steamworks Content Survey](https://partner.steamgames.com/doc/gettingstarted/contentsurvey?language=english)

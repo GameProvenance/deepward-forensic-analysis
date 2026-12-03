@@ -1,0 +1,5 @@
+build	metadata_file	string_offset	text	owning_assembly	attributes_start	attributes_end	assembly_token	constructor_index	constructor_metadata_offset
+itch	DEEPWARD_Beta_Data/il2cpp_data/Metadata/global-metadata.dat	0xce343a	Unity.AI.Assistant.Editor	Unity.InputSystem.dll	0xce334b	0xce3480	0x20000001	8605	0x3aedda
+itch	DEEPWARD_Beta_Data/il2cpp_data/Metadata/global-metadata.dat	0xda09d9	Unity.AI.Assistant.Bridge.Editor	UnityEngine.AudioModule.dll	0xd9f0f8	0xda16fe	0x20000001	8605	0x3aedda
+steam	DEEPWARD_Demo_Data/il2cpp_data/Metadata/global-metadata.dat	0xcd0fbc	Unity.AI.Assistant.Editor	Unity.InputSystem.dll	0xcd0ea6	0xcd1002	0x20000001	22090	0x42a698
+steam	DEEPWARD_Demo_Data/il2cpp_data/Metadata/global-metadata.dat	0xd6ca26	Unity.AI.Assistant.Bridge.Editor	UnityEngine.AudioModule.dll	0xd6b113	0xd6d748	0x20000001	22090	0x42a698

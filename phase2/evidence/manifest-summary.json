@@ -1,0 +1,24 @@
+{
+  "manifest": "<STEAM_DEPOTCACHE>/5140531_7052439152766848998.manifest",
+  "manifest_sha256": "fece4f91ffed58506468400e4877011bac410a3d4312ae79a6208ead2998eb92",
+  "depot_id": 5140531,
+  "manifest_id": 7052439152766848998,
+  "creation_time_utc": "2026-10-25T16:49:06+00:00",
+  "names_encrypted": false,
+  "counts": {
+    "file": 82,
+    "directory": 15
+  },
+  "depot_total_bytes": 6379871621,
+  "console_source": "<STEAM_LOGS>/console_log.txt",
+  "console_lines": [
+    [
+      9037,
+      "[2026-12-03 11:40:31] Downloading depot 5140531 (97 files, 3172 MB) ..."
+    ],
+    [
+      9038,
+      "[2026-12-03 11:47:17] Depot download complete : \"<STEAM_DEPOT>\" (manifest 7052439152766848998)"
+    ]
+  ]
+}

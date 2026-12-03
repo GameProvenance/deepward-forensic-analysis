@@ -1,0 +1,22 @@
+{
+  "object_file": "resources.assets",
+  "object_offset": "0x729bf80",
+  "original_path": "Assets/Resources/Videos/Tutorial/Video_Sanity.m4v",
+  "resource": "resources.resource",
+  "resource_offset": "0x4b1edd0",
+  "bytes": 20514390,
+  "sha256": "e410b3400f1bb46f6d1ddd0e8e9638789ed3147bfec7604fe4f562f454d5c0a3",
+  "sample_table_sha256": "cd989e194f1f6c67a0afed7323a450e1d53117c4afb3c9658b1add4a020af17a",
+  "matches_embedded_source_sha256": false,
+  "width": 1920,
+  "height": 1080,
+  "frame_rate": 30.0,
+  "frame_count": 523,
+  "table_rows": 523,
+  "table_range": [
+    0.0,
+    0.93985
+  ],
+  "pixel_table_correlation": 0.9820594808930178,
+  "pixel_table_mean_absolute_error": 0.01264402768872468
+}

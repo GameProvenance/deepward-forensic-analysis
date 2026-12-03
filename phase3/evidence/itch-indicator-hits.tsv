@@ -1,0 +1,43 @@
+file	offset	encoding	term	disposition
+DEEPWARD_Beta_Data/resources.resource	0x1b7c72c	utf-16-le	Gguf	short raw signature candidate; no valid GGUF established
+UnityPlayer.dll	0x1cdba6b	utf-8	.Cursor	Unity cursor API/member name
+UnityPlayer.dll	0x1cdba93	utf-8	.Cursor	Unity cursor API/member name
+UnityPlayer.dll	0x1cdbab3	utf-8	.Cursor	Unity cursor API/member name
+UnityPlayer.dll	0x1cdbad3	utf-8	.Cursor	Unity cursor API/member name
+UnityPlayer.dll	0x1cdbb93	utf-8	.Cursor	Unity cursor API/member name
+UnityPlayer.dll	0x1db6cf8	utf-8	generated with	Unity diagnostic about generating sprites with Full Rect
+GameAssembly.dll	0x310f5d3	utf-8	.Cursor	Unity cursor API/member name
+GameAssembly.dll	0x310f5fb	utf-8	.Cursor	Unity cursor API/member name
+GameAssembly.dll	0x310f62b	utf-8	.Cursor	Unity cursor API/member name
+GameAssembly.dll	0x310f653	utf-8	.Cursor	Unity cursor API/member name
+GameAssembly.dll	0x310f675	utf-8	.Cursor	Unity cursor API/member name
+GameAssembly.dll	0x310f69b	utf-8	.Cursor	Unity cursor API/member name
+GameAssembly.dll	0x310f6e5	utf-8	.Cursor	Unity cursor API/member name
+DEEPWARD_Beta_Data/Plugins/x86_64/nvngx_dlss.dll	0x1ca1d6	utf-8	C2Pa	short substring in binary data; no valid C2PA manifest established
+DEEPWARD_Beta_Data/Plugins/x86_64/nvngx_dlss.dll	0x1d8412	utf-8	gguF	short raw signature candidate; no valid GGUF established
+DEEPWARD_Beta_Data/Plugins/x86_64/nvngx_dlss.dll	0x2a21fe	utf-8	C2pa	short substring in binary data; no valid C2PA manifest established
+DEEPWARD_Beta_Data/Plugins/x86_64/nvngx_dlss.dll	0x323186	utf-8	C2Pa	short substring in binary data; no valid C2PA manifest established
+DEEPWARD_Beta_Data/Plugins/x86_64/nvngx_dlss.dll	0x3b2d3e	utf-8	C2Pa	short substring in binary data; no valid C2PA manifest established
+DEEPWARD_Beta_Data/Plugins/x86_64/nvngx_dlss.dll	0x685495	utf-8	Gguf	short raw signature candidate; no valid GGUF established
+DEEPWARD_Beta_Data/Plugins/x86_64/nvngx_dlss.dll	0x73870d	utf-8	GGuF	short raw signature candidate; no valid GGUF established
+DEEPWARD_Beta_Data/Plugins/x86_64/nvngx_dlss.dll	0x946fa5	utf-8	c2pA	short substring in binary data; no valid C2PA manifest established
+DEEPWARD_Beta_Data/il2cpp_data/Metadata/global-metadata.dat	0xd8da4	utf-8	CompilerGeneratedAttribute	compiler or runtime package metadata
+DEEPWARD_Beta_Data/il2cpp_data/Metadata/global-metadata.dat	0x14470a	utf-8	.cursor	Unity cursor API/member name
+DEEPWARD_Beta_Data/il2cpp_data/Metadata/global-metadata.dat	0x153a05	utf-8	.cursor	Unity cursor API/member name
+DEEPWARD_Beta_Data/il2cpp_data/Metadata/global-metadata.dat	0x153b53	utf-8	.cursor	Unity cursor API/member name
+DEEPWARD_Beta_Data/il2cpp_data/Metadata/global-metadata.dat	0x153be4	utf-8	.cursor	Unity cursor API/member name
+DEEPWARD_Beta_Data/il2cpp_data/Metadata/global-metadata.dat	0x1ef1d0	utf-8	GeneratedCodeAttribute	System.CodeDom or compiler-related identifier
+DEEPWARD_Beta_Data/il2cpp_data/Metadata/global-metadata.dat	0x24b037	utf-8	CompilerGeneratedAttribute	compiler or runtime package metadata
+DEEPWARD_Beta_Data/il2cpp_data/Metadata/global-metadata.dat	0x8035ec	utf-8	CompilerGeneratedAttribute	compiler or runtime package metadata
+DEEPWARD_Beta_Data/il2cpp_data/Metadata/global-metadata.dat	0xce343a	utf-8	Unity.AI.Assistant	Unity assembly attribute; see attribute-owner table
+DEEPWARD_Beta_Data/il2cpp_data/Metadata/global-metadata.dat	0xda09d9	utf-8	Unity.AI.Assistant	Unity assembly attribute; see attribute-owner table
+DEEPWARD_Beta_Data/il2cpp_data/Resources/mscorlib.dll-resources.dat	0x3351f	utf-8	GGUF	short raw signature candidate; no valid GGUF established
+DEEPWARD_Beta_Data/resources.assets.resS	0xff6dab	utf-8	C2PA	short substring in binary data; no valid C2PA manifest established
+DEEPWARD_Beta_Data/sharedassets4.assets.resS	0x1b9d659	utf-8	ggUf	short raw signature candidate; no valid GGUF established
+DEEPWARD_Beta_Data/sharedassets4.assets.resS	0x101f81bc	utf-8	gguf	short raw signature candidate; no valid GGUF established
+DEEPWARD_Beta_Data/sharedassets4.assets.resS	0x1912d71a	utf-8	GGuf	short raw signature candidate; no valid GGUF established
+DEEPWARD_Beta_Data/sharedassets4.assets.resS	0x1b72950c	utf-8	gguf	short raw signature candidate; no valid GGUF established
+DEEPWARD_Beta_Data/sharedassets4.assets.resS	0x2a4c280a	utf-8	GGuf	short raw signature candidate; no valid GGUF established
+DEEPWARD_Beta_Data/sharedassets4.assets.resS	0x2fc3a02b	utf-8	ggUf	short raw signature candidate; no valid GGUF established
+DEEPWARD_Beta_Data/sharedassets4.assets.resS	0x306663e9	utf-8	ggUF	short raw signature candidate; no valid GGUF established
+DEEPWARD_Beta_Data/sharedassets4.assets.resS	0x3cedd87a	utf-8	ggUf	short raw signature candidate; no valid GGUF established

@@ -1,0 +1,9 @@
+serialized_file	build_scene_path	globalgamemanagers_path_offset
+level0	Assets/Scenes/StartScene.unity	0x36a88
+level1	Assets/Scenes/MainMenu.unity	0x36aac
+level2	Assets/Scenes/Sanctuary.unity	0x36acc
+level3	Assets/Scenes/GUI/InGameScreen.unity	0x36af0
+level4	Assets/Scenes/<SCENE_DIRECTORY>/Level_Mission_0_Prototype v2.unity	0x36b18
+level5	Assets/Scenes/<SCENE_DIRECTORY>/Level_Mission_1_Prototype v2.unity	0x36b54
+level6	Assets/Scenes/<SCENE_DIRECTORY>/Level_Mission_2_Prototype v2.unity	0x36b90
+level7	Assets/Scenes/<SCENE_DIRECTORY>/Sklepeni_1.unity	0x36bcc

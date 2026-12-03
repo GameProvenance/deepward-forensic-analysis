@@ -1,0 +1,31 @@
+{
+  "file_path_comparison": {
+    "different_bytes": 51,
+    "identical": 9,
+    "steam_only": 22,
+    "itch_only": 10
+  },
+  "project_structure": {
+    "types.tsv": {
+      "itch_rows": 1984,
+      "steam_rows": 2224,
+      "common_rows_by_name_key": 1917,
+      "itch_only_rows_by_name_key": 67,
+      "steam_only_rows_by_name_key": 307
+    },
+    "methods.tsv": {
+      "itch_rows": 12210,
+      "steam_rows": 14029,
+      "common_rows_by_name_key": 11730,
+      "itch_only_rows_by_name_key": 480,
+      "steam_only_rows_by_name_key": 2299
+    },
+    "project-fields.tsv": {
+      "itch_rows": 10754,
+      "steam_rows": 12731,
+      "common_rows_by_name_key": 10381,
+      "itch_only_rows_by_name_key": 373,
+      "steam_only_rows_by_name_key": 2350
+    }
+  }
+}

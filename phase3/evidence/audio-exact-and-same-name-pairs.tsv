@@ -1,0 +1,424 @@
+itch_key	itch_name	steam_key	steam_name	identical_bank	identical_encoded_frames	identical_decoded_pcm	same_name	classification	itch_codec	steam_codec	itch_duration_s	steam_duration_s	query_build	forward_window_r	forward_full_r	overlap_shorter	lag_ms	query_window_ms
+resources.assets:1001	[300025] Vireth	resources.assets:1278	[300025] Vireth	True	True	True	True	identical_bank	Vorbis	Vorbis	1.880816327	1.880816327	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1002	[320004] Bruno	resources.assets:1279	[320004] Bruno	True	True	True	True	identical_bank	Vorbis	Vorbis	1.959183673	1.959183673	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1002	[320004] Bruno	resources.assets:1581	[320004] Bruno	False	False	False	True	same_name_different_or_unresolved_audio	Vorbis	Vorbis	1.959183673	1.914263039	steam	-0.340695	-0.153085	0.969697	-58.0	180.0
+resources.assets:1003	[300005] Joseph	resources.assets:1280	[300005] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	1.956621315	1.956621315	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1004	[300022] Joseph	resources.assets:1281	[300022] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	2.634807256	2.634807256	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1005	footstep_wood_walk_01	resources.assets:1282	footstep_wood_walk_01	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	0.233583333	0.233583333	itch	0.999995	0.999995	1.0	0.0	175.0
+resources.assets:1006	footstep_metal_low_walk_03	resources.assets:1285	footstep_metal_low_walk_03	True	True	True	True	identical_bank	Vorbis	Vorbis	0.314145833	0.314145833	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1007	footstep_grass_walk_01	resources.assets:1287	footstep_grass_walk_01	True	True	True	True	identical_bank	Vorbis	Vorbis	0.645541667	0.645541667	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1008	Ghoul_Short & Raw 1	resources.assets:1288	Ghoul_Short & Raw 1	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.813645833	1.813645833	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1009	[320204] Bruno	resources.assets:1289	[320204] Bruno	True	True	True	True	identical_bank	Vorbis	Vorbis	5.564081633	5.564081633	itch	1.0	0.999999	1.0	0.0	180.0
+resources.assets:1010	punch_heavy_huge_distorted_04	resources.assets:1290	punch_heavy_huge_distorted_04	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.531437500	0.531437500	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1011	RELOAD_Rechamber_Leaver_Action_stereo	resources.assets:1291	RELOAD_Rechamber_Leaver_Action_stereo	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.335011338	0.335011338	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1012	[320002] Bruno	resources.assets:1292	[320002] Bruno	True	True	True	True	identical_bank	Vorbis	Vorbis	2.570770975	2.570770975	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1012	[320002] Bruno	resources.assets:1321	[320002] Bruno	False	False	False	True	same_name_different_or_unresolved_audio	Vorbis	Vorbis	2.570770975	2.586122449	itch	0.323805	0.0149663	0.947287	151.0	180.0
+resources.assets:1013	footstep_concrete_run_18	resources.assets:1294	footstep_concrete_run_18	True	True	True	True	identical_bank	Vorbis	Vorbis	0.283791667	0.283791667	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1014	bullet_impact_body_thump_07	resources.assets:1295	bullet_impact_body_thump_07	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.460208333	0.460208333	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1015	footstep_gravel_run_02	resources.assets:1296	footstep_gravel_run_02	True	True	True	True	identical_bank	Vorbis	Vorbis	0.309812500	0.309812500	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1016	Torch Swing 6	resources.assets:1297	Torch Swing 6	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	2.145396825	2.145396825	itch	0.999915	0.999868	1.0	0.0	180.0
+resources.assets:1018	[300003] Joseph	resources.assets:1298	[300003] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	1.750204082	1.750204082	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1019	STEPS Wood, Creaky, Walk 05	resources.assets:1299	STEPS Wood, Creaky, Walk 05	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.366009070	0.366009070	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1020	MetalHammer05 - Mono	resources.assets:1300	MetalHammer05 - Mono	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.882993197	1.882993197	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1021	[310016] Bruno	resources.assets:1301	[310016] Bruno	True	True	True	True	identical_bank	Vorbis	Vorbis	2.429387755	2.429387755	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1022	Cock Revolver_01	resources.assets:1302	Cock Revolver_01	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.942312925	0.942312925	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1023	gun_pistol_cock_07	resources.assets:1303	gun_pistol_cock_07	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.566958333	0.566958333	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1024	punch_heavy_huge_distorted_01	resources.assets:1304	punch_heavy_huge_distorted_01	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.483854167	0.483854167	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1025	[320211] Vireth	resources.assets:1305	[320211] Vireth	True	True	True	True	identical_bank	Vorbis	Vorbis	1.227755102	1.227755102	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1026	[310015] Isabeau	resources.assets:1306	[310015] Isabeau	True	True	True	True	identical_bank	Vorbis	Vorbis	1.227755102	1.227755102	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1027	[320212] Bruno	resources.assets:1307	[320212] Bruno	True	True	True	True	identical_bank	Vorbis	Vorbis	2.507755102	2.507755102	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1028	footstep_concrete_run_04	resources.assets:1309	footstep_concrete_run_04	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.285375000	0.285375000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1029	Pistol Holster	resources.assets:1310	Pistol Holster	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.857142857	0.857142857	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1030	Ghoul Long Scream 2	resources.assets:1311	Ghoul Long Scream 2	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.640500000	1.640500000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1031	[320001] Joseph	resources.assets:1312	[320001] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	1.097142857	1.097142857	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1031	[320001] Joseph	resources.assets:1337	[320001] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	1.097142857	1.097142857	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1031	[320001] Joseph	resources.assets:1361	[320001] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	1.097142857	1.097142857	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1032	[310005] Baron	resources.assets:1313	[310005] Baron	True	True	True	True	identical_bank	Vorbis	Vorbis	1.671836735	1.671836735	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1033	CASING_7-62_mm_Hard_Surface_RR2_mono	resources.assets:1314	CASING_7-62_mm_Hard_Surface_RR2_mono	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.056598639	1.056598639	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1034	[310014] Joseph	resources.assets:1315	[310014] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	1.697959184	1.697959184	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1035	[310003] Joseph	resources.assets:1316	[310003] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	1.071020408	1.071020408	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1036	Body Drop 1	resources.assets:1317	Body Drop 1	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.722018141	1.722018141	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1037	item_pickup_swipe_01	resources.assets:1318	item_pickup_swipe_01	False	False	False	True	same_name_similar_waveform	PCM16LE	IMA ADPCM	0.412562500	0.413333333	itch	0.931156	0.930663	1.0	0.5	180.0
+resources.assets:1038	footstep_concrete_walk_02	resources.assets:1319	footstep_concrete_walk_02	True	True	True	True	identical_bank	Vorbis	Vorbis	0.304041667	0.304041667	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1039	IMPACT_Bullet_Metal_01_mono	resources.assets:1320	IMPACT_Bullet_Metal_01_mono	True	True	True	True	identical_bank	Vorbis	Vorbis	0.233469388	0.233469388	itch	1.0	1.0	1.0	0.0	174.5
+resources.assets:1040	[320002] Bruno	resources.assets:1292	[320002] Bruno	False	False	False	True	same_name_different_or_unresolved_audio	Vorbis	Vorbis	2.586122449	2.570770975	steam	0.323805	0.0149663	0.947287	151.0	180.0
+resources.assets:1040	[320002] Bruno	resources.assets:1321	[320002] Bruno	True	True	True	True	identical_bank	Vorbis	Vorbis	2.586122449	2.586122449	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1042	[320209] Vireth	resources.assets:1323	[320209] Vireth	True	True	True	True	identical_bank	Vorbis	Vorbis	4.048979592	4.048979592	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1042	[320209] Vireth	resources.assets:1500	[320209] Vireth	False	False	False	True	same_name_different_or_unresolved_audio	Vorbis	Vorbis	4.048979592	3.894988662	steam	-0.50795	-0.0284826	0.828604	821.5	180.0
+resources.assets:1043	voice_female_b_effort_jump_action_04	resources.assets:1324	voice_female_b_effort_jump_action_04	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.315979167	0.315979167	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1044	[310002] Bruno	resources.assets:1325	[310002] Bruno	True	True	True	True	identical_bank	Vorbis	Vorbis	1.802448980	1.802448980	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1045	[320016] Baron	resources.assets:1326	[320016] Baron	True	True	True	True	identical_bank	Vorbis	Vorbis	1.567346939	1.567346939	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1046	Sword Woosh 20	resources.assets:1327	Sword Woosh 20	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.714671202	0.714671202	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1047	Sword Woosh 18	resources.assets:1328	Sword Woosh 18	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.941337868	0.941337868	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1048	gun_machinegun_auto_heavy_shot_02	resources.assets:1329	gun_machinegun_auto_heavy_shot_02	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.207312500	0.207312500	itch	1.0	1.0	1.0	0.0	155.0
+resources.assets:1049	Sword Woosh 15	resources.assets:1330	Sword Woosh 15	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.885351474	0.885351474	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1051	Alien Hit_01	resources.assets:1331	Alien Hit_01	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	4.038458050	4.038458050	itch	0.999976	0.999942	1.0	0.0	180.0
+resources.assets:1052	IMPACT_Bullet_Metal_08_mono	resources.assets:1332	IMPACT_Bullet_Metal_08_mono	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.702675737	0.702675737	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1053	[300002] Baron	resources.assets:1333	[300002] Baron	True	True	True	True	identical_bank	Vorbis	Vorbis	3.468888889	3.468888889	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1054	ShotGun_Saiga12_Reload	resources.assets:1334	ShotGun_Saiga12_Reload	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.344784580	0.344784580	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1055	footstep_wood_run_03	resources.assets:1335	footstep_wood_run_03	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	0.201979167	0.201979167	itch	0.999991	0.999991	1.0	0.0	151.0
+resources.assets:1056	Blacksmith hitting hammer 3	resources.assets:1336	Blacksmith hitting hammer 3	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.864399093	0.864399093	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1057	[320001] Joseph	resources.assets:1312	[320001] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	1.097142857	1.097142857	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1057	[320001] Joseph	resources.assets:1337	[320001] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	1.097142857	1.097142857	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1057	[320001] Joseph	resources.assets:1361	[320001] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	1.097142857	1.097142857	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1058	[310007] Isabeau	resources.assets:1339	[310007] Isabeau	True	True	True	True	identical_bank	Vorbis	Vorbis	1.724081633	1.724081633	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1059	gun_machinegun_auto_heavy_shot_01	resources.assets:1340	gun_machinegun_auto_heavy_shot_01	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.209000000	0.209000000	itch	1.0	1.0	1.0	0.0	156.5
+resources.assets:1060	CASING_7-62_mm_Hard_Surface_RR1_mono	resources.assets:1341	CASING_7-62_mm_Hard_Surface_RR1_mono	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.122562358	1.122562358	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1061	footstep_grass_run_04	resources.assets:1342	footstep_grass_run_04	True	True	True	True	identical_bank	Vorbis	Vorbis	0.207000000	0.207000000	itch	1.0	1.0	1.0	0.0	155.0
+resources.assets:1062	[300006] Baron	resources.assets:1343	[300006] Baron	True	True	True	True	identical_bank	Vorbis	Vorbis	1.854693878	1.854693878	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1063	whoosh_swish_high_big_01	resources.assets:1345	whoosh_swish_high_big_01	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.190916667	0.190916667	itch	1.0	1.0	1.0	0.0	142.5
+resources.assets:1064	[310018] Tony	resources.assets:1346	[310018] Tony	True	True	True	True	identical_bank	Vorbis	Vorbis	2.429387755	2.429387755	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1065	gun_machinegun_auto_heavy_shot_05	resources.assets:1347	gun_machinegun_auto_heavy_shot_05	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.200625000	0.200625000	itch	1.0	1.0	1.0	0.0	150.0
+resources.assets:1066	[310012] Joseph	resources.assets:1348	[310012] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	1.842063492	1.842063492	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1068	footstep_concrete_walk_18	resources.assets:1349	footstep_concrete_walk_18	True	True	True	True	identical_bank	Vorbis	Vorbis	0.270000000	0.270000000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1069	footstep_dirt_walk_run_08	resources.assets:1350	footstep_dirt_walk_run_08	True	True	True	True	identical_bank	Vorbis	Vorbis	0.248000000	0.248000000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1070	Zombie_12 - Aggressive	resources.assets:1351	Zombie_12 - Aggressive	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.637062500	0.637062500	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1071	Sword Woosh 7	resources.assets:1352	Sword Woosh 7	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.896009070	0.896009070	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1072	[320018] Bruno	resources.assets:1353	[320018] Bruno	True	True	True	True	identical_bank	Vorbis	Vorbis	2.351020408	2.351020408	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1073	STEPS Wood, Creaky, Walk 04	resources.assets:1354	STEPS Wood, Creaky, Walk 04	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.360997732	0.360997732	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1074	STEPS Wood, Creaky, Walk 01	resources.assets:1355	STEPS Wood, Creaky, Walk 01	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.395011338	0.395011338	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1075	Sword Woosh 1	resources.assets:1356	Sword Woosh 1	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.797006803	0.797006803	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1076	Heavy sword woosh 10	resources.assets:1357	Heavy sword woosh 10	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.944013605	0.944013605	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1077	Pistol Draw	resources.assets:1358	Pistol Draw	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.750000000	0.750000000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1078	footstep_dirt_walk_run_05	resources.assets:1360	footstep_dirt_walk_run_05	True	True	True	True	identical_bank	Vorbis	Vorbis	0.202000000	0.202000000	itch	1.0	1.0	1.0	0.0	151.5
+resources.assets:1079	[320001] Joseph	resources.assets:1312	[320001] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	1.097142857	1.097142857	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1079	[320001] Joseph	resources.assets:1337	[320001] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	1.097142857	1.097142857	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1079	[320001] Joseph	resources.assets:1361	[320001] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	1.097142857	1.097142857	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1080	[310004] Bruno	resources.assets:1362	[310004] Bruno	True	True	True	True	identical_bank	Vorbis	Vorbis	3.631020408	3.631020408	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1081	gun_revolver_pistol_shot_04	resources.assets:1363	gun_revolver_pistol_shot_04	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	2.200000000	2.200000000	itch	0.999992	0.999982	1.0	0.0	180.0
+resources.assets:1082	[300032] Bruno	resources.assets:1364	[300032] Bruno	True	True	True	True	identical_bank	Vorbis	Vorbis	3.395918367	3.395918367	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1083	BigBluntingImpact - Mono	resources.assets:1365	BigBluntingImpact - Mono	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.654013605	0.654013605	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1084	Ghoul Guttural Growl	resources.assets:1366	Ghoul Guttural Growl	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.875479167	1.875479167	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1085	Zombie_7	resources.assets:1367	Zombie_7	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.188937500	1.188937500	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1086	unsheathe_sword_with_ringout	resources.assets:1368	unsheathe_sword_with_ringout	True	True	True	True	identical_bank	Vorbis	Vorbis	2.404666667	2.404666667	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1087	M107A1_OneShot_1	resources.assets:1369	M107A1_OneShot_1	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.618833333	1.618833333	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1088	[300027] Joseph	resources.assets:1370	[300027] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	2.245034014	2.245034014	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1089	[310008] Bruno	resources.assets:1371	[310008] Bruno	True	True	True	True	identical_bank	Vorbis	Vorbis	3.552653061	3.552653061	itch	1.0	0.999999	1.0	0.0	180.0
+resources.assets:1090	Alien Death_02	resources.assets:1372	Alien Death_02	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	4.240385488	4.240385488	itch	0.999741	0.999731	1.0	0.0	180.0
+resources.assets:1091	Fire bolt 2	resources.assets:1373	Fire bolt 2	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	2.769229025	2.769229025	itch	0.999994	0.999992	1.0	0.0	180.0
+resources.assets:1092	[320003] Tony	resources.assets:1374	[320003] Tony	True	True	True	True	identical_bank	Vorbis	Vorbis	1.306122449	1.306122449	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1093	[300026] Joseph	resources.assets:1375	[300026] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	1.880816327	1.880816327	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1094	MARTIAL_ARTS_Kick_Punch_RR6_mono	resources.assets:1376	MARTIAL_ARTS_Kick_Punch_RR6_mono	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.246621315	0.246621315	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1095	Revolver Holster	resources.assets:1377	Revolver Holster	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.285714286	1.285714286	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1096	footstep_metal_low_walk_02	resources.assets:1378	footstep_metal_low_walk_02	True	True	True	True	identical_bank	Vorbis	Vorbis	0.373666667	0.373666667	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1097	SWORD_Hit_Armor_Hard_RR6_mono	resources.assets:1379	SWORD_Hit_Armor_Hard_RR6_mono	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.027437642	1.027437642	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1098	bullet_impact_metal_light_03	resources.assets:1380	bullet_impact_metal_light_03	True	True	True	True	identical_bank	Vorbis	Vorbis	1.368916667	1.368916667	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1099	voice_female_a_breath_run_loop	resources.assets:1381	voice_female_a_breath_run_loop	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	5.699270833	5.699270833	itch	0.996701	0.996551	1.0	0.0	180.0
+resources.assets:1100	[310010] Bruno	resources.assets:1382	[310010] Bruno	True	True	True	True	identical_bank	Vorbis	Vorbis	5.328526077	5.328526077	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1101	footstep_metal_low_walk_01	resources.assets:1383	footstep_metal_low_walk_01	True	True	True	True	identical_bank	Vorbis	Vorbis	0.336479167	0.336479167	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1102	IMPACT_Bullet_Metal_06_mono	resources.assets:1385	IMPACT_Bullet_Metal_06_mono	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.553083900	0.553083900	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1103	gun_machinegun_auto_heavy_shot_04	resources.assets:1387	gun_machinegun_auto_heavy_shot_04	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.198354167	0.198354167	itch	1.0	1.0	1.0	0.0	148.5
+resources.assets:1104	Ghoul_Short & Raw 6	resources.assets:1388	Ghoul_Short & Raw 6	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.543645833	1.543645833	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1105	gun_pistol_dry_fire_06	resources.assets:1389	gun_pistol_dry_fire_06	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.113229167	0.113229167	itch	1.0	1.0	1.0	0.0	84.5
+resources.assets:1106	voice_male_b_hurt_pain_set_5_15	resources.assets:1390	voice_male_b_hurt_pain_set_5_15	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.554875000	0.554875000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1107	gun_revolver_pistol_cylinder_close_03	resources.assets:1392	gun_revolver_pistol_cylinder_close_03	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.134812500	0.134812500	itch	1.0	1.0	1.0	0.0	100.5
+resources.assets:1108	footstep_sand_slide_04	resources.assets:1393	footstep_sand_slide_04	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.150000000	1.150000000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1109	Hit_Wood 02	resources.assets:1394	Hit_Wood 02	False	False	False	True	probable_reencoding	PCM16LE	IMA ADPCM	1.502653061	1.503492063	itch	0.998419	0.998174	1.0	0.0	180.0
+resources.assets:1110	PostEffect2	resources.assets:1395	PostEffect2	False	False	False	True	probable_reencoding	Vorbis	IMA ADPCM	5.571428571	5.572789116	itch	0.998096	0.989178	1.0	0.0	180.0
+resources.assets:1111	Ghoul Long Scream 1	resources.assets:1396	Ghoul Long Scream 1	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	2.140479167	2.140479167	itch	0.999977	0.999939	1.0	0.0	180.0
+resources.assets:1112	footstep_grass_walk_03	resources.assets:1397	footstep_grass_walk_03	True	True	True	True	identical_bank	Vorbis	Vorbis	0.536104167	0.536104167	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1113	Torch Swing 1	resources.assets:1400	Torch Swing 1	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.545102041	1.545102041	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1114	[320014] Joseph	resources.assets:1401	[320014] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	1.332244898	1.332244898	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1115	[300007] Joseph	resources.assets:1402	[300007] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	1.340793651	1.340793651	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1116	Rock 7	resources.assets:1403	Rock 7	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.797324263	0.797324263	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1117	[300004] Baron	resources.assets:1404	[300004] Baron	True	True	True	True	identical_bank	Vorbis	Vorbis	3.063537415	3.063537415	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1118	footstep_dirt_walk_run_07	resources.assets:1405	footstep_dirt_walk_run_07	True	True	True	True	identical_bank	Vorbis	Vorbis	0.287500000	0.287500000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1119	SWORD_Hit_Armor_Hard_RR7_mono	resources.assets:1406	SWORD_Hit_Armor_Hard_RR7_mono	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.025215420	1.025215420	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1120	footstep_wood_land_v2_01	resources.assets:1407	footstep_wood_land_v2_01	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.424145833	0.424145833	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1121	Glass 1	resources.assets:1408	Glass 1	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.926961451	0.926961451	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1122	[320019] Baron	resources.assets:1409	[320019] Baron	True	True	True	True	identical_bank	Vorbis	Vorbis	1.332244898	1.332244898	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1123	[300023] Vireth	resources.assets:1410	[300023] Vireth	True	True	True	True	identical_bank	Vorbis	Vorbis	3.631020408	3.631020408	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1125	gun_machinegun_auto_heavy_reload_02	resources.assets:1411	gun_machinegun_auto_heavy_reload_02	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.170583333	1.170583333	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1126	gun_machinegun_auto_heavy_shot_03	resources.assets:1412	gun_machinegun_auto_heavy_shot_03	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.195791667	0.195791667	itch	1.0	1.0	1.0	0.0	146.5
+resources.assets:1127	[320011] Vireth	resources.assets:1413	[320011] Vireth	True	True	True	True	identical_bank	Vorbis	Vorbis	6.794512472	6.794512472	itch	1.0	0.999998	1.0	0.0	180.0
+resources.assets:1128	[310019] Baron	resources.assets:1414	[310019] Baron	True	True	True	True	identical_bank	Vorbis	Vorbis	5.198367347	5.198367347	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1129	Fire bolt 3	resources.assets:1415	Fire bolt 3	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	2.769229025	2.769229025	itch	0.999992	0.999992	1.0	0.0	180.0
+resources.assets:1130	[310001] Joseph	resources.assets:1416	[310001] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	2.089795918	2.089795918	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1131	gun_rifle_grab_pickup_01	resources.assets:1417	gun_rifle_grab_pickup_01	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.411958333	0.411958333	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1132	UTS15_manipulated	resources.assets:1418	UTS15_manipulated	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.873854875	0.873854875	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1133	[320210] Joseph	resources.assets:1419	[320210] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	0.862040816	0.862040816	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1133	[320210] Joseph	resources.assets:1482	[320012] Joseph	False	True	True	False	identical_decoded_samples	Vorbis	Vorbis	0.862040816	0.862040816	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1134	voice_male_b_hurt_pain_set_5_16	resources.assets:1420	voice_male_b_hurt_pain_set_5_16	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.550000000	0.550000000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1135	footstep_wood_walk_03	resources.assets:1421	footstep_wood_walk_03	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	0.205083333	0.205083333	itch	0.999994	0.999994	1.0	0.0	153.5
+resources.assets:1136	Plastic Foley Impact 1	resources.assets:1422	Plastic Foley Impact 1	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.000000000	1.000000000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1137	gun_revolver_pistol_shot_01	resources.assets:1423	gun_revolver_pistol_shot_01	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	2.245375000	2.245375000	itch	0.999985	0.999977	1.0	0.0	180.0
+resources.assets:1138	[300031] Joseph	resources.assets:1424	[300031] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	3.811882086	3.811882086	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1139	[320104] Tony	resources.assets:1425	[320104] Tony	True	True	True	True	identical_bank	Vorbis	Vorbis	1.701700680	1.701700680	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1140	Alien Growl_04	resources.assets:1426	Alien Growl_04	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	2.740385488	2.740385488	itch	0.999809	0.999818	1.0	0.0	180.0
+resources.assets:1141	Zombie_2 - Growl	resources.assets:1427	Zombie_2 - Growl	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.668895833	1.668895833	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1142	AR Draw	resources.assets:1428	AR Draw	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.178571429	1.178571429	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1143	gun_revolver_pistol_shot_03	resources.assets:1429	gun_revolver_pistol_shot_03	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	2.319500000	2.319500000	itch	0.999992	0.999987	1.0	0.0	180.0
+resources.assets:1144	[320008] Baron	resources.assets:1430	[320008] Baron	True	True	True	True	identical_bank	Vorbis	Vorbis	1.802448980	1.802448980	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1144	[320008] Baron	resources.assets:1436	[320008] Baron	True	True	True	True	identical_bank	Vorbis	Vorbis	1.802448980	1.802448980	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1144	[320008] Baron	resources.assets:1498	[320008] Baron	True	True	True	True	identical_bank	Vorbis	Vorbis	1.802448980	1.802448980	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1145	gun_machinegun_auto_heavy_shot_06	resources.assets:1431	gun_machinegun_auto_heavy_shot_06	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.213250000	0.213250000	itch	1.0	1.0	1.0	0.0	159.5
+resources.assets:1146	[300010] Baron	resources.assets:1433	[300010] Baron	True	True	True	True	identical_bank	Vorbis	Vorbis	5.035736961	5.035736961	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1147	AR Holster	resources.assets:1434	AR Holster	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.857142857	0.857142857	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1148	Rock 8	resources.assets:1435	Rock 8	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.862925170	0.862925170	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1149	[320008] Baron	resources.assets:1430	[320008] Baron	True	True	True	True	identical_bank	Vorbis	Vorbis	1.802448980	1.802448980	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1149	[320008] Baron	resources.assets:1436	[320008] Baron	True	True	True	True	identical_bank	Vorbis	Vorbis	1.802448980	1.802448980	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1149	[320008] Baron	resources.assets:1498	[320008] Baron	True	True	True	True	identical_bank	Vorbis	Vorbis	1.802448980	1.802448980	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1150	[320009] Joseph	resources.assets:1437	[320009] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	2.586122449	2.586122449	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1151	[320207] Joseph	resources.assets:1438	[320207] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	4.339909297	4.339909297	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1152	[320114] Vireth	resources.assets:1439	[320114] Vireth	True	True	True	True	identical_bank	Vorbis	Vorbis	2.272653061	2.272653061	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1153	footstep_concrete_run_01	resources.assets:1441	footstep_concrete_run_01	True	True	True	True	identical_bank	Vorbis	Vorbis	0.232979167	0.232979167	itch	1.0	1.0	1.0	0.0	174.0
+resources.assets:1154	[320020] Joseph	resources.assets:1442	[320020] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	2.220408163	2.220408163	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1154	[320020] Joseph	resources.assets:1514	[320020] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	2.220408163	2.220408163	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1154	[320020] Joseph	resources.assets:1602	[320020] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	2.220408163	2.220408163	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1155	Male running loop (Brething) 3	resources.assets:1443	Male running loop (Brething) 3	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	3.250680272	3.250680272	itch	0.99992	0.999851	1.0	0.0	180.0
+resources.assets:1156	Zombie_11 - Aggressive	resources.assets:1444	Zombie_11 - Aggressive	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.842520833	0.842520833	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1157	M134 Rotate [END]	resources.assets:1445	M134 Rotate [END]	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.101354167	1.101354167	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1158	Glass 7	resources.assets:1446	Glass 7	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.150566893	1.150566893	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1159	Ghoul_Short & Raw 12	resources.assets:1447	Ghoul_Short & Raw 12	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.684520833	0.684520833	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1160	[320102] Isabeau	resources.assets:1448	[320102] Isabeau	True	True	True	True	identical_bank	Vorbis	Vorbis	0.522448980	0.522448980	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1161	gun_machinegun_auto_heavy_shot_08	resources.assets:1449	gun_machinegun_auto_heavy_shot_08	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.190270833	0.190270833	itch	1.0	1.0	1.0	0.0	142.5
+resources.assets:1162	Alien Death_01	resources.assets:1450	Alien Death_01	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	4.240385488	4.240385488	itch	0.999679	0.999733	1.0	0.0	180.0
+resources.assets:1163	voice_male_b_effort_jump_09	resources.assets:1451	voice_male_b_effort_jump_09	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.412000000	0.412000000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1164	FireExplosion4	resources.assets:1452	FireExplosion4	False	False	False	True	probable_reencoding	Vorbis	IMA ADPCM	2.571428571	2.571609977	itch	0.99967	0.999454	1.0	0.0	180.0
+resources.assets:1165	bullet_impact_dirt_01	resources.assets:1454	bullet_impact_dirt_01	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.488854167	0.488854167	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1166	footstep_concrete_walk_20	resources.assets:1455	footstep_concrete_walk_20	True	True	True	True	identical_bank	Vorbis	Vorbis	0.302687500	0.302687500	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1167	footstep_concrete_run_06	resources.assets:1456	footstep_concrete_run_06	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.330000000	0.330000000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1168	voice_male_b_hurt_pain_set_5_17	resources.assets:1457	voice_male_b_hurt_pain_set_5_17	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.591250000	0.591250000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1169	[320108] Joseph	resources.assets:1458	[320108] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	4.362448980	4.362448980	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1170	bullet_impact_rock_07	resources.assets:1459	bullet_impact_rock_07	True	True	True	True	identical_bank	Vorbis	Vorbis	0.360000000	0.360000000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1171	voice_male_b_effort_jump_08	resources.assets:1460	voice_male_b_effort_jump_08	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.410000000	0.410000000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1172	Zombie_10 - Aggressive	resources.assets:1461	Zombie_10 - Aggressive	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.724125000	0.724125000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1173	Body Drop 3	resources.assets:1462	Body Drop 3	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.829342404	1.829342404	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1174	Body Drop 4	resources.assets:1463	Body Drop 4	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.938004535	1.938004535	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1175	[300017] Isabeau	resources.assets:1464	[300017] Isabeau	True	True	True	True	identical_bank	Vorbis	Vorbis	2.037551020	2.037551020	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1176	footstep_gravel_walk_13	resources.assets:1465	footstep_gravel_walk_13	True	True	True	True	identical_bank	Vorbis	Vorbis	0.566666667	0.566666667	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1177	[300016] Joseph	resources.assets:1466	[300016] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	1.750204082	1.750204082	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1178	[320208] Baron	resources.assets:1467	[320208] Baron	True	True	True	True	identical_bank	Vorbis	Vorbis	2.089795918	2.089795918	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1178	[320208] Baron	resources.assets:1478	[320208] Baron	False	False	False	True	same_name_similar_waveform	Vorbis	Vorbis	2.089795918	1.802448980	steam	1.0	1.0	1.0	0.0	180.0
+resources.assets:1179	Alien Die!	resources.assets:1468	Alien Die!	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	2.711541950	2.711541950	itch	0.999779	0.999813	1.0	0.0	180.0
+resources.assets:1180	footstep_metal_low_run_03	resources.assets:1469	footstep_metal_low_run_03	True	True	True	True	identical_bank	Vorbis	Vorbis	0.317125000	0.317125000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1181	[320007] Bruno	resources.assets:1471	[320007] Bruno	True	True	True	True	identical_bank	Vorbis	Vorbis	6.034285714	6.034285714	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1182	IMPACT_Metal_Cling_Dual_Tone_mono	resources.assets:1472	IMPACT_Metal_Cling_Dual_Tone_mono	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.789092971	0.789092971	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1183	punch_heavy_huge_distorted_03	resources.assets:1473	punch_heavy_huge_distorted_03	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.422625000	0.422625000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1184	Zombie_4 - Growl	resources.assets:1474	Zombie_4 - Growl	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	2.690083333	2.690083333	itch	0.99999	0.999984	1.0	0.0	180.0
+resources.assets:1185	voice_male_b_effort_jump_02	resources.assets:1475	voice_male_b_effort_jump_02	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.246166667	0.246166667	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1186	etfx_explosion_rocket	resources.assets:1476	etfx_explosion_rocket	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.150000000	1.150000000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1187	[300018] Joseph	resources.assets:1477	[300018] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	2.115918367	2.115918367	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1188	[320208] Baron	resources.assets:1467	[320208] Baron	False	False	False	True	same_name_similar_waveform	Vorbis	Vorbis	1.802448980	2.089795918	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1188	[320208] Baron	resources.assets:1478	[320208] Baron	True	True	True	True	identical_bank	Vorbis	Vorbis	1.802448980	1.802448980	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1189	Ghoul_Short & Raw 11	resources.assets:1479	Ghoul_Short & Raw 11	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.684520833	0.684520833	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1190	[300019] Vireth	resources.assets:1480	[300019] Vireth	True	True	True	True	identical_bank	Vorbis	Vorbis	4.127346939	4.127346939	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1191	voice_female_b_effort_jump_action_01	resources.assets:1481	voice_female_b_effort_jump_action_01	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.270250000	0.270250000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1192	[320012] Joseph	resources.assets:1419	[320210] Joseph	False	True	True	False	identical_decoded_samples	Vorbis	Vorbis	0.862040816	0.862040816	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1192	[320012] Joseph	resources.assets:1482	[320012] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	0.862040816	0.862040816	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1192	[320012] Joseph	resources.assets:1545	[320012] Joseph	False	False	False	True	same_name_different_or_unresolved_audio	Vorbis	Vorbis	0.862040816	3.892244898	itch	-0.599668	-0.502008	0.936195	-55.0	180.0
+resources.assets:1193	Zombie_1 - Growl	resources.assets:1484	Zombie_1 - Growl	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.596895833	1.596895833	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1194	etfx_explosion_nuke	resources.assets:1485	etfx_explosion_nuke	True	True	True	True	identical_bank	Vorbis	Vorbis	2.000000000	2.000000000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1195	footstep_grass_run_01	resources.assets:1486	footstep_grass_run_01	True	True	True	True	identical_bank	Vorbis	Vorbis	0.320666667	0.320666667	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1196	Asylum_Gore_Slash_2	resources.assets:1487	Asylum_Gore_Slash_2	False	False	False	True	probable_reencoding	Vorbis	IMA ADPCM	6.183854167	6.184000000	itch	0.999969	0.999963	1.0	0.0	180.0
+resources.assets:1197	[300020] Joseph	resources.assets:1488	[300020] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	7.366530612	7.366530612	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1198	voice_female_b_hurt_pain_12	resources.assets:1489	voice_female_b_hurt_pain_12	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.489458333	0.489458333	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1199	[320106] Tony	resources.assets:1490	[320106] Tony	True	True	True	True	identical_bank	Vorbis	Vorbis	5.955918367	5.955918367	itch	1.0	0.999999	1.0	0.0	180.0
+resources.assets:1200	Alien Attack_02	resources.assets:1491	Alien Attack_02	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	5.653854875	5.653854875	itch	0.999754	0.999739	1.0	0.0	180.0
+resources.assets:1201	Glass 3	resources.assets:1492	Glass 3	False	False	False	True	probable_reencoding	PCM16LE	IMA ADPCM	1.018616780	1.018775510	itch	0.996245	0.981743	1.0	0.0	180.0
+resources.assets:1202	Ghoul_Short & Raw 9	resources.assets:1493	Ghoul_Short & Raw 9	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.684520833	0.684520833	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1203	gun_machinegun_auto_heavy_shot_00_tail_only_01	resources.assets:1494	gun_machinegun_auto_heavy_shot_00_tail_only_01	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	2.015458333	2.015458333	itch	0.999982	0.999964	1.0	0.0	180.0
+resources.assets:1204	[320015] Vireth	resources.assets:1495	[320015] Vireth	True	True	True	True	identical_bank	Vorbis	Vorbis	4.048979592	4.048979592	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1205	[300024] Tony	resources.assets:1496	[300024] Tony	True	True	True	True	identical_bank	Vorbis	Vorbis	1.060158730	1.060158730	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1206	bullet_impact_metal_heavy_01	resources.assets:1497	bullet_impact_metal_heavy_01	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.973125000	0.973125000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1207	[320008] Baron	resources.assets:1430	[320008] Baron	True	True	True	True	identical_bank	Vorbis	Vorbis	1.802448980	1.802448980	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1207	[320008] Baron	resources.assets:1436	[320008] Baron	True	True	True	True	identical_bank	Vorbis	Vorbis	1.802448980	1.802448980	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1207	[320008] Baron	resources.assets:1498	[320008] Baron	True	True	True	True	identical_bank	Vorbis	Vorbis	1.802448980	1.802448980	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1208	UTS15_reload_8	resources.assets:1499	UTS15_reload_8	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.556984127	1.556984127	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1209	[320209] Vireth	resources.assets:1323	[320209] Vireth	False	False	False	True	same_name_different_or_unresolved_audio	Vorbis	Vorbis	3.894988662	4.048979592	itch	-0.50795	-0.0284826	0.828604	821.5	180.0
+resources.assets:1209	[320209] Vireth	resources.assets:1500	[320209] Vireth	True	True	True	True	identical_bank	Vorbis	Vorbis	3.894988662	3.894988662	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1210	footstep_grass_run_03	resources.assets:1502	footstep_grass_run_03	True	True	True	True	identical_bank	Vorbis	Vorbis	0.361916667	0.361916667	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1211	Alien Attack_03	resources.assets:1503	Alien Attack_03	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	5.653854875	5.653854875	itch	0.999946	0.999923	1.0	0.0	180.0
+resources.assets:1212	Revolver Draw	resources.assets:1504	Revolver Draw	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.714285714	1.714285714	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1213	Asylum_Gore_Slash	resources.assets:1506	Asylum_Gore_Slash	False	False	False	True	probable_reencoding	Vorbis	IMA ADPCM	3.143625000	3.144000000	itch	0.997299	0.994953	1.0	0.0	180.0
+resources.assets:1214	M107A1_OneShot_2	resources.assets:1507	M107A1_OneShot_2	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.604062500	1.604062500	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1215	polygon_explosion_energynuke2	resources.assets:1508	polygon_explosion_energynuke2	True	True	True	True	identical_bank	Vorbis	Vorbis	1.146500000	1.146500000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1216	Ghoul Screams 2	resources.assets:1509	Ghoul Screams 2	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	2.653395833	2.653395833	itch	0.999964	0.999963	1.0	0.0	180.0
+resources.assets:1217	[320010] Baron	resources.assets:1510	[320010] Baron	True	True	True	True	identical_bank	Vorbis	Vorbis	2.951836735	2.951836735	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1218	FIRE_Campfire_Active_Smooth_01_loop_mono	resources.assets:1511	FIRE_Campfire_Active_Smooth_01_loop_mono	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	5.981315193	5.981315193	itch	0.998676	0.999115	1.0	0.0	180.0
+resources.assets:1219	[310011] Bruno	resources.assets:1513	[310011] Bruno	True	True	True	True	identical_bank	Vorbis	Vorbis	7.471020408	7.471020408	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1220	[320020] Joseph	resources.assets:1442	[320020] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	2.220408163	2.220408163	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1220	[320020] Joseph	resources.assets:1514	[320020] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	2.220408163	2.220408163	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1220	[320020] Joseph	resources.assets:1602	[320020] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	2.220408163	2.220408163	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1221	[320017] Tony	resources.assets:1515	[320017] Tony	True	True	True	True	identical_bank	Vorbis	Vorbis	1.176122449	1.176122449	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1223	Alien Growl_03	resources.assets:1516	Alien Growl_03	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.471156463	1.471156463	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1224	M134 Rotate [LOOP]	resources.assets:1517	M134 Rotate [LOOP]	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	8.810583333	8.810583333	itch	0.999883	0.999847	1.0	0.0	180.0
+resources.assets:1225	footstep_concrete_run_05	resources.assets:1518	footstep_concrete_run_05	True	True	True	True	identical_bank	Vorbis	Vorbis	0.300000000	0.300000000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1226	Sword Woosh 14	resources.assets:1519	Sword Woosh 14	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.672018141	0.672018141	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1227	footstep_concrete_walk_22	resources.assets:1520	footstep_concrete_walk_22	True	True	True	True	identical_bank	Vorbis	Vorbis	0.271437500	0.271437500	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1228	footstep_snow_land_03	resources.assets:1521	footstep_snow_land_03	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.555666667	0.555666667	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1229	IMPACT_Bullet_Metal_07_mono	resources.assets:1523	IMPACT_Bullet_Metal_07_mono	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.553106576	0.553106576	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1230	[320113] Tony	resources.assets:1524	[320113] Tony	True	True	True	True	identical_bank	Vorbis	Vorbis	1.058820862	1.058820862	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1231	voice_male_b_hurt_pain_set_3_03	resources.assets:1526	voice_male_b_hurt_pain_set_3_03	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.313812500	0.313812500	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1232	[310013] Bruno	resources.assets:1527	[310013] Bruno	True	True	True	True	identical_bank	Vorbis	Vorbis	5.281111111	5.281111111	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1233	gun_machinegun_auto_heavy_shot_07	resources.assets:1530	gun_machinegun_auto_heavy_shot_07	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.198541667	0.198541667	itch	1.0	1.0	1.0	0.0	148.5
+resources.assets:1234	[320013] Baron	resources.assets:1531	[320013] Baron	True	True	True	True	identical_bank	Vorbis	Vorbis	4.858775510	4.858775510	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1235	[300030] Bruno	resources.assets:1532	[300030] Bruno	True	True	True	True	identical_bank	Vorbis	Vorbis	1.306122449	1.306122449	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1236	[320105] Tony	resources.assets:1534	[320105] Tony	True	True	True	True	identical_bank	Vorbis	Vorbis	4.832653061	4.832653061	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1238	PortalIn	resources.assets:1535	PortalIn	False	False	False	True	probable_reencoding	Vorbis	IMA ADPCM	3.441281250	3.442000000	itch	0.997966	0.993587	1.0	0.0	180.0
+resources.assets:1239	footstep_wood_run_04	resources.assets:1536	footstep_wood_run_04	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.161979167	0.161979167	itch	1.0	1.0	1.0	0.0	121.0
+resources.assets:1240	footstep_concrete_walk_21	resources.assets:1538	footstep_concrete_walk_21	True	True	True	True	identical_bank	Vorbis	Vorbis	0.356333333	0.356333333	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1241	footstep_metal_low_run_04	resources.assets:1539	footstep_metal_low_run_04	True	True	True	True	identical_bank	Vorbis	Vorbis	0.255291667	0.255291667	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1242	Alien Death_04	resources.assets:1540	Alien Death_04	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	5.653854875	5.653854875	itch	0.999782	0.999726	1.0	0.0	180.0
+resources.assets:1243	[310017] Joseph	resources.assets:1541	[310017] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	6.635102041	6.635102041	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1244	footstep_wood_run_02	resources.assets:1543	footstep_wood_run_02	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	0.211166667	0.211166667	itch	0.999991	0.999991	1.0	0.0	158.0
+resources.assets:1245	[320012] Joseph	resources.assets:1482	[320012] Joseph	False	False	False	True	same_name_different_or_unresolved_audio	Vorbis	Vorbis	3.892244898	0.862040816	steam	-0.599668	-0.502008	0.936195	-55.0	180.0
+resources.assets:1245	[320012] Joseph	resources.assets:1545	[320012] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	3.892244898	3.892244898	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1246	Sword Woosh 10	resources.assets:1546	Sword Woosh 10	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.956009070	0.956009070	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1247	Ghoul_Short & Raw 15	resources.assets:1547	Ghoul_Short & Raw 15	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	2.395770833	2.395770833	itch	0.999972	0.999942	1.0	0.0	180.0
+resources.assets:1248	footstep_concrete_land_10	resources.assets:1548	footstep_concrete_land_10	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.440000000	0.440000000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1249	Bloody Axe Impact 9	resources.assets:1549	Bloody Axe Impact 9	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.565351474	0.565351474	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1250	gun_machinegun_auto_heavy_reload_01	resources.assets:1550	gun_machinegun_auto_heavy_reload_01	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.225333333	1.225333333	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1251	Glass 4	resources.assets:1551	Glass 4	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.889319728	0.889319728	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1252	footstep_concrete_walk_05	resources.assets:1552	footstep_concrete_walk_05	True	True	True	True	identical_bank	Vorbis	Vorbis	0.213395833	0.213395833	itch	1.0	1.0	1.0	0.0	159.5
+resources.assets:1253	SWORD_Hit_Armor_Hard_RR8_mono	resources.assets:1553	SWORD_Hit_Armor_Hard_RR8_mono	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.038095238	1.038095238	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1254	gun_revolver_pistol_shot_02	resources.assets:1554	gun_revolver_pistol_shot_02	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	2.200000000	2.200000000	itch	0.999991	0.999988	1.0	0.0	180.0
+resources.assets:1256	[300013] Hector	resources.assets:1555	[300013] Hector	True	True	True	True	identical_bank	Vorbis	Vorbis	2.873469388	2.873469388	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1257	STEPS Wood, Creaky, Walk 03	resources.assets:1556	STEPS Wood, Creaky, Walk 03	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.319002268	0.319002268	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1258	footstep_concrete_run_03	resources.assets:1557	footstep_concrete_run_03	True	True	True	True	identical_bank	Vorbis	Vorbis	0.332187500	0.332187500	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1259	gun_semi_auto_rifle_dry_fire_02	resources.assets:1558	gun_semi_auto_rifle_dry_fire_02	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.115354167	0.115354167	itch	1.0	1.0	1.0	0.0	86.0
+resources.assets:1260	Torch Swing 3	resources.assets:1559	Torch Swing 3	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.397823129	1.397823129	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1261	footstep_wood_walk_04	resources.assets:1560	footstep_wood_walk_04	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	0.243062500	0.243062500	itch	0.99999	0.999991	1.0	0.0	180.0
+resources.assets:1262	footstep_wood_walk_02	resources.assets:1561	footstep_wood_walk_02	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	0.277958333	0.277958333	itch	0.999993	0.999993	1.0	0.0	180.0
+resources.assets:1263	footstep_concrete_walk_04	resources.assets:1562	footstep_concrete_walk_04	True	True	True	True	identical_bank	Vorbis	Vorbis	0.260000000	0.260000000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1264	M107A1_OneShot_4	resources.assets:1563	M107A1_OneShot_4	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.591187500	1.591187500	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1265	footstep_wood_land_03	resources.assets:1565	footstep_wood_land_03	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.450000000	0.450000000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1266	Sword Stab (Flesh) 5	resources.assets:1566	Sword Stab (Flesh) 5	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.880770975	0.880770975	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1267	RELOAD_Eject_Leaver_Action_stereo	resources.assets:1567	RELOAD_Eject_Leaver_Action_stereo	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.432834467	0.432834467	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1268	footstep_gravel_walk_08	resources.assets:1568	footstep_gravel_walk_08	True	True	True	True	identical_bank	Vorbis	Vorbis	0.583166667	0.583166667	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1269	SWORD_Hit_Armor_Hard_RR3_mono	resources.assets:1569	SWORD_Hit_Armor_Hard_RR3_mono	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.104149660	1.104149660	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1270	voice_male_b_hurt_pain_set_3_02	resources.assets:1571	voice_male_b_hurt_pain_set_3_02	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.400000000	0.400000000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1271	[320006] Isabeau	resources.assets:1572	[320006] Isabeau	True	True	True	True	identical_bank	Vorbis	Vorbis	1.227755102	1.227755102	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1272	[320213] Vireth	resources.assets:1573	[320213] Vireth	True	True	True	True	identical_bank	Vorbis	Vorbis	1.880816327	1.880816327	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1273	SWORD_Hit_Armor_Hard_RR5_mono	resources.assets:1574	SWORD_Hit_Armor_Hard_RR5_mono	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.135873016	1.135873016	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1274	Zombie_14 - Aggressive	resources.assets:1575	Zombie_14 - Aggressive	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.378750000	1.378750000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1275	[300011] Baron	resources.assets:1576	[300011] Baron	True	True	True	True	identical_bank	Vorbis	Vorbis	3.344172336	3.344172336	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1277	Revolver Ejection Bullets	resources.assets:1577	Revolver Ejection Bullets	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.536235828	0.536235828	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1278	Ghoul_Short & Raw 10	resources.assets:1578	Ghoul_Short & Raw 10	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.684520833	0.684520833	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1279	Sword Stab (Flesh) 1	resources.assets:1579	Sword Stab (Flesh) 1	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.089342404	1.089342404	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1280	fear_confuse_horror_spell_02	resources.assets:1580	fear_confuse_horror_spell_02	False	False	False	True	probable_reencoding	Vorbis	IMA ADPCM	3.760666667	3.761333333	itch	0.995658	0.994254	1.0	0.0	180.0
+resources.assets:1281	[320004] Bruno	resources.assets:1279	[320004] Bruno	False	False	False	True	same_name_different_or_unresolved_audio	Vorbis	Vorbis	1.914263039	1.959183673	itch	-0.340695	-0.153085	0.969697	-58.0	180.0
+resources.assets:1281	[320004] Bruno	resources.assets:1581	[320004] Bruno	True	True	True	True	identical_bank	Vorbis	Vorbis	1.914263039	1.914263039	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1282	footstep_concrete_walk_12	resources.assets:1582	footstep_concrete_walk_12	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.244875000	0.244875000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1284	Alien Attack_01	resources.assets:1583	Alien Attack_01	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	4.240385488	4.240385488	itch	0.999761	0.999723	1.0	0.0	180.0
+resources.assets:1285	footstep_concrete_walk_16	resources.assets:1584	footstep_concrete_walk_16	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.253604167	0.253604167	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1286	Zombie_15 - Aggressive	resources.assets:1585	Zombie_15 - Aggressive	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.378750000	1.378750000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1287	footstep_concrete_walk_01	resources.assets:1586	footstep_concrete_walk_01	True	True	True	True	identical_bank	Vorbis	Vorbis	0.312645833	0.312645833	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1288	[310006] Bruno	resources.assets:1587	[310006] Bruno	True	True	True	True	identical_bank	Vorbis	Vorbis	5.276530612	5.276530612	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1289	voice_male_b_death_torture_13_modified	resources.assets:1588	voice_male_b_death_torture_13_modified	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.063354167	1.063354167	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1290	footstep_concrete_land_v2_02	resources.assets:1590	footstep_concrete_land_v2_02	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.476500000	0.476500000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1291	voice_male_b_effort_jump_01	resources.assets:1591	voice_male_b_effort_jump_01	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.260000000	0.260000000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1292	gun_revolver_pistol_cylinder_open_01	resources.assets:1592	gun_revolver_pistol_cylinder_open_01	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.603208333	0.603208333	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1293	footstep_grass_walk_02	resources.assets:1594	footstep_grass_walk_02	True	True	True	True	identical_bank	Vorbis	Vorbis	0.368770833	0.368770833	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1294	sword_ringout	resources.assets:1595	sword_ringout	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.659104167	1.659104167	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1295	sword_impact_body	resources.assets:1597	sword_impact_body	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.916208333	0.916208333	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1296	Zombie_13 - Aggressive	resources.assets:1598	Zombie_13 - Aggressive	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.637062500	0.637062500	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1297	MARTIAL_ARTS_Kick_Punch_RR5_mono	resources.assets:1599	MARTIAL_ARTS_Kick_Punch_RR5_mono	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.246621315	0.246621315	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1298	footstep_metal_low_walk_05	resources.assets:1600	footstep_metal_low_walk_05	True	True	True	True	identical_bank	Vorbis	Vorbis	0.304333333	0.304333333	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1299	Rock 6	resources.assets:1601	Rock 6	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.352857143	1.352857143	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1300	[320020] Joseph	resources.assets:1442	[320020] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	2.220408163	2.220408163	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1300	[320020] Joseph	resources.assets:1514	[320020] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	2.220408163	2.220408163	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1300	[320020] Joseph	resources.assets:1602	[320020] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	2.220408163	2.220408163	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1301	Fire bolt 15	resources.assets:1603	Fire bolt 15	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	2.769229025	2.769229025	itch	0.999993	0.99999	1.0	0.0	180.0
+resources.assets:1302	[300015] Isabeau	resources.assets:1604	[300015] Isabeau	True	True	True	True	identical_bank	Vorbis	Vorbis	4.127346939	4.127346939	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1304	M107A1_OneShot_3	resources.assets:1606	M107A1_OneShot_3	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.790812500	1.790812500	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1305	Torch Swing 2	resources.assets:1607	Torch Swing 2	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.374693878	1.374693878	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1306	M134 Rotate [START]	resources.assets:1608	M134 Rotate [START]	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.696375000	0.696375000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1307	Drinking 9	resources.assets:1609	Drinking 9	True	True	True	True	identical_bank	Vorbis	Vorbis	4.058684807	4.058684807	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1308	Zombie_6	resources.assets:1610	Zombie_6	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	1.844833333	1.844833333	itch	0.999976	0.999929	1.0	0.0	180.0
+resources.assets:1309	footstep_gravel_run_05	resources.assets:1611	footstep_gravel_run_05	True	True	True	True	identical_bank	Vorbis	Vorbis	0.336416667	0.336416667	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1310	footstep_dirt_walk_run_03	resources.assets:1612	footstep_dirt_walk_run_03	True	True	True	True	identical_bank	Vorbis	Vorbis	0.252416667	0.252416667	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1311	[300009] Joseph	resources.assets:1613	[300009] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	1.854693878	1.854693878	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1312	footstep_grass_run_02	resources.assets:1614	footstep_grass_run_02	True	True	True	True	identical_bank	Vorbis	Vorbis	0.304645833	0.304645833	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1313	voice_female_b_death_torture_05_modified	resources.assets:1615	voice_female_b_death_torture_05_modified	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.352979167	1.352979167	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1314	footstep_concrete_run_21	resources.assets:1616	footstep_concrete_run_21	True	True	True	True	identical_bank	Vorbis	Vorbis	0.278250000	0.278250000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1315	footstep_grass_walk_04	resources.assets:1617	footstep_grass_walk_04	True	True	True	True	identical_bank	Vorbis	Vorbis	0.552250000	0.552250000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1316	footstep_wood_run_01	resources.assets:1618	footstep_wood_run_01	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	0.275437500	0.275437500	itch	0.999967	0.999967	1.0	0.0	180.0
+resources.assets:1317	[300029] Joseph	resources.assets:1619	[300029] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	3.866462585	3.866462585	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1318	Sword Stab (Flesh) 6	resources.assets:1620	Sword Stab (Flesh) 6	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.545646259	0.545646259	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1319	[320005] Bruno	resources.assets:1621	[320005] Bruno	True	True	True	True	identical_bank	Vorbis	Vorbis	2.351020408	2.351020408	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1320	footstep_metal_low_run_02	resources.assets:1622	footstep_metal_low_run_02	True	True	True	True	identical_bank	Vorbis	Vorbis	0.310000000	0.310000000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1321	Explosion W Sweep_01	resources.assets:1623	Explosion W Sweep_01	False	False	False	True	probable_reencoding	PCM16LE	IMA ADPCM	1.563106576	1.564444444	itch	0.992017	0.99097	1.0	0.0	180.0
+resources.assets:1322	Rock 2	resources.assets:1624	Rock 2	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.346530612	1.346530612	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1323	Zombie_3 - Growl	resources.assets:1625	Zombie_3 - Growl	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	2.388937500	2.388937500	itch	0.999984	0.999941	1.0	0.0	180.0
+resources.assets:1324	[300014] Joseph	resources.assets:1626	[300014] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	2.115918367	2.115918367	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1325	[320103] Tony	resources.assets:1627	[320103] Tony	True	True	True	True	identical_bank	Vorbis	Vorbis	1.588253968	1.588253968	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1326	[300012] Joseph	resources.assets:1628	[300012] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	3.110317460	3.110317460	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1327	voice_female_b_hurt_pain_13	resources.assets:1629	voice_female_b_hurt_pain_13	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.565833333	0.565833333	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1328	[300001] Joseph	resources.assets:1630	[300001] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	2.089795918	2.089795918	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1329	Game Kick 4	resources.assets:1631	Game Kick 4	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.394013605	0.394013605	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1330	footstep_metal_low_run_01	resources.assets:1632	footstep_metal_low_run_01	True	True	True	True	identical_bank	Vorbis	Vorbis	0.333416667	0.333416667	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1331	voice_male_b_hurt_pain_set_3_01	resources.assets:1633	voice_male_b_hurt_pain_set_3_01	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.261354167	0.261354167	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1332	Fire bolt 1	resources.assets:1634	Fire bolt 1	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	2.769229025	2.769229025	itch	0.999993	0.999992	1.0	0.0	180.0
+resources.assets:1333	[300008] Baron	resources.assets:1635	[300008] Baron	True	True	True	True	identical_bank	Vorbis	Vorbis	1.449909297	1.449909297	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1334	[310009] Bruno	resources.assets:1636	[310009] Bruno	True	True	True	True	identical_bank	Vorbis	Vorbis	3.317551020	3.317551020	itch	1.0	0.999999	1.0	0.0	180.0
+resources.assets:1336	Alien Aggro_01	resources.assets:1637	Alien Aggro_01	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	2.855759637	2.855759637	itch	0.99998	0.999845	1.0	0.0	180.0
+resources.assets:1337	voice_female_b_effort_jump_action_10	resources.assets:1638	voice_female_b_effort_jump_action_10	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.310583333	0.310583333	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1338	CASING_7-62_mm_Hard_Surface_RR3_mono	resources.assets:1639	CASING_7-62_mm_Hard_Surface_RR3_mono	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.677891156	0.677891156	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1339	footstep_gravel_land_11	resources.assets:1640	footstep_gravel_land_11	True	True	True	True	identical_bank	Vorbis	Vorbis	0.485812500	0.485812500	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1340	footstep_wood_land_v2_05	resources.assets:1641	footstep_wood_land_v2_05	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.486875000	0.486875000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1341	[320112] Vireth	resources.assets:1642	[320112] Vireth	True	True	True	True	identical_bank	Vorbis	Vorbis	1.227755102	1.227755102	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1342	[320205] Bruno	resources.assets:1644	[320205] Bruno	True	True	True	True	identical_bank	Vorbis	Vorbis	5.970839002	5.970839002	itch	1.0	0.999999	1.0	0.0	180.0
+resources.assets:1343	voice_male_b_effort_jump_03	resources.assets:1645	voice_male_b_effort_jump_03	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.246416667	0.246416667	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1344	gun_semi_auto_rifle_cock_01	resources.assets:1646	gun_semi_auto_rifle_cock_01	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.625270833	0.625270833	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1345	Whispering_SHORT_LOOP	resources.assets:1647	Whispering_SHORT_LOOP	True	True	True	True	identical_bank	Vorbis	Vorbis	4.470634921	4.470634921	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1346	Hit_Wood 01	resources.assets:1649	Hit_Wood 01	False	False	False	True	probable_reencoding	PCM16LE	IMA ADPCM	1.503129252	1.503492063	itch	0.999569	0.999528	1.0	0.0	180.0
+resources.assets:1347	[300021] Vireth	resources.assets:1650	[300021] Vireth	True	True	True	True	identical_bank	Vorbis	Vorbis	5.877551020	5.877551020	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1348	Zombie_8	resources.assets:1651	Zombie_8	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.045625000	1.045625000	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1349	Game Kick 3	resources.assets:1652	Game Kick 3	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.468004535	0.468004535	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1350	voice_female_b_hurt_pain_11	resources.assets:1653	voice_female_b_hurt_pain_11	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.493979167	0.493979167	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1351	Male running loop (Brething) 1	resources.assets:1655	Male running loop (Brething) 1	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	5.824013605	5.824013605	itch	0.999802	0.999791	1.0	0.0	180.0
+resources.assets:1352	Sword Woosh 3	resources.assets:1656	Sword Woosh 3	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.853333333	0.853333333	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1354	[300028] Baron	resources.assets:1657	[300028] Baron	True	True	True	True	identical_bank	Vorbis	Vorbis	2.115918367	2.115918367	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1355	Zombie_22 - Growl	resources.assets:1658	Zombie_22 - Growl	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	2.362750000	2.362750000	itch	0.999938	0.999929	1.0	0.0	180.0
+sharedassets1.assets:24	5-Dark Fantasy Studio- Hope is gone (seamless)	sharedassets1.assets:387	5-Dark Fantasy Studio- Hope is gone (seamless)	True	True	True	True	identical_bank	Vorbis	Vorbis	74.733333333	74.733333333	itch	1.0	1.0	1.0	0.0	180.0
+sharedassets1.assets:25	gun_machinegun_auto_heavy_shot_00_last_with_tail_01	sharedassets1.assets:388	gun_machinegun_auto_heavy_shot_00_last_with_tail_01	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	2.015770833	2.015770833	itch	0.999995	0.99999	1.0	0.0	180.0
+sharedassets1.assets:26	Asylum_Bass_Deep_Drum_Impact_2_Organic	sharedassets1.assets:389	Asylum_Bass_Deep_Drum_Impact_2_Organic	True	True	True	True	identical_bank	Vorbis	Vorbis	5.770562500	5.770562500	itch	1.0	1.0	1.0	0.0	180.0
+sharedassets1.assets:27	Asylum_Strange_Phases_Hit	sharedassets1.assets:390	Asylum_Strange_Phases_Hit	True	True	True	True	identical_bank	Vorbis	Vorbis	6.004541667	6.004541667	itch	1.0	1.0	1.0	0.0	180.0
+sharedassets2.assets:5	Asylum_Double_Edged_Woosh_Edited	sharedassets2.assets:18	Asylum_Double_Edged_Woosh_Edited	True	True	True	True	identical_bank	Vorbis	Vorbis	1.640062500	1.640062500	itch	1.0	1.0	1.0	0.0	180.0
+sharedassets2.assets:6	Writing on map 2	sharedassets2.assets:19	Writing on map 2	True	True	True	True	identical_bank	Vorbis	Vorbis	1.701337868	1.701337868	itch	1.0	1.0	1.0	0.0	180.0
+sharedassets2.assets:7	18-Dark Fantasy Studio- Dark secret (seamless)	sharedassets2.assets:20	18-Dark Fantasy Studio- Dark secret (seamless)	True	True	True	True	identical_bank	Vorbis	Vorbis	87.875918367	87.875918367	itch	1.0	1.0	1.0	0.0	180.0
+sharedassets3.assets:26	Asylum_Drone_Hit	sharedassets3.assets:29	Asylum_Drone_Hit	True	True	True	True	identical_bank	Vorbis	Vorbis	10.434666667	10.434666667	itch	1.0	1.0	1.0	0.0	180.0
+sharedassets3.assets:27	Asylum_Tension_Cinematic_Suspense_Impact_3	sharedassets3.assets:30	Asylum_Tension_Cinematic_Suspense_Impact_3	True	True	True	True	identical_bank	Vorbis	Vorbis	16.234041667	16.234041667	itch	1.0	0.999999	1.0	0.0	180.0
+sharedassets4.assets:634	Whispering LOOP	sharedassets4.assets:945	Whispering LOOP	True	True	True	True	identical_bank	Vorbis	Vorbis	27.999342404	27.999342404	itch	1.0	1.0	1.0	0.0	180.0
+sharedassets4.assets:635	Asylum_Talking_Ghosts_Woosh_4	sharedassets4.assets:946	Asylum_Talking_Ghosts_Woosh_4	False	False	False	True	probable_reencoding	Vorbis	IMA ADPCM	6.693104167	6.693333333	itch	0.993381	0.990503	1.0	0.0	180.0
+sharedassets4.assets:636	Heartbeat SINGLE 1	sharedassets4.assets:947	Heartbeat SINGLE 1	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.000000000	1.000000000	itch	1.0	1.0	1.0	0.0	180.0
+sharedassets4.assets:637	DOOR_Metal_Door_Locked_Try_Open_Slight_Gap_stereo	sharedassets4.assets:948	DOOR_Metal_Door_Locked_Try_Open_Slight_Gap_stereo	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.721451247	0.721451247	itch	1.0	1.0	1.0	0.0	180.0
+sharedassets4.assets:638	The Ceramic Vase Breaks Sound	sharedassets4.assets:949	The Ceramic Vase Breaks Sound	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.315510204	1.315510204	itch	1.0	1.0	1.0	0.0	180.0
+sharedassets4.assets:639	mystic_shoot_lightning2	sharedassets4.assets:950	mystic_shoot_lightning2	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.667392290	0.667392290	itch	1.0	1.0	1.0	0.0	180.0
+sharedassets4.assets:640	Wood Impact Hard surface 9	sharedassets4.assets:951	Wood Impact Hard surface 9	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.489591837	1.489591837	itch	1.0	1.0	1.0	0.0	180.0
+sharedassets4.assets:641	Demonic_Portal_end	sharedassets4.assets:953	Demonic_Portal_end	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.482500000	1.482500000	itch	1.0	1.0	1.0	0.0	180.0
+sharedassets4.assets:642	Asylum_Dense_Harp_Hit	sharedassets4.assets:955	Asylum_Dense_Harp_Hit	False	False	False	True	probable_reencoding	Vorbis	IMA ADPCM	5.115062500	5.115333333	itch	0.999709	0.996375	1.0	0.0	180.0
+sharedassets4.assets:643	Asylum_Metal_Whoosh_1	sharedassets4.assets:956	Asylum_Metal_Whoosh_1	False	False	False	True	same_name_similar_waveform	Vorbis	IMA ADPCM	3.894125000	3.894666667	itch	0.992704	0.942485	1.0	0.0	180.0
+sharedassets4.assets:644	Asylum_Deep_Crunch_Hit	sharedassets4.assets:957	Asylum_Deep_Crunch_Hit	False	False	False	True	probable_reencoding	Vorbis	IMA ADPCM	6.352395833	6.352666667	itch	0.999954	0.99994	1.0	0.0	180.0
+sharedassets4.assets:645	FireExplosion2	sharedassets4.assets:959	FireExplosion2	False	False	False	True	same_name_similar_waveform	Vorbis	IMA ADPCM	2.571437500	2.572000000	itch	0.949591	0.948572	1.0	0.5	180.0
+sharedassets4.assets:646	Asylum_Horror_Synth_Whoosh_1	sharedassets4.assets:961	Asylum_Horror_Synth_Whoosh_1	False	False	False	True	same_name_similar_waveform	Vorbis	IMA ADPCM	7.963562500	7.964000000	itch	0.938379	0.923724	1.0	0.0	180.0
+sharedassets4.assets:647	Asylum_Fast_Spectre_Woosh_2	sharedassets4.assets:962	Asylum_Fast_Spectre_Woosh_2	False	False	False	True	same_name_similar_waveform	Vorbis	IMA ADPCM	8.083125000	8.083333333	itch	0.965172	0.966457	1.0	0.0	180.0
+sharedassets4.assets:648	DOOR_Indoor_Wood_Close_stereo	sharedassets4.assets:963	DOOR_Indoor_Wood_Close_stereo	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.554761905	0.554761905	itch	1.0	1.0	1.0	0.0	180.0
+sharedassets4.assets:649	Asylum_Deep_Breath_Slam_2	sharedassets4.assets:964	Asylum_Deep_Breath_Slam_2	False	False	False	True	probable_reencoding	Vorbis	IMA ADPCM	9.247708333	9.248000000	itch	0.999503	0.984957	1.0	0.0	180.0
+sharedassets4.assets:650	FireGasLoop	sharedassets4.assets:965	FireGasLoop	False	False	False	True	same_name_different_or_unresolved_audio	Vorbis	IMA ADPCM	5.142843750	5.144000000	itch	0.998424	0.821078	1.0	1.0	180.0
+sharedassets4.assets:651	Asylum_Enemy_In_the_Dark_Hit	sharedassets4.assets:966	Asylum_Enemy_In_the_Dark_Hit	False	False	False	True	probable_reencoding	Vorbis	IMA ADPCM	9.156520833	9.156666667	itch	0.999926	0.999096	1.0	0.0	180.0
+sharedassets4.assets:652	315918__bevibeldesign__electric-zap	sharedassets4.assets:967	315918__bevibeldesign__electric-zap	True	True	True	True	identical_bank	IMA ADPCM	IMA ADPCM	2.057868481	2.057868481	itch	1.0	1.0	1.0	0.0	180.0
+sharedassets4.assets:653	Asylum_Deep_Breath_Slam_1	sharedassets4.assets:968	Asylum_Deep_Breath_Slam_1	False	False	False	True	probable_reencoding	Vorbis	IMA ADPCM	9.971770833	9.972000000	itch	0.999738	0.991909	1.0	0.0	180.0
+sharedassets4.assets:654	Asylum_Deep_Door_Slam	sharedassets4.assets:969	Asylum_Deep_Door_Slam	False	False	False	True	probable_reencoding	Vorbis	IMA ADPCM	3.998229167	3.998666667	itch	0.999594	0.998335	1.0	0.0	180.0
+sharedassets4.assets:655	DOOR_Indoor_Wood_Open_stereo	sharedassets4.assets:970	DOOR_Indoor_Wood_Open_stereo	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.326893424	1.326893424	itch	1.0	1.0	1.0	0.0	180.0
+sharedassets4.assets:656	FireIdleLoop	sharedassets4.assets:971	FireIdleLoop	False	False	False	True	probable_reencoding	Vorbis	IMA ADPCM	9.858820862	9.859773243	itch	0.99971	0.991564	1.0	0.5	180.0
+sharedassets4.assets:657	IMPACT_Wood_Plank_On_Wood_Pile_04_Multiple_mono	sharedassets4.assets:972	IMPACT_Wood_Plank_On_Wood_Pile_04_Multiple_mono	True	True	True	True	identical_bank	PCM16LE	PCM16LE	0.990680272	0.990680272	itch	1.0	1.0	1.0	0.0	180.0
+sharedassets4.assets:658	Asylum_Deep_Cinematic_Horror_Whoosh_1	sharedassets4.assets:973	Asylum_Deep_Cinematic_Horror_Whoosh_1	False	False	False	True	probable_reencoding	Vorbis	IMA ADPCM	7.086020833	7.086666667	itch	0.985582	0.983462	1.0	0.0	180.0
+sharedassets4.assets:659	Asylum_Echo_Anvil_Hit	sharedassets4.assets:974	Asylum_Echo_Anvil_Hit	False	False	False	True	probable_reencoding	Vorbis	IMA ADPCM	5.575500000	5.576000000	itch	0.99415	0.992459	1.0	0.0	180.0
+sharedassets4.assets:660	Hit_Wood 06	sharedassets4.assets:975	Hit_Wood 06	False	False	False	True	probable_reencoding	PCM16LE	IMA ADPCM	1.494693878	1.494784580	itch	0.999873	0.999754	1.0	0.0	180.0
+sharedassets4.assets:661	Asylum_Talking_Ghosts_Woosh_3	sharedassets4.assets:976	Asylum_Talking_Ghosts_Woosh_3	False	False	False	True	same_name_similar_waveform	Vorbis	IMA ADPCM	5.340875000	5.341333333	itch	0.929487	0.933643	1.0	0.0	180.0
+sharedassets4.assets:662	Dark Fantasy Studio- Blood on snow (seamless)	sharedassets4.assets:977	Dark Fantasy Studio- Blood on snow (seamless)	True	True	True	True	identical_bank	Vorbis	Vorbis	160.100000000	160.100000000	itch	1.0	1.0	1.0	0.0	180.0
+sharedassets4.assets:663	etfx_explosion_lightning	sharedassets4.assets:979	etfx_explosion_lightning	False	False	False	True	probable_reencoding	PCM16LE	IMA ADPCM	1.064958333	1.065333333	itch	0.993464	0.984979	1.0	0.0	180.0
+sharedassets4.assets:664	Demonic_Portal_loop	sharedassets4.assets:980	Demonic_Portal_loop	False	False	False	True	same_name_different_or_unresolved_audio	Vorbis	IMA ADPCM	5.698854167	5.700000000	itch	0.993932	0.845698	1.0	1.0	180.0
+sharedassets4.assets:665	Asylum_Zombie_Gasp_Hit	sharedassets4.assets:981	Asylum_Zombie_Gasp_Hit	False	False	False	True	probable_reencoding	Vorbis	IMA ADPCM	5.061062500	5.061333333	itch	0.999866	0.999677	1.0	0.0	180.0
+sharedassets4.assets:666	Asylum_Horror_Cinematic_Whoosh_2	sharedassets4.assets:984	Asylum_Horror_Cinematic_Whoosh_2	False	False	False	True	probable_reencoding	Vorbis	IMA ADPCM	7.159854167	7.160000000	itch	0.998726	0.998901	1.0	0.0	180.0
+sharedassets4.assets:667	Ayslum_Double_Edged_Woosh	sharedassets4.assets:985	Ayslum_Double_Edged_Woosh	False	False	False	True	probable_reencoding	Vorbis	IMA ADPCM	5.980062500	5.980666667	itch	0.992227	0.993508	1.0	0.0	180.0
+sharedassets4.assets:668	Asylum_Stroke_Of_Midnight_Hit	sharedassets4.assets:986	Asylum_Stroke_Of_Midnight_Hit	False	False	False	True	same_name_similar_waveform	Vorbis	IMA ADPCM	5.338812500	5.339333333	itch	0.991016	0.951432	1.0	0.0	180.0
+sharedassets4.assets:669	door_A_creak_04	sharedassets4.assets:987	door_A_creak_04	False	False	False	True	same_name_different_or_unresolved_audio	PCM16LE	IMA ADPCM	1.984708333	1.985333333	itch	0.839557	0.821387	1.0	0.5	180.0
+sharedassets4.assets:670	Ambience_Horror_Classic_03	sharedassets4.assets:988	Ambience_Horror_Classic_03	True	True	True	True	identical_bank	Vorbis	Vorbis	64.899047619	64.899047619	itch	1.0	1.0	1.0	0.0	180.0
+sharedassets4.assets:671	Wood Impact Hard surface 2	sharedassets4.assets:990	Wood Impact Hard surface 2	True	True	True	True	identical_bank	PCM16LE	PCM16LE	1.403356009	1.403356009	itch	1.0	1.0	1.0	0.0	180.0
+sharedassets4.assets:672	Asylum_Horror_Synth_Whoosh_2	sharedassets4.assets:991	Asylum_Horror_Synth_Whoosh_2	False	False	False	True	same_name_similar_waveform	Vorbis	IMA ADPCM	6.951479167	6.952000000	itch	0.970784	0.921976	0.997554	-17.0	180.0
+sharedassets5.assets:83	SFX_FireSmall_L	sharedassets5.assets:119	SFX_FireSmall_L	True	True	True	True	identical_bank	Vorbis	Vorbis	9.983764172	9.983764172	itch	1.0	1.0	1.0	0.0	180.0
+sharedassets6.assets:355	Dark Empty LOOP	sharedassets6.assets:385	Dark Empty LOOP	False	False	False	True	probable_reencoding	Vorbis	IMA ADPCM	3.720997732	3.720997732	itch	0.999884	0.999672	1.0	0.0	180.0
+sharedassets6.assets:356	winter wind	sharedassets5.assets:120	winter wind	True	True	True	True	identical_bank	Vorbis	Vorbis	17.079365079	17.079365079	itch	1.0	1.0	1.0	0.0	180.0

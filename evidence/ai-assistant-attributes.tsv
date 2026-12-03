@@ -1,0 +1,3 @@
+metadata_file	text_offset	text	owner	attribute_range	blob_start	blob_end	token	constructors	matching_constructor_count	ctor_index	ctor_metadata_offset
+DEEPWARD_Demo_Data/il2cpp_data/Metadata/global-metadata.dat	0xcd0fbc	Unity.AI.Assistant.Editor	Unity.InputSystem.dll	19189	0xcd0ea6	0xcd1002	0x20000001	12	8	22090	0x42a698
+DEEPWARD_Demo_Data/il2cpp_data/Metadata/global-metadata.dat	0xd6ca26	Unity.AI.Assistant.Bridge.Editor	UnityEngine.AudioModule.dll	45836	0xd6b113	0xd6d748	0x20000001	249	244	22090	0x42a698

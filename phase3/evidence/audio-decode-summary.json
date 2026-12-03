@@ -1,0 +1,184 @@
+{
+  "itch": {
+    "clips": 406,
+    "decoded": 406,
+    "codecs": {
+      "Vorbis": 233,
+      "PCM16LE": 172,
+      "IMA ADPCM": 1
+    },
+    "vorbis_setup_ids": {
+      "0xd6e0bbd4": 111,
+      "0x6d39bf3e": 119,
+      "0x8c957fd1": 1,
+      "0x69ef6302": 1,
+      "0xa4f666fc": 1
+    },
+    "decode_errors": [],
+    "decoded_short": [],
+    "name_provenance_candidates": [],
+    "raw_marker_clips": 0
+  },
+  "steam": {
+    "clips": 442,
+    "decoded": 442,
+    "codecs": {
+      "Vorbis": 169,
+      "PCM16LE": 223,
+      "IMA ADPCM": 50
+    },
+    "vorbis_setup_ids": {
+      "0xd6e0bbd4": 104,
+      "0x6d39bf3e": 59,
+      "0x8c957fd1": 3,
+      "0x69ef6302": 1,
+      "0xa4f666fc": 1,
+      "0xbe82e3b1": 1
+    },
+    "decode_errors": [],
+    "decoded_short": [],
+    "name_provenance_candidates": [
+      [
+        "resources.assets:1283",
+        "monster_angry_05_eleven_labs",
+        "eleven_labs"
+      ],
+      [
+        "resources.assets:1284",
+        "monster_injury_01_eleven_labs",
+        "eleven_labs"
+      ],
+      [
+        "resources.assets:1286",
+        "Short_zombie_dying_1_ElvenLabs",
+        "ElvenLabs"
+      ],
+      [
+        "resources.assets:1322",
+        "monster_injury_03_eleven_labs",
+        "eleven_labs"
+      ],
+      [
+        "resources.assets:1338",
+        "Short_zombie_dying_3_ElvenLabs",
+        "ElvenLabs"
+      ],
+      [
+        "resources.assets:1359",
+        "monster_angry_07_eleven_labs",
+        "eleven_labs"
+      ],
+      [
+        "resources.assets:1384",
+        "monster_claw_woosh_eleven_labs",
+        "eleven_labs"
+      ],
+      [
+        "resources.assets:1386",
+        "CinmaticWoosh_reversed_customized_Elevenlabs",
+        "Elevenlabs"
+      ],
+      [
+        "resources.assets:1391",
+        "monster_death_03_eleven_labs",
+        "eleven_labs"
+      ],
+      [
+        "resources.assets:1398",
+        "Short_zombie_dying_4_ElvenLabs",
+        "ElvenLabs"
+      ],
+      [
+        "resources.assets:1399",
+        "Short_zombie_dying_2_ElvenLabs",
+        "ElvenLabs"
+      ],
+      [
+        "resources.assets:1432",
+        "footstep_wood_very_loud_3_Elevenlabs",
+        "Elevenlabs"
+      ],
+      [
+        "resources.assets:1470",
+        "monster_injury_00_eleven_labs",
+        "eleven_labs"
+      ],
+      [
+        "resources.assets:1483",
+        "monster_angry_06_eleven_labs",
+        "eleven_labs"
+      ],
+      [
+        "resources.assets:1501",
+        "footstep_wood_very_loud_3_1_Elevenlabs",
+        "Elevenlabs"
+      ],
+      [
+        "resources.assets:1505",
+        "monster_claw_hit_00_eleven_labs",
+        "eleven_labs"
+      ],
+      [
+        "resources.assets:1512",
+        "monster_claw_woosh_02_eleven_labs",
+        "eleven_labs"
+      ],
+      [
+        "resources.assets:1525",
+        "monster_angry_04_eleven_labs",
+        "eleven_labs"
+      ],
+      [
+        "resources.assets:1528",
+        "monster_claw_woosh_01_eleven_labs",
+        "eleven_labs"
+      ],
+      [
+        "resources.assets:1537",
+        "Powerful_Zombie_Scream_4_ElevenLabs",
+        "ElevenLabs"
+      ],
+      [
+        "resources.assets:1542",
+        "Back_v1_Elevenlabs",
+        "Elevenlabs"
+      ],
+      [
+        "resources.assets:1544",
+        "monster_death_02_eleven_labs",
+        "eleven_labs"
+      ],
+      [
+        "resources.assets:1570",
+        "Powerful_Zombie_Scream_ElevenLabs",
+        "ElevenLabs"
+      ],
+      [
+        "resources.assets:1593",
+        "CinematicSlowingWoosh_Elevenlabs",
+        "Elevenlabs"
+      ],
+      [
+        "resources.assets:1596",
+        "monster_footstep_00_eleven_labs",
+        "eleven_labs"
+      ],
+      [
+        "resources.assets:1648",
+        "Powerful_Zombie_Scream_2_ElevenLabs",
+        "ElevenLabs"
+      ],
+      [
+        "resources.assets:1654",
+        "Powerful_Zombie_Scream_3_ElevenLabs",
+        "ElevenLabs"
+      ],
+      [
+        "sharedassets3.assets:31",
+        "deep_ui_notification_ElevenLabs",
+        "ElevenLabs"
+      ]
+    ],
+    "raw_marker_clips": 0
+  }
+}

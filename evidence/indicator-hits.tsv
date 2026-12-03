@@ -1,0 +1,75 @@
+file	offset	encoding	term	disposition
+DEEPWARD_Demo_Data/resources.resource	0x59ab069	utf-8	gGuF	short raw signature candidate; no valid GGUF established
+DEEPWARD_Demo_Data/sharedassets5.assets.resS	0x6e4524b	utf-8	ggUF	short raw signature candidate; no valid GGUF established
+DEEPWARD_Demo_Data/level4.resS	0xb3a4e8	utf-8	C2pA	short substring in binary data; no valid C2PA manifest established
+DEEPWARD_Demo_Data/level4.resS	0xb3a6f0	utf-8	C2pA	short substring in binary data; no valid C2PA manifest established
+DEEPWARD_Demo_Data/resources.assets	0x6cd0d25	utf-8	eleven_labs	read alongside the audio object index and reported provenance limitations
+DEEPWARD_Demo_Data/resources.assets	0x6cd0d96	utf-8	eleven_labs	read alongside the audio object index and reported provenance limitations
+DEEPWARD_Demo_Data/resources.assets	0x6cd0e79	utf-8	ElvenLabs	read alongside the audio object index and reported provenance limitations
+DEEPWARD_Demo_Data/resources.assets	0x6cd1d46	utf-8	eleven_labs	read alongside the audio object index and reported provenance limitations
+DEEPWARD_Demo_Data/resources.assets	0x6cd23d9	utf-8	ElvenLabs	read alongside the audio object index and reported provenance limitations
+DEEPWARD_Demo_Data/resources.assets	0x6cd2cb5	utf-8	eleven_labs	read alongside the audio object index and reported provenance limitations
+DEEPWARD_Demo_Data/resources.assets	0x6cd36d7	utf-8	eleven_labs	read alongside the audio object index and reported provenance limitations
+DEEPWARD_Demo_Data/resources.assets	0x6cd37c6	utf-8	Elevenlabs	read alongside the audio object index and reported provenance limitations
+DEEPWARD_Demo_Data/resources.assets	0x6cd3a05	utf-8	eleven_labs	read alongside the audio object index and reported provenance limitations
+DEEPWARD_Demo_Data/resources.assets	0x6cd3d09	utf-8	ElvenLabs	read alongside the audio object index and reported provenance limitations
+DEEPWARD_Demo_Data/resources.assets	0x6cd3d79	utf-8	ElvenLabs	read alongside the audio object index and reported provenance limitations
+DEEPWARD_Demo_Data/resources.assets	0x6cd4aee	utf-8	Elevenlabs	read alongside the audio object index and reported provenance limitations
+DEEPWARD_Demo_Data/resources.assets	0x6cd5a66	utf-8	eleven_labs	read alongside the audio object index and reported provenance limitations
+DEEPWARD_Demo_Data/resources.assets	0x6cd5fd5	utf-8	eleven_labs	read alongside the audio object index and reported provenance limitations
+DEEPWARD_Demo_Data/resources.assets	0x6cd6730	utf-8	Elevenlabs	read alongside the audio object index and reported provenance limitations
+DEEPWARD_Demo_Data/resources.assets	0x6cd68d8	utf-8	eleven_labs	read alongside the audio object index and reported provenance limitations
+DEEPWARD_Demo_Data/resources.assets	0x6cd6bca	utf-8	eleven_labs	read alongside the audio object index and reported provenance limitations
+DEEPWARD_Demo_Data/resources.assets	0x6cd7125	utf-8	eleven_labs	read alongside the audio object index and reported provenance limitations
+DEEPWARD_Demo_Data/resources.assets	0x6cd726a	utf-8	eleven_labs	read alongside the audio object index and reported provenance limitations
+DEEPWARD_Demo_Data/resources.assets	0x6cd763d	utf-8	ElevenLabs	read alongside the audio object index and reported provenance limitations
+DEEPWARD_Demo_Data/resources.assets	0x6cd784c	utf-8	Elevenlabs	read alongside the audio object index and reported provenance limitations
+DEEPWARD_Demo_Data/resources.assets	0x6cd7935	utf-8	eleven_labs	read alongside the audio object index and reported provenance limitations
+DEEPWARD_Demo_Data/resources.assets	0x6cd846b	utf-8	ElevenLabs	read alongside the audio object index and reported provenance limitations
+DEEPWARD_Demo_Data/resources.assets	0x6cd8e4a	utf-8	Elevenlabs	read alongside the audio object index and reported provenance limitations
+DEEPWARD_Demo_Data/resources.assets	0x6cd8f88	utf-8	eleven_labs	read alongside the audio object index and reported provenance limitations
+DEEPWARD_Demo_Data/resources.assets	0x6cda4ed	utf-8	ElevenLabs	read alongside the audio object index and reported provenance limitations
+DEEPWARD_Demo_Data/resources.assets	0x6cda75d	utf-8	ElevenLabs	read alongside the audio object index and reported provenance limitations
+DEEPWARD_Demo_Data/Plugins/x86_64/nvngx_dlss.dll	0x1ccb76	utf-8	C2Pa	short substring in binary data; no valid C2PA manifest established
+DEEPWARD_Demo_Data/Plugins/x86_64/nvngx_dlss.dll	0x1dadb2	utf-8	gguF	short raw signature candidate; no valid GGUF established
+DEEPWARD_Demo_Data/Plugins/x86_64/nvngx_dlss.dll	0x2a4b9e	utf-8	C2pa	short substring in binary data; no valid C2PA manifest established
+DEEPWARD_Demo_Data/Plugins/x86_64/nvngx_dlss.dll	0x325b26	utf-8	C2Pa	short substring in binary data; no valid C2PA manifest established
+DEEPWARD_Demo_Data/Plugins/x86_64/nvngx_dlss.dll	0x3b56de	utf-8	C2Pa	short substring in binary data; no valid C2PA manifest established
+DEEPWARD_Demo_Data/Plugins/x86_64/nvngx_dlss.dll	0x687e35	utf-8	Gguf	short raw signature candidate; no valid GGUF established
+DEEPWARD_Demo_Data/Plugins/x86_64/nvngx_dlss.dll	0x73b0ad	utf-8	GGuF	short raw signature candidate; no valid GGUF established
+DEEPWARD_Demo_Data/Plugins/x86_64/nvngx_dlss.dll	0x949945	utf-8	c2pA	short substring in binary data; no valid C2PA manifest established
+DEEPWARD_Demo_Data/il2cpp_data/Metadata/global-metadata.dat	0x12431e	utf-8	CompilerGeneratedAttribute	compiler or runtime package metadata
+DEEPWARD_Demo_Data/il2cpp_data/Metadata/global-metadata.dat	0x153a7d	utf-8	.cursor	Unity cursor API/member name
+DEEPWARD_Demo_Data/il2cpp_data/Metadata/global-metadata.dat	0x162d33	utf-8	.cursor	Unity cursor API/member name
+DEEPWARD_Demo_Data/il2cpp_data/Metadata/global-metadata.dat	0x162e81	utf-8	.cursor	Unity cursor API/member name
+DEEPWARD_Demo_Data/il2cpp_data/Metadata/global-metadata.dat	0x162f12	utf-8	.cursor	Unity cursor API/member name
+DEEPWARD_Demo_Data/il2cpp_data/Metadata/global-metadata.dat	0x1ff361	utf-8	GeneratedCodeAttribute	System.CodeDom or compiler-related identifier
+DEEPWARD_Demo_Data/il2cpp_data/Metadata/global-metadata.dat	0x25c556	utf-8	CompilerGeneratedAttribute	compiler or runtime package metadata
+DEEPWARD_Demo_Data/il2cpp_data/Metadata/global-metadata.dat	0xcd0fbc	utf-8	Unity.AI.Assistant	Unity assembly attribute; see attribute-owner table
+DEEPWARD_Demo_Data/il2cpp_data/Metadata/global-metadata.dat	0xd6ca26	utf-8	Unity.AI.Assistant	Unity assembly attribute; see attribute-owner table
+DEEPWARD_Demo_Data/il2cpp_data/Resources/mscorlib.dll-resources.dat	0x3351f	utf-8	GGUF	short raw signature candidate; no valid GGUF established
+DEEPWARD_Demo_Data/sharedassets7.assets.resS	0x34171d5	utf-8	GGuf	short raw signature candidate; no valid GGUF established
+DEEPWARD_Demo_Data/sharedassets1.assets.resS	0x13a9a2ac	utf-8	gguf	short raw signature candidate; no valid GGUF established
+DEEPWARD_Demo_Data/sharedassets1.assets.resS	0x1ec0fc1a	utf-8	GGuf	short raw signature candidate; no valid GGUF established
+DEEPWARD_Demo_Data/sharedassets1.assets.resS	0x21b3211b	utf-8	ggUf	short raw signature candidate; no valid GGUF established
+DEEPWARD_Demo_Data/sharedassets3.assets	0x4079c9	utf-8	ElevenLabs	read alongside the audio object index and reported provenance limitations
+GameAssembly.dll	0x318c5e3	utf-8	.Cursor	Unity cursor API/member name
+GameAssembly.dll	0x318c60b	utf-8	.Cursor	Unity cursor API/member name
+GameAssembly.dll	0x318c63b	utf-8	.Cursor	Unity cursor API/member name
+GameAssembly.dll	0x318c663	utf-8	.Cursor	Unity cursor API/member name
+GameAssembly.dll	0x318c685	utf-8	.Cursor	Unity cursor API/member name
+GameAssembly.dll	0x318c6ab	utf-8	.Cursor	Unity cursor API/member name
+GameAssembly.dll	0x318c6f5	utf-8	.Cursor	Unity cursor API/member name
+UnityPlayer.dll	0x1d03f1b	utf-8	.Cursor	Unity cursor API/member name
+UnityPlayer.dll	0x1d03f43	utf-8	.Cursor	Unity cursor API/member name
+UnityPlayer.dll	0x1d03f63	utf-8	.Cursor	Unity cursor API/member name
+UnityPlayer.dll	0x1d03f83	utf-8	.Cursor	Unity cursor API/member name
+UnityPlayer.dll	0x1d04043	utf-8	.Cursor	Unity cursor API/member name
+UnityPlayer.dll	0x1ddfc08	utf-8	generated with	Unity diagnostic about generating sprites with Full Rect
+DEEPWARD_Demo_Data/resources.assets.resS	0xed916b	utf-8	C2PA	short substring in binary data; no valid C2PA manifest established
+DEEPWARD_Demo_Data/resources.assets.resS	0x3b33a0b0	utf-8	C2pA	short substring in binary data; no valid C2PA manifest established
+DEEPWARD_Demo_Data/sharedassets6.assets.resS	0x2215528c	utf-8	ggUF	short raw signature candidate; no valid GGUF established
+DEEPWARD_Demo_Data/sharedassets4.assets.resS	0x16480e9	utf-8	ggUf	short raw signature candidate; no valid GGUF established
+DEEPWARD_Demo_Data/sharedassets4.assets.resS	0x162916ba	utf-8	GGuf	short raw signature candidate; no valid GGUF established
+DEEPWARD_Demo_Data/sharedassets4.assets.resS	0x2fe810a2	utf-8	GguF	short raw signature candidate; no valid GGUF established
+DEEPWARD_Demo_Data/sharedassets4.assets.resS	0x3242ae2a	utf-8	ggUf	short raw signature candidate; no valid GGUF established

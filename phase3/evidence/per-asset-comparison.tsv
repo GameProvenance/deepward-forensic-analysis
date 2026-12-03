@@ -1,0 +1,849 @@
+build	key	unity_name	codec	name_missing_from_other_build	strongest_exact_or_same_name_state	selected_other_key	selected_other_name	identical_bank_pairs	decoded_pcm_equal_pairs
+itch	resources.assets:1001	[300025] Vireth	Vorbis	False	identical_bank	resources.assets:1278	[300025] Vireth	1	1
+itch	resources.assets:1002	[320004] Bruno	Vorbis	False	identical_bank	resources.assets:1279	[320004] Bruno	1	1
+itch	resources.assets:1003	[300005] Joseph	Vorbis	False	identical_bank	resources.assets:1280	[300005] Joseph	1	1
+itch	resources.assets:1004	[300022] Joseph	Vorbis	False	identical_bank	resources.assets:1281	[300022] Joseph	1	1
+itch	resources.assets:1005	footstep_wood_walk_01	Vorbis	False	probable_reencoding	resources.assets:1282	footstep_wood_walk_01	0	0
+itch	resources.assets:1006	footstep_metal_low_walk_03	Vorbis	False	identical_bank	resources.assets:1285	footstep_metal_low_walk_03	1	1
+itch	resources.assets:1007	footstep_grass_walk_01	Vorbis	False	identical_bank	resources.assets:1287	footstep_grass_walk_01	1	1
+itch	resources.assets:1008	Ghoul_Short & Raw 1	PCM16LE	False	identical_bank	resources.assets:1288	Ghoul_Short & Raw 1	1	1
+itch	resources.assets:1009	[320204] Bruno	Vorbis	False	identical_bank	resources.assets:1289	[320204] Bruno	1	1
+itch	resources.assets:1010	punch_heavy_huge_distorted_04	PCM16LE	False	identical_bank	resources.assets:1290	punch_heavy_huge_distorted_04	1	1
+itch	resources.assets:1011	RELOAD_Rechamber_Leaver_Action_stereo	PCM16LE	False	identical_bank	resources.assets:1291	RELOAD_Rechamber_Leaver_Action_stereo	1	1
+itch	resources.assets:1012	[320002] Bruno	Vorbis	False	identical_bank	resources.assets:1292	[320002] Bruno	1	1
+itch	resources.assets:1013	footstep_concrete_run_18	Vorbis	False	identical_bank	resources.assets:1294	footstep_concrete_run_18	1	1
+itch	resources.assets:1014	bullet_impact_body_thump_07	PCM16LE	False	identical_bank	resources.assets:1295	bullet_impact_body_thump_07	1	1
+itch	resources.assets:1015	footstep_gravel_run_02	Vorbis	False	identical_bank	resources.assets:1296	footstep_gravel_run_02	1	1
+itch	resources.assets:1016	Torch Swing 6	Vorbis	False	probable_reencoding	resources.assets:1297	Torch Swing 6	0	0
+itch	resources.assets:1017	STEPS Wood, Creaky, Run 03	PCM16LE	True	no_exact_or_same_name_match			0	0
+itch	resources.assets:1018	[300003] Joseph	Vorbis	False	identical_bank	resources.assets:1298	[300003] Joseph	1	1
+itch	resources.assets:1019	STEPS Wood, Creaky, Walk 05	PCM16LE	False	identical_bank	resources.assets:1299	STEPS Wood, Creaky, Walk 05	1	1
+itch	resources.assets:1020	MetalHammer05 - Mono	PCM16LE	False	identical_bank	resources.assets:1300	MetalHammer05 - Mono	1	1
+itch	resources.assets:1021	[310016] Bruno	Vorbis	False	identical_bank	resources.assets:1301	[310016] Bruno	1	1
+itch	resources.assets:1022	Cock Revolver_01	PCM16LE	False	identical_bank	resources.assets:1302	Cock Revolver_01	1	1
+itch	resources.assets:1023	gun_pistol_cock_07	PCM16LE	False	identical_bank	resources.assets:1303	gun_pistol_cock_07	1	1
+itch	resources.assets:1024	punch_heavy_huge_distorted_01	PCM16LE	False	identical_bank	resources.assets:1304	punch_heavy_huge_distorted_01	1	1
+itch	resources.assets:1025	[320211] Vireth	Vorbis	False	identical_bank	resources.assets:1305	[320211] Vireth	1	1
+itch	resources.assets:1026	[310015] Isabeau	Vorbis	False	identical_bank	resources.assets:1306	[310015] Isabeau	1	1
+itch	resources.assets:1027	[320212] Bruno	Vorbis	False	identical_bank	resources.assets:1307	[320212] Bruno	1	1
+itch	resources.assets:1028	footstep_concrete_run_04	PCM16LE	False	identical_bank	resources.assets:1309	footstep_concrete_run_04	1	1
+itch	resources.assets:1029	Pistol Holster	PCM16LE	False	identical_bank	resources.assets:1310	Pistol Holster	1	1
+itch	resources.assets:1030	Ghoul Long Scream 2	PCM16LE	False	identical_bank	resources.assets:1311	Ghoul Long Scream 2	1	1
+itch	resources.assets:1031	[320001] Joseph	Vorbis	False	identical_bank	resources.assets:1312	[320001] Joseph	3	3
+itch	resources.assets:1032	[310005] Baron	Vorbis	False	identical_bank	resources.assets:1313	[310005] Baron	1	1
+itch	resources.assets:1033	CASING_7-62_mm_Hard_Surface_RR2_mono	PCM16LE	False	identical_bank	resources.assets:1314	CASING_7-62_mm_Hard_Surface_RR2_mono	1	1
+itch	resources.assets:1034	[310014] Joseph	Vorbis	False	identical_bank	resources.assets:1315	[310014] Joseph	1	1
+itch	resources.assets:1035	[310003] Joseph	Vorbis	False	identical_bank	resources.assets:1316	[310003] Joseph	1	1
+itch	resources.assets:1036	Body Drop 1	PCM16LE	False	identical_bank	resources.assets:1317	Body Drop 1	1	1
+itch	resources.assets:1037	item_pickup_swipe_01	PCM16LE	False	same_name_similar_waveform	resources.assets:1318	item_pickup_swipe_01	0	0
+itch	resources.assets:1038	footstep_concrete_walk_02	Vorbis	False	identical_bank	resources.assets:1319	footstep_concrete_walk_02	1	1
+itch	resources.assets:1039	IMPACT_Bullet_Metal_01_mono	Vorbis	False	identical_bank	resources.assets:1320	IMPACT_Bullet_Metal_01_mono	1	1
+itch	resources.assets:1040	[320002] Bruno	Vorbis	False	identical_bank	resources.assets:1321	[320002] Bruno	1	1
+itch	resources.assets:1041	STEPS Wood, Creaky, Run 02	PCM16LE	True	no_exact_or_same_name_match			0	0
+itch	resources.assets:1042	[320209] Vireth	Vorbis	False	identical_bank	resources.assets:1323	[320209] Vireth	1	1
+itch	resources.assets:1043	voice_female_b_effort_jump_action_04	PCM16LE	False	identical_bank	resources.assets:1324	voice_female_b_effort_jump_action_04	1	1
+itch	resources.assets:1044	[310002] Bruno	Vorbis	False	identical_bank	resources.assets:1325	[310002] Bruno	1	1
+itch	resources.assets:1045	[320016] Baron	Vorbis	False	identical_bank	resources.assets:1326	[320016] Baron	1	1
+itch	resources.assets:1046	Sword Woosh 20	PCM16LE	False	identical_bank	resources.assets:1327	Sword Woosh 20	1	1
+itch	resources.assets:1047	Sword Woosh 18	PCM16LE	False	identical_bank	resources.assets:1328	Sword Woosh 18	1	1
+itch	resources.assets:1048	gun_machinegun_auto_heavy_shot_02	PCM16LE	False	identical_bank	resources.assets:1329	gun_machinegun_auto_heavy_shot_02	1	1
+itch	resources.assets:1049	Sword Woosh 15	PCM16LE	False	identical_bank	resources.assets:1330	Sword Woosh 15	1	1
+itch	resources.assets:1050	STEPS Wood, Creaky, Run 04	PCM16LE	True	no_exact_or_same_name_match			0	0
+itch	resources.assets:1051	Alien Hit_01	Vorbis	False	probable_reencoding	resources.assets:1331	Alien Hit_01	0	0
+itch	resources.assets:1052	IMPACT_Bullet_Metal_08_mono	PCM16LE	False	identical_bank	resources.assets:1332	IMPACT_Bullet_Metal_08_mono	1	1
+itch	resources.assets:1053	[300002] Baron	Vorbis	False	identical_bank	resources.assets:1333	[300002] Baron	1	1
+itch	resources.assets:1054	ShotGun_Saiga12_Reload	PCM16LE	False	identical_bank	resources.assets:1334	ShotGun_Saiga12_Reload	1	1
+itch	resources.assets:1055	footstep_wood_run_03	Vorbis	False	probable_reencoding	resources.assets:1335	footstep_wood_run_03	0	0
+itch	resources.assets:1056	Blacksmith hitting hammer 3	PCM16LE	False	identical_bank	resources.assets:1336	Blacksmith hitting hammer 3	1	1
+itch	resources.assets:1057	[320001] Joseph	Vorbis	False	identical_bank	resources.assets:1312	[320001] Joseph	3	3
+itch	resources.assets:1058	[310007] Isabeau	Vorbis	False	identical_bank	resources.assets:1339	[310007] Isabeau	1	1
+itch	resources.assets:1059	gun_machinegun_auto_heavy_shot_01	PCM16LE	False	identical_bank	resources.assets:1340	gun_machinegun_auto_heavy_shot_01	1	1
+itch	resources.assets:1060	CASING_7-62_mm_Hard_Surface_RR1_mono	PCM16LE	False	identical_bank	resources.assets:1341	CASING_7-62_mm_Hard_Surface_RR1_mono	1	1
+itch	resources.assets:1061	footstep_grass_run_04	Vorbis	False	identical_bank	resources.assets:1342	footstep_grass_run_04	1	1
+itch	resources.assets:1062	[300006] Baron	Vorbis	False	identical_bank	resources.assets:1343	[300006] Baron	1	1
+itch	resources.assets:1063	whoosh_swish_high_big_01	PCM16LE	False	identical_bank	resources.assets:1345	whoosh_swish_high_big_01	1	1
+itch	resources.assets:1064	[310018] Tony	Vorbis	False	identical_bank	resources.assets:1346	[310018] Tony	1	1
+itch	resources.assets:1065	gun_machinegun_auto_heavy_shot_05	PCM16LE	False	identical_bank	resources.assets:1347	gun_machinegun_auto_heavy_shot_05	1	1
+itch	resources.assets:1066	[310012] Joseph	Vorbis	False	identical_bank	resources.assets:1348	[310012] Joseph	1	1
+itch	resources.assets:1067	Heavy_Footstep_Wood_Creaky_walk_16	Vorbis	True	no_exact_or_same_name_match			0	0
+itch	resources.assets:1068	footstep_concrete_walk_18	Vorbis	False	identical_bank	resources.assets:1349	footstep_concrete_walk_18	1	1
+itch	resources.assets:1069	footstep_dirt_walk_run_08	Vorbis	False	identical_bank	resources.assets:1350	footstep_dirt_walk_run_08	1	1
+itch	resources.assets:1070	Zombie_12 - Aggressive	PCM16LE	False	identical_bank	resources.assets:1351	Zombie_12 - Aggressive	1	1
+itch	resources.assets:1071	Sword Woosh 7	PCM16LE	False	identical_bank	resources.assets:1352	Sword Woosh 7	1	1
+itch	resources.assets:1072	[320018] Bruno	Vorbis	False	identical_bank	resources.assets:1353	[320018] Bruno	1	1
+itch	resources.assets:1073	STEPS Wood, Creaky, Walk 04	PCM16LE	False	identical_bank	resources.assets:1354	STEPS Wood, Creaky, Walk 04	1	1
+itch	resources.assets:1074	STEPS Wood, Creaky, Walk 01	PCM16LE	False	identical_bank	resources.assets:1355	STEPS Wood, Creaky, Walk 01	1	1
+itch	resources.assets:1075	Sword Woosh 1	PCM16LE	False	identical_bank	resources.assets:1356	Sword Woosh 1	1	1
+itch	resources.assets:1076	Heavy sword woosh 10	PCM16LE	False	identical_bank	resources.assets:1357	Heavy sword woosh 10	1	1
+itch	resources.assets:1077	Pistol Draw	PCM16LE	False	identical_bank	resources.assets:1358	Pistol Draw	1	1
+itch	resources.assets:1078	footstep_dirt_walk_run_05	Vorbis	False	identical_bank	resources.assets:1360	footstep_dirt_walk_run_05	1	1
+itch	resources.assets:1079	[320001] Joseph	Vorbis	False	identical_bank	resources.assets:1312	[320001] Joseph	3	3
+itch	resources.assets:1080	[310004] Bruno	Vorbis	False	identical_bank	resources.assets:1362	[310004] Bruno	1	1
+itch	resources.assets:1081	gun_revolver_pistol_shot_04	Vorbis	False	probable_reencoding	resources.assets:1363	gun_revolver_pistol_shot_04	0	0
+itch	resources.assets:1082	[300032] Bruno	Vorbis	False	identical_bank	resources.assets:1364	[300032] Bruno	1	1
+itch	resources.assets:1083	BigBluntingImpact - Mono	PCM16LE	False	identical_bank	resources.assets:1365	BigBluntingImpact - Mono	1	1
+itch	resources.assets:1084	Ghoul Guttural Growl	PCM16LE	False	identical_bank	resources.assets:1366	Ghoul Guttural Growl	1	1
+itch	resources.assets:1085	Zombie_7	PCM16LE	False	identical_bank	resources.assets:1367	Zombie_7	1	1
+itch	resources.assets:1086	unsheathe_sword_with_ringout	Vorbis	False	identical_bank	resources.assets:1368	unsheathe_sword_with_ringout	1	1
+itch	resources.assets:1087	M107A1_OneShot_1	PCM16LE	False	identical_bank	resources.assets:1369	M107A1_OneShot_1	1	1
+itch	resources.assets:1088	[300027] Joseph	Vorbis	False	identical_bank	resources.assets:1370	[300027] Joseph	1	1
+itch	resources.assets:1089	[310008] Bruno	Vorbis	False	identical_bank	resources.assets:1371	[310008] Bruno	1	1
+itch	resources.assets:1090	Alien Death_02	Vorbis	False	probable_reencoding	resources.assets:1372	Alien Death_02	0	0
+itch	resources.assets:1091	Fire bolt 2	Vorbis	False	probable_reencoding	resources.assets:1373	Fire bolt 2	0	0
+itch	resources.assets:1092	[320003] Tony	Vorbis	False	identical_bank	resources.assets:1374	[320003] Tony	1	1
+itch	resources.assets:1093	[300026] Joseph	Vorbis	False	identical_bank	resources.assets:1375	[300026] Joseph	1	1
+itch	resources.assets:1094	MARTIAL_ARTS_Kick_Punch_RR6_mono	PCM16LE	False	identical_bank	resources.assets:1376	MARTIAL_ARTS_Kick_Punch_RR6_mono	1	1
+itch	resources.assets:1095	Revolver Holster	PCM16LE	False	identical_bank	resources.assets:1377	Revolver Holster	1	1
+itch	resources.assets:1096	footstep_metal_low_walk_02	Vorbis	False	identical_bank	resources.assets:1378	footstep_metal_low_walk_02	1	1
+itch	resources.assets:1097	SWORD_Hit_Armor_Hard_RR6_mono	PCM16LE	False	identical_bank	resources.assets:1379	SWORD_Hit_Armor_Hard_RR6_mono	1	1
+itch	resources.assets:1098	bullet_impact_metal_light_03	Vorbis	False	identical_bank	resources.assets:1380	bullet_impact_metal_light_03	1	1
+itch	resources.assets:1099	voice_female_a_breath_run_loop	Vorbis	False	probable_reencoding	resources.assets:1381	voice_female_a_breath_run_loop	0	0
+itch	resources.assets:1100	[310010] Bruno	Vorbis	False	identical_bank	resources.assets:1382	[310010] Bruno	1	1
+itch	resources.assets:1101	footstep_metal_low_walk_01	Vorbis	False	identical_bank	resources.assets:1383	footstep_metal_low_walk_01	1	1
+itch	resources.assets:1102	IMPACT_Bullet_Metal_06_mono	PCM16LE	False	identical_bank	resources.assets:1385	IMPACT_Bullet_Metal_06_mono	1	1
+itch	resources.assets:1103	gun_machinegun_auto_heavy_shot_04	PCM16LE	False	identical_bank	resources.assets:1387	gun_machinegun_auto_heavy_shot_04	1	1
+itch	resources.assets:1104	Ghoul_Short & Raw 6	PCM16LE	False	identical_bank	resources.assets:1388	Ghoul_Short & Raw 6	1	1
+itch	resources.assets:1105	gun_pistol_dry_fire_06	PCM16LE	False	identical_bank	resources.assets:1389	gun_pistol_dry_fire_06	1	1
+itch	resources.assets:1106	voice_male_b_hurt_pain_set_5_15	PCM16LE	False	identical_bank	resources.assets:1390	voice_male_b_hurt_pain_set_5_15	1	1
+itch	resources.assets:1107	gun_revolver_pistol_cylinder_close_03	PCM16LE	False	identical_bank	resources.assets:1392	gun_revolver_pistol_cylinder_close_03	1	1
+itch	resources.assets:1108	footstep_sand_slide_04	PCM16LE	False	identical_bank	resources.assets:1393	footstep_sand_slide_04	1	1
+itch	resources.assets:1109	Hit_Wood 02	PCM16LE	False	probable_reencoding	resources.assets:1394	Hit_Wood 02	0	0
+itch	resources.assets:1110	PostEffect2	Vorbis	False	probable_reencoding	resources.assets:1395	PostEffect2	0	0
+itch	resources.assets:1111	Ghoul Long Scream 1	Vorbis	False	probable_reencoding	resources.assets:1396	Ghoul Long Scream 1	0	0
+itch	resources.assets:1112	footstep_grass_walk_03	Vorbis	False	identical_bank	resources.assets:1397	footstep_grass_walk_03	1	1
+itch	resources.assets:1113	Torch Swing 1	PCM16LE	False	identical_bank	resources.assets:1400	Torch Swing 1	1	1
+itch	resources.assets:1114	[320014] Joseph	Vorbis	False	identical_bank	resources.assets:1401	[320014] Joseph	1	1
+itch	resources.assets:1115	[300007] Joseph	Vorbis	False	identical_bank	resources.assets:1402	[300007] Joseph	1	1
+itch	resources.assets:1116	Rock 7	PCM16LE	False	identical_bank	resources.assets:1403	Rock 7	1	1
+itch	resources.assets:1117	[300004] Baron	Vorbis	False	identical_bank	resources.assets:1404	[300004] Baron	1	1
+itch	resources.assets:1118	footstep_dirt_walk_run_07	Vorbis	False	identical_bank	resources.assets:1405	footstep_dirt_walk_run_07	1	1
+itch	resources.assets:1119	SWORD_Hit_Armor_Hard_RR7_mono	PCM16LE	False	identical_bank	resources.assets:1406	SWORD_Hit_Armor_Hard_RR7_mono	1	1
+itch	resources.assets:1120	footstep_wood_land_v2_01	PCM16LE	False	identical_bank	resources.assets:1407	footstep_wood_land_v2_01	1	1
+itch	resources.assets:1121	Glass 1	PCM16LE	False	identical_bank	resources.assets:1408	Glass 1	1	1
+itch	resources.assets:1122	[320019] Baron	Vorbis	False	identical_bank	resources.assets:1409	[320019] Baron	1	1
+itch	resources.assets:1123	[300023] Vireth	Vorbis	False	identical_bank	resources.assets:1410	[300023] Vireth	1	1
+itch	resources.assets:1124	STEPS Wood, Creaky, Run 01	PCM16LE	True	no_exact_or_same_name_match			0	0
+itch	resources.assets:1125	gun_machinegun_auto_heavy_reload_02	PCM16LE	False	identical_bank	resources.assets:1411	gun_machinegun_auto_heavy_reload_02	1	1
+itch	resources.assets:1126	gun_machinegun_auto_heavy_shot_03	PCM16LE	False	identical_bank	resources.assets:1412	gun_machinegun_auto_heavy_shot_03	1	1
+itch	resources.assets:1127	[320011] Vireth	Vorbis	False	identical_bank	resources.assets:1413	[320011] Vireth	1	1
+itch	resources.assets:1128	[310019] Baron	Vorbis	False	identical_bank	resources.assets:1414	[310019] Baron	1	1
+itch	resources.assets:1129	Fire bolt 3	Vorbis	False	probable_reencoding	resources.assets:1415	Fire bolt 3	0	0
+itch	resources.assets:1130	[310001] Joseph	Vorbis	False	identical_bank	resources.assets:1416	[310001] Joseph	1	1
+itch	resources.assets:1131	gun_rifle_grab_pickup_01	PCM16LE	False	identical_bank	resources.assets:1417	gun_rifle_grab_pickup_01	1	1
+itch	resources.assets:1132	UTS15_manipulated	PCM16LE	False	identical_bank	resources.assets:1418	UTS15_manipulated	1	1
+itch	resources.assets:1133	[320210] Joseph	Vorbis	False	identical_bank	resources.assets:1419	[320210] Joseph	1	2
+itch	resources.assets:1134	voice_male_b_hurt_pain_set_5_16	PCM16LE	False	identical_bank	resources.assets:1420	voice_male_b_hurt_pain_set_5_16	1	1
+itch	resources.assets:1135	footstep_wood_walk_03	Vorbis	False	probable_reencoding	resources.assets:1421	footstep_wood_walk_03	0	0
+itch	resources.assets:1136	Plastic Foley Impact 1	PCM16LE	False	identical_bank	resources.assets:1422	Plastic Foley Impact 1	1	1
+itch	resources.assets:1137	gun_revolver_pistol_shot_01	Vorbis	False	probable_reencoding	resources.assets:1423	gun_revolver_pistol_shot_01	0	0
+itch	resources.assets:1138	[300031] Joseph	Vorbis	False	identical_bank	resources.assets:1424	[300031] Joseph	1	1
+itch	resources.assets:1139	[320104] Tony	Vorbis	False	identical_bank	resources.assets:1425	[320104] Tony	1	1
+itch	resources.assets:1140	Alien Growl_04	Vorbis	False	probable_reencoding	resources.assets:1426	Alien Growl_04	0	0
+itch	resources.assets:1141	Zombie_2 - Growl	PCM16LE	False	identical_bank	resources.assets:1427	Zombie_2 - Growl	1	1
+itch	resources.assets:1142	AR Draw	PCM16LE	False	identical_bank	resources.assets:1428	AR Draw	1	1
+itch	resources.assets:1143	gun_revolver_pistol_shot_03	Vorbis	False	probable_reencoding	resources.assets:1429	gun_revolver_pistol_shot_03	0	0
+itch	resources.assets:1144	[320008] Baron	Vorbis	False	identical_bank	resources.assets:1430	[320008] Baron	3	3
+itch	resources.assets:1145	gun_machinegun_auto_heavy_shot_06	PCM16LE	False	identical_bank	resources.assets:1431	gun_machinegun_auto_heavy_shot_06	1	1
+itch	resources.assets:1146	[300010] Baron	Vorbis	False	identical_bank	resources.assets:1433	[300010] Baron	1	1
+itch	resources.assets:1147	AR Holster	PCM16LE	False	identical_bank	resources.assets:1434	AR Holster	1	1
+itch	resources.assets:1148	Rock 8	PCM16LE	False	identical_bank	resources.assets:1435	Rock 8	1	1
+itch	resources.assets:1149	[320008] Baron	Vorbis	False	identical_bank	resources.assets:1430	[320008] Baron	3	3
+itch	resources.assets:1150	[320009] Joseph	Vorbis	False	identical_bank	resources.assets:1437	[320009] Joseph	1	1
+itch	resources.assets:1151	[320207] Joseph	Vorbis	False	identical_bank	resources.assets:1438	[320207] Joseph	1	1
+itch	resources.assets:1152	[320114] Vireth	Vorbis	False	identical_bank	resources.assets:1439	[320114] Vireth	1	1
+itch	resources.assets:1153	footstep_concrete_run_01	Vorbis	False	identical_bank	resources.assets:1441	footstep_concrete_run_01	1	1
+itch	resources.assets:1154	[320020] Joseph	Vorbis	False	identical_bank	resources.assets:1442	[320020] Joseph	3	3
+itch	resources.assets:1155	Male running loop (Brething) 3	Vorbis	False	probable_reencoding	resources.assets:1443	Male running loop (Brething) 3	0	0
+itch	resources.assets:1156	Zombie_11 - Aggressive	PCM16LE	False	identical_bank	resources.assets:1444	Zombie_11 - Aggressive	1	1
+itch	resources.assets:1157	M134 Rotate [END]	PCM16LE	False	identical_bank	resources.assets:1445	M134 Rotate [END]	1	1
+itch	resources.assets:1158	Glass 7	PCM16LE	False	identical_bank	resources.assets:1446	Glass 7	1	1
+itch	resources.assets:1159	Ghoul_Short & Raw 12	PCM16LE	False	identical_bank	resources.assets:1447	Ghoul_Short & Raw 12	1	1
+itch	resources.assets:1160	[320102] Isabeau	Vorbis	False	identical_bank	resources.assets:1448	[320102] Isabeau	1	1
+itch	resources.assets:1161	gun_machinegun_auto_heavy_shot_08	PCM16LE	False	identical_bank	resources.assets:1449	gun_machinegun_auto_heavy_shot_08	1	1
+itch	resources.assets:1162	Alien Death_01	Vorbis	False	probable_reencoding	resources.assets:1450	Alien Death_01	0	0
+itch	resources.assets:1163	voice_male_b_effort_jump_09	PCM16LE	False	identical_bank	resources.assets:1451	voice_male_b_effort_jump_09	1	1
+itch	resources.assets:1164	FireExplosion4	Vorbis	False	probable_reencoding	resources.assets:1452	FireExplosion4	0	0
+itch	resources.assets:1165	bullet_impact_dirt_01	PCM16LE	False	identical_bank	resources.assets:1454	bullet_impact_dirt_01	1	1
+itch	resources.assets:1166	footstep_concrete_walk_20	Vorbis	False	identical_bank	resources.assets:1455	footstep_concrete_walk_20	1	1
+itch	resources.assets:1167	footstep_concrete_run_06	PCM16LE	False	identical_bank	resources.assets:1456	footstep_concrete_run_06	1	1
+itch	resources.assets:1168	voice_male_b_hurt_pain_set_5_17	PCM16LE	False	identical_bank	resources.assets:1457	voice_male_b_hurt_pain_set_5_17	1	1
+itch	resources.assets:1169	[320108] Joseph	Vorbis	False	identical_bank	resources.assets:1458	[320108] Joseph	1	1
+itch	resources.assets:1170	bullet_impact_rock_07	Vorbis	False	identical_bank	resources.assets:1459	bullet_impact_rock_07	1	1
+itch	resources.assets:1171	voice_male_b_effort_jump_08	PCM16LE	False	identical_bank	resources.assets:1460	voice_male_b_effort_jump_08	1	1
+itch	resources.assets:1172	Zombie_10 - Aggressive	PCM16LE	False	identical_bank	resources.assets:1461	Zombie_10 - Aggressive	1	1
+itch	resources.assets:1173	Body Drop 3	PCM16LE	False	identical_bank	resources.assets:1462	Body Drop 3	1	1
+itch	resources.assets:1174	Body Drop 4	PCM16LE	False	identical_bank	resources.assets:1463	Body Drop 4	1	1
+itch	resources.assets:1175	[300017] Isabeau	Vorbis	False	identical_bank	resources.assets:1464	[300017] Isabeau	1	1
+itch	resources.assets:1176	footstep_gravel_walk_13	Vorbis	False	identical_bank	resources.assets:1465	footstep_gravel_walk_13	1	1
+itch	resources.assets:1177	[300016] Joseph	Vorbis	False	identical_bank	resources.assets:1466	[300016] Joseph	1	1
+itch	resources.assets:1178	[320208] Baron	Vorbis	False	identical_bank	resources.assets:1467	[320208] Baron	1	1
+itch	resources.assets:1179	Alien Die!	Vorbis	False	probable_reencoding	resources.assets:1468	Alien Die!	0	0
+itch	resources.assets:1180	footstep_metal_low_run_03	Vorbis	False	identical_bank	resources.assets:1469	footstep_metal_low_run_03	1	1
+itch	resources.assets:1181	[320007] Bruno	Vorbis	False	identical_bank	resources.assets:1471	[320007] Bruno	1	1
+itch	resources.assets:1182	IMPACT_Metal_Cling_Dual_Tone_mono	PCM16LE	False	identical_bank	resources.assets:1472	IMPACT_Metal_Cling_Dual_Tone_mono	1	1
+itch	resources.assets:1183	punch_heavy_huge_distorted_03	PCM16LE	False	identical_bank	resources.assets:1473	punch_heavy_huge_distorted_03	1	1
+itch	resources.assets:1184	Zombie_4 - Growl	Vorbis	False	probable_reencoding	resources.assets:1474	Zombie_4 - Growl	0	0
+itch	resources.assets:1185	voice_male_b_effort_jump_02	PCM16LE	False	identical_bank	resources.assets:1475	voice_male_b_effort_jump_02	1	1
+itch	resources.assets:1186	etfx_explosion_rocket	PCM16LE	False	identical_bank	resources.assets:1476	etfx_explosion_rocket	1	1
+itch	resources.assets:1187	[300018] Joseph	Vorbis	False	identical_bank	resources.assets:1477	[300018] Joseph	1	1
+itch	resources.assets:1188	[320208] Baron	Vorbis	False	identical_bank	resources.assets:1478	[320208] Baron	1	1
+itch	resources.assets:1189	Ghoul_Short & Raw 11	PCM16LE	False	identical_bank	resources.assets:1479	Ghoul_Short & Raw 11	1	1
+itch	resources.assets:1190	[300019] Vireth	Vorbis	False	identical_bank	resources.assets:1480	[300019] Vireth	1	1
+itch	resources.assets:1191	voice_female_b_effort_jump_action_01	PCM16LE	False	identical_bank	resources.assets:1481	voice_female_b_effort_jump_action_01	1	1
+itch	resources.assets:1192	[320012] Joseph	Vorbis	False	identical_bank	resources.assets:1482	[320012] Joseph	1	2
+itch	resources.assets:1193	Zombie_1 - Growl	PCM16LE	False	identical_bank	resources.assets:1484	Zombie_1 - Growl	1	1
+itch	resources.assets:1194	etfx_explosion_nuke	Vorbis	False	identical_bank	resources.assets:1485	etfx_explosion_nuke	1	1
+itch	resources.assets:1195	footstep_grass_run_01	Vorbis	False	identical_bank	resources.assets:1486	footstep_grass_run_01	1	1
+itch	resources.assets:1196	Asylum_Gore_Slash_2	Vorbis	False	probable_reencoding	resources.assets:1487	Asylum_Gore_Slash_2	0	0
+itch	resources.assets:1197	[300020] Joseph	Vorbis	False	identical_bank	resources.assets:1488	[300020] Joseph	1	1
+itch	resources.assets:1198	voice_female_b_hurt_pain_12	PCM16LE	False	identical_bank	resources.assets:1489	voice_female_b_hurt_pain_12	1	1
+itch	resources.assets:1199	[320106] Tony	Vorbis	False	identical_bank	resources.assets:1490	[320106] Tony	1	1
+itch	resources.assets:1200	Alien Attack_02	Vorbis	False	probable_reencoding	resources.assets:1491	Alien Attack_02	0	0
+itch	resources.assets:1201	Glass 3	PCM16LE	False	probable_reencoding	resources.assets:1492	Glass 3	0	0
+itch	resources.assets:1202	Ghoul_Short & Raw 9	PCM16LE	False	identical_bank	resources.assets:1493	Ghoul_Short & Raw 9	1	1
+itch	resources.assets:1203	gun_machinegun_auto_heavy_shot_00_tail_only_01	Vorbis	False	probable_reencoding	resources.assets:1494	gun_machinegun_auto_heavy_shot_00_tail_only_01	0	0
+itch	resources.assets:1204	[320015] Vireth	Vorbis	False	identical_bank	resources.assets:1495	[320015] Vireth	1	1
+itch	resources.assets:1205	[300024] Tony	Vorbis	False	identical_bank	resources.assets:1496	[300024] Tony	1	1
+itch	resources.assets:1206	bullet_impact_metal_heavy_01	PCM16LE	False	identical_bank	resources.assets:1497	bullet_impact_metal_heavy_01	1	1
+itch	resources.assets:1207	[320008] Baron	Vorbis	False	identical_bank	resources.assets:1430	[320008] Baron	3	3
+itch	resources.assets:1208	UTS15_reload_8	PCM16LE	False	identical_bank	resources.assets:1499	UTS15_reload_8	1	1
+itch	resources.assets:1209	[320209] Vireth	Vorbis	False	identical_bank	resources.assets:1500	[320209] Vireth	1	1
+itch	resources.assets:1210	footstep_grass_run_03	Vorbis	False	identical_bank	resources.assets:1502	footstep_grass_run_03	1	1
+itch	resources.assets:1211	Alien Attack_03	Vorbis	False	probable_reencoding	resources.assets:1503	Alien Attack_03	0	0
+itch	resources.assets:1212	Revolver Draw	PCM16LE	False	identical_bank	resources.assets:1504	Revolver Draw	1	1
+itch	resources.assets:1213	Asylum_Gore_Slash	Vorbis	False	probable_reencoding	resources.assets:1506	Asylum_Gore_Slash	0	0
+itch	resources.assets:1214	M107A1_OneShot_2	PCM16LE	False	identical_bank	resources.assets:1507	M107A1_OneShot_2	1	1
+itch	resources.assets:1215	polygon_explosion_energynuke2	Vorbis	False	identical_bank	resources.assets:1508	polygon_explosion_energynuke2	1	1
+itch	resources.assets:1216	Ghoul Screams 2	Vorbis	False	probable_reencoding	resources.assets:1509	Ghoul Screams 2	0	0
+itch	resources.assets:1217	[320010] Baron	Vorbis	False	identical_bank	resources.assets:1510	[320010] Baron	1	1
+itch	resources.assets:1218	FIRE_Campfire_Active_Smooth_01_loop_mono	Vorbis	False	probable_reencoding	resources.assets:1511	FIRE_Campfire_Active_Smooth_01_loop_mono	0	0
+itch	resources.assets:1219	[310011] Bruno	Vorbis	False	identical_bank	resources.assets:1513	[310011] Bruno	1	1
+itch	resources.assets:1220	[320020] Joseph	Vorbis	False	identical_bank	resources.assets:1442	[320020] Joseph	3	3
+itch	resources.assets:1221	[320017] Tony	Vorbis	False	identical_bank	resources.assets:1515	[320017] Tony	1	1
+itch	resources.assets:1222	Heavy_Footstep_Wood_Creaky_walk_30	Vorbis	True	no_exact_or_same_name_match			0	0
+itch	resources.assets:1223	Alien Growl_03	PCM16LE	False	identical_bank	resources.assets:1516	Alien Growl_03	1	1
+itch	resources.assets:1224	M134 Rotate [LOOP]	Vorbis	False	probable_reencoding	resources.assets:1517	M134 Rotate [LOOP]	0	0
+itch	resources.assets:1225	footstep_concrete_run_05	Vorbis	False	identical_bank	resources.assets:1518	footstep_concrete_run_05	1	1
+itch	resources.assets:1226	Sword Woosh 14	PCM16LE	False	identical_bank	resources.assets:1519	Sword Woosh 14	1	1
+itch	resources.assets:1227	footstep_concrete_walk_22	Vorbis	False	identical_bank	resources.assets:1520	footstep_concrete_walk_22	1	1
+itch	resources.assets:1228	footstep_snow_land_03	PCM16LE	False	identical_bank	resources.assets:1521	footstep_snow_land_03	1	1
+itch	resources.assets:1229	IMPACT_Bullet_Metal_07_mono	PCM16LE	False	identical_bank	resources.assets:1523	IMPACT_Bullet_Metal_07_mono	1	1
+itch	resources.assets:1230	[320113] Tony	Vorbis	False	identical_bank	resources.assets:1524	[320113] Tony	1	1
+itch	resources.assets:1231	voice_male_b_hurt_pain_set_3_03	PCM16LE	False	identical_bank	resources.assets:1526	voice_male_b_hurt_pain_set_3_03	1	1
+itch	resources.assets:1232	[310013] Bruno	Vorbis	False	identical_bank	resources.assets:1527	[310013] Bruno	1	1
+itch	resources.assets:1233	gun_machinegun_auto_heavy_shot_07	PCM16LE	False	identical_bank	resources.assets:1530	gun_machinegun_auto_heavy_shot_07	1	1
+itch	resources.assets:1234	[320013] Baron	Vorbis	False	identical_bank	resources.assets:1531	[320013] Baron	1	1
+itch	resources.assets:1235	[300030] Bruno	Vorbis	False	identical_bank	resources.assets:1532	[300030] Bruno	1	1
+itch	resources.assets:1236	[320105] Tony	Vorbis	False	identical_bank	resources.assets:1534	[320105] Tony	1	1
+itch	resources.assets:1237	HeavyFootStep	Vorbis	True	no_exact_or_same_name_match			0	0
+itch	resources.assets:1238	PortalIn	Vorbis	False	probable_reencoding	resources.assets:1535	PortalIn	0	0
+itch	resources.assets:1239	footstep_wood_run_04	PCM16LE	False	identical_bank	resources.assets:1536	footstep_wood_run_04	1	1
+itch	resources.assets:1240	footstep_concrete_walk_21	Vorbis	False	identical_bank	resources.assets:1538	footstep_concrete_walk_21	1	1
+itch	resources.assets:1241	footstep_metal_low_run_04	Vorbis	False	identical_bank	resources.assets:1539	footstep_metal_low_run_04	1	1
+itch	resources.assets:1242	Alien Death_04	Vorbis	False	probable_reencoding	resources.assets:1540	Alien Death_04	0	0
+itch	resources.assets:1243	[310017] Joseph	Vorbis	False	identical_bank	resources.assets:1541	[310017] Joseph	1	1
+itch	resources.assets:1244	footstep_wood_run_02	Vorbis	False	probable_reencoding	resources.assets:1543	footstep_wood_run_02	0	0
+itch	resources.assets:1245	[320012] Joseph	Vorbis	False	identical_bank	resources.assets:1545	[320012] Joseph	1	1
+itch	resources.assets:1246	Sword Woosh 10	PCM16LE	False	identical_bank	resources.assets:1546	Sword Woosh 10	1	1
+itch	resources.assets:1247	Ghoul_Short & Raw 15	Vorbis	False	probable_reencoding	resources.assets:1547	Ghoul_Short & Raw 15	0	0
+itch	resources.assets:1248	footstep_concrete_land_10	PCM16LE	False	identical_bank	resources.assets:1548	footstep_concrete_land_10	1	1
+itch	resources.assets:1249	Bloody Axe Impact 9	PCM16LE	False	identical_bank	resources.assets:1549	Bloody Axe Impact 9	1	1
+itch	resources.assets:1250	gun_machinegun_auto_heavy_reload_01	PCM16LE	False	identical_bank	resources.assets:1550	gun_machinegun_auto_heavy_reload_01	1	1
+itch	resources.assets:1251	Glass 4	PCM16LE	False	identical_bank	resources.assets:1551	Glass 4	1	1
+itch	resources.assets:1252	footstep_concrete_walk_05	Vorbis	False	identical_bank	resources.assets:1552	footstep_concrete_walk_05	1	1
+itch	resources.assets:1253	SWORD_Hit_Armor_Hard_RR8_mono	PCM16LE	False	identical_bank	resources.assets:1553	SWORD_Hit_Armor_Hard_RR8_mono	1	1
+itch	resources.assets:1254	gun_revolver_pistol_shot_02	Vorbis	False	probable_reencoding	resources.assets:1554	gun_revolver_pistol_shot_02	0	0
+itch	resources.assets:1255	Heavy_Footstep_Wood_Creaky_walk_07	Vorbis	True	no_exact_or_same_name_match			0	0
+itch	resources.assets:1256	[300013] Hector	Vorbis	False	identical_bank	resources.assets:1555	[300013] Hector	1	1
+itch	resources.assets:1257	STEPS Wood, Creaky, Walk 03	PCM16LE	False	identical_bank	resources.assets:1556	STEPS Wood, Creaky, Walk 03	1	1
+itch	resources.assets:1258	footstep_concrete_run_03	Vorbis	False	identical_bank	resources.assets:1557	footstep_concrete_run_03	1	1
+itch	resources.assets:1259	gun_semi_auto_rifle_dry_fire_02	PCM16LE	False	identical_bank	resources.assets:1558	gun_semi_auto_rifle_dry_fire_02	1	1
+itch	resources.assets:1260	Torch Swing 3	PCM16LE	False	identical_bank	resources.assets:1559	Torch Swing 3	1	1
+itch	resources.assets:1261	footstep_wood_walk_04	Vorbis	False	probable_reencoding	resources.assets:1560	footstep_wood_walk_04	0	0
+itch	resources.assets:1262	footstep_wood_walk_02	Vorbis	False	probable_reencoding	resources.assets:1561	footstep_wood_walk_02	0	0
+itch	resources.assets:1263	footstep_concrete_walk_04	Vorbis	False	identical_bank	resources.assets:1562	footstep_concrete_walk_04	1	1
+itch	resources.assets:1264	M107A1_OneShot_4	PCM16LE	False	identical_bank	resources.assets:1563	M107A1_OneShot_4	1	1
+itch	resources.assets:1265	footstep_wood_land_03	PCM16LE	False	identical_bank	resources.assets:1565	footstep_wood_land_03	1	1
+itch	resources.assets:1266	Sword Stab (Flesh) 5	PCM16LE	False	identical_bank	resources.assets:1566	Sword Stab (Flesh) 5	1	1
+itch	resources.assets:1267	RELOAD_Eject_Leaver_Action_stereo	PCM16LE	False	identical_bank	resources.assets:1567	RELOAD_Eject_Leaver_Action_stereo	1	1
+itch	resources.assets:1268	footstep_gravel_walk_08	Vorbis	False	identical_bank	resources.assets:1568	footstep_gravel_walk_08	1	1
+itch	resources.assets:1269	SWORD_Hit_Armor_Hard_RR3_mono	PCM16LE	False	identical_bank	resources.assets:1569	SWORD_Hit_Armor_Hard_RR3_mono	1	1
+itch	resources.assets:1270	voice_male_b_hurt_pain_set_3_02	PCM16LE	False	identical_bank	resources.assets:1571	voice_male_b_hurt_pain_set_3_02	1	1
+itch	resources.assets:1271	[320006] Isabeau	Vorbis	False	identical_bank	resources.assets:1572	[320006] Isabeau	1	1
+itch	resources.assets:1272	[320213] Vireth	Vorbis	False	identical_bank	resources.assets:1573	[320213] Vireth	1	1
+itch	resources.assets:1273	SWORD_Hit_Armor_Hard_RR5_mono	PCM16LE	False	identical_bank	resources.assets:1574	SWORD_Hit_Armor_Hard_RR5_mono	1	1
+itch	resources.assets:1274	Zombie_14 - Aggressive	PCM16LE	False	identical_bank	resources.assets:1575	Zombie_14 - Aggressive	1	1
+itch	resources.assets:1275	[300011] Baron	Vorbis	False	identical_bank	resources.assets:1576	[300011] Baron	1	1
+itch	resources.assets:1276	STEPS Wood, Creaky, Run 24	PCM16LE	True	no_exact_or_same_name_match			0	0
+itch	resources.assets:1277	Revolver Ejection Bullets	PCM16LE	False	identical_bank	resources.assets:1577	Revolver Ejection Bullets	1	1
+itch	resources.assets:1278	Ghoul_Short & Raw 10	PCM16LE	False	identical_bank	resources.assets:1578	Ghoul_Short & Raw 10	1	1
+itch	resources.assets:1279	Sword Stab (Flesh) 1	PCM16LE	False	identical_bank	resources.assets:1579	Sword Stab (Flesh) 1	1	1
+itch	resources.assets:1280	fear_confuse_horror_spell_02	Vorbis	False	probable_reencoding	resources.assets:1580	fear_confuse_horror_spell_02	0	0
+itch	resources.assets:1281	[320004] Bruno	Vorbis	False	identical_bank	resources.assets:1581	[320004] Bruno	1	1
+itch	resources.assets:1282	footstep_concrete_walk_12	PCM16LE	False	identical_bank	resources.assets:1582	footstep_concrete_walk_12	1	1
+itch	resources.assets:1283	Heavy_Footstep_Wood_Creaky_walk_05	Vorbis	True	no_exact_or_same_name_match			0	0
+itch	resources.assets:1284	Alien Attack_01	Vorbis	False	probable_reencoding	resources.assets:1583	Alien Attack_01	0	0
+itch	resources.assets:1285	footstep_concrete_walk_16	PCM16LE	False	identical_bank	resources.assets:1584	footstep_concrete_walk_16	1	1
+itch	resources.assets:1286	Zombie_15 - Aggressive	PCM16LE	False	identical_bank	resources.assets:1585	Zombie_15 - Aggressive	1	1
+itch	resources.assets:1287	footstep_concrete_walk_01	Vorbis	False	identical_bank	resources.assets:1586	footstep_concrete_walk_01	1	1
+itch	resources.assets:1288	[310006] Bruno	Vorbis	False	identical_bank	resources.assets:1587	[310006] Bruno	1	1
+itch	resources.assets:1289	voice_male_b_death_torture_13_modified	PCM16LE	False	identical_bank	resources.assets:1588	voice_male_b_death_torture_13_modified	1	1
+itch	resources.assets:1290	footstep_concrete_land_v2_02	PCM16LE	False	identical_bank	resources.assets:1590	footstep_concrete_land_v2_02	1	1
+itch	resources.assets:1291	voice_male_b_effort_jump_01	PCM16LE	False	identical_bank	resources.assets:1591	voice_male_b_effort_jump_01	1	1
+itch	resources.assets:1292	gun_revolver_pistol_cylinder_open_01	PCM16LE	False	identical_bank	resources.assets:1592	gun_revolver_pistol_cylinder_open_01	1	1
+itch	resources.assets:1293	footstep_grass_walk_02	Vorbis	False	identical_bank	resources.assets:1594	footstep_grass_walk_02	1	1
+itch	resources.assets:1294	sword_ringout	PCM16LE	False	identical_bank	resources.assets:1595	sword_ringout	1	1
+itch	resources.assets:1295	sword_impact_body	PCM16LE	False	identical_bank	resources.assets:1597	sword_impact_body	1	1
+itch	resources.assets:1296	Zombie_13 - Aggressive	PCM16LE	False	identical_bank	resources.assets:1598	Zombie_13 - Aggressive	1	1
+itch	resources.assets:1297	MARTIAL_ARTS_Kick_Punch_RR5_mono	PCM16LE	False	identical_bank	resources.assets:1599	MARTIAL_ARTS_Kick_Punch_RR5_mono	1	1
+itch	resources.assets:1298	footstep_metal_low_walk_05	Vorbis	False	identical_bank	resources.assets:1600	footstep_metal_low_walk_05	1	1
+itch	resources.assets:1299	Rock 6	PCM16LE	False	identical_bank	resources.assets:1601	Rock 6	1	1
+itch	resources.assets:1300	[320020] Joseph	Vorbis	False	identical_bank	resources.assets:1442	[320020] Joseph	3	3
+itch	resources.assets:1301	Fire bolt 15	Vorbis	False	probable_reencoding	resources.assets:1603	Fire bolt 15	0	0
+itch	resources.assets:1302	[300015] Isabeau	Vorbis	False	identical_bank	resources.assets:1604	[300015] Isabeau	1	1
+itch	resources.assets:1303	STEPS Wood, Creaky, Run 21	PCM16LE	True	no_exact_or_same_name_match			0	0
+itch	resources.assets:1304	M107A1_OneShot_3	PCM16LE	False	identical_bank	resources.assets:1606	M107A1_OneShot_3	1	1
+itch	resources.assets:1305	Torch Swing 2	PCM16LE	False	identical_bank	resources.assets:1607	Torch Swing 2	1	1
+itch	resources.assets:1306	M134 Rotate [START]	PCM16LE	False	identical_bank	resources.assets:1608	M134 Rotate [START]	1	1
+itch	resources.assets:1307	Drinking 9	Vorbis	False	identical_bank	resources.assets:1609	Drinking 9	1	1
+itch	resources.assets:1308	Zombie_6	Vorbis	False	probable_reencoding	resources.assets:1610	Zombie_6	0	0
+itch	resources.assets:1309	footstep_gravel_run_05	Vorbis	False	identical_bank	resources.assets:1611	footstep_gravel_run_05	1	1
+itch	resources.assets:1310	footstep_dirt_walk_run_03	Vorbis	False	identical_bank	resources.assets:1612	footstep_dirt_walk_run_03	1	1
+itch	resources.assets:1311	[300009] Joseph	Vorbis	False	identical_bank	resources.assets:1613	[300009] Joseph	1	1
+itch	resources.assets:1312	footstep_grass_run_02	Vorbis	False	identical_bank	resources.assets:1614	footstep_grass_run_02	1	1
+itch	resources.assets:1313	voice_female_b_death_torture_05_modified	PCM16LE	False	identical_bank	resources.assets:1615	voice_female_b_death_torture_05_modified	1	1
+itch	resources.assets:1314	footstep_concrete_run_21	Vorbis	False	identical_bank	resources.assets:1616	footstep_concrete_run_21	1	1
+itch	resources.assets:1315	footstep_grass_walk_04	Vorbis	False	identical_bank	resources.assets:1617	footstep_grass_walk_04	1	1
+itch	resources.assets:1316	footstep_wood_run_01	Vorbis	False	probable_reencoding	resources.assets:1618	footstep_wood_run_01	0	0
+itch	resources.assets:1317	[300029] Joseph	Vorbis	False	identical_bank	resources.assets:1619	[300029] Joseph	1	1
+itch	resources.assets:1318	Sword Stab (Flesh) 6	PCM16LE	False	identical_bank	resources.assets:1620	Sword Stab (Flesh) 6	1	1
+itch	resources.assets:1319	[320005] Bruno	Vorbis	False	identical_bank	resources.assets:1621	[320005] Bruno	1	1
+itch	resources.assets:1320	footstep_metal_low_run_02	Vorbis	False	identical_bank	resources.assets:1622	footstep_metal_low_run_02	1	1
+itch	resources.assets:1321	Explosion W Sweep_01	PCM16LE	False	probable_reencoding	resources.assets:1623	Explosion W Sweep_01	0	0
+itch	resources.assets:1322	Rock 2	PCM16LE	False	identical_bank	resources.assets:1624	Rock 2	1	1
+itch	resources.assets:1323	Zombie_3 - Growl	Vorbis	False	probable_reencoding	resources.assets:1625	Zombie_3 - Growl	0	0
+itch	resources.assets:1324	[300014] Joseph	Vorbis	False	identical_bank	resources.assets:1626	[300014] Joseph	1	1
+itch	resources.assets:1325	[320103] Tony	Vorbis	False	identical_bank	resources.assets:1627	[320103] Tony	1	1
+itch	resources.assets:1326	[300012] Joseph	Vorbis	False	identical_bank	resources.assets:1628	[300012] Joseph	1	1
+itch	resources.assets:1327	voice_female_b_hurt_pain_13	PCM16LE	False	identical_bank	resources.assets:1629	voice_female_b_hurt_pain_13	1	1
+itch	resources.assets:1328	[300001] Joseph	Vorbis	False	identical_bank	resources.assets:1630	[300001] Joseph	1	1
+itch	resources.assets:1329	Game Kick 4	PCM16LE	False	identical_bank	resources.assets:1631	Game Kick 4	1	1
+itch	resources.assets:1330	footstep_metal_low_run_01	Vorbis	False	identical_bank	resources.assets:1632	footstep_metal_low_run_01	1	1
+itch	resources.assets:1331	voice_male_b_hurt_pain_set_3_01	PCM16LE	False	identical_bank	resources.assets:1633	voice_male_b_hurt_pain_set_3_01	1	1
+itch	resources.assets:1332	Fire bolt 1	Vorbis	False	probable_reencoding	resources.assets:1634	Fire bolt 1	0	0
+itch	resources.assets:1333	[300008] Baron	Vorbis	False	identical_bank	resources.assets:1635	[300008] Baron	1	1
+itch	resources.assets:1334	[310009] Bruno	Vorbis	False	identical_bank	resources.assets:1636	[310009] Bruno	1	1
+itch	resources.assets:1335	STEPS Wood, Creaky, Run 22	PCM16LE	True	no_exact_or_same_name_match			0	0
+itch	resources.assets:1336	Alien Aggro_01	Vorbis	False	probable_reencoding	resources.assets:1637	Alien Aggro_01	0	0
+itch	resources.assets:1337	voice_female_b_effort_jump_action_10	PCM16LE	False	identical_bank	resources.assets:1638	voice_female_b_effort_jump_action_10	1	1
+itch	resources.assets:1338	CASING_7-62_mm_Hard_Surface_RR3_mono	PCM16LE	False	identical_bank	resources.assets:1639	CASING_7-62_mm_Hard_Surface_RR3_mono	1	1
+itch	resources.assets:1339	footstep_gravel_land_11	Vorbis	False	identical_bank	resources.assets:1640	footstep_gravel_land_11	1	1
+itch	resources.assets:1340	footstep_wood_land_v2_05	PCM16LE	False	identical_bank	resources.assets:1641	footstep_wood_land_v2_05	1	1
+itch	resources.assets:1341	[320112] Vireth	Vorbis	False	identical_bank	resources.assets:1642	[320112] Vireth	1	1
+itch	resources.assets:1342	[320205] Bruno	Vorbis	False	identical_bank	resources.assets:1644	[320205] Bruno	1	1
+itch	resources.assets:1343	voice_male_b_effort_jump_03	PCM16LE	False	identical_bank	resources.assets:1645	voice_male_b_effort_jump_03	1	1
+itch	resources.assets:1344	gun_semi_auto_rifle_cock_01	PCM16LE	False	identical_bank	resources.assets:1646	gun_semi_auto_rifle_cock_01	1	1
+itch	resources.assets:1345	Whispering_SHORT_LOOP	Vorbis	False	identical_bank	resources.assets:1647	Whispering_SHORT_LOOP	1	1
+itch	resources.assets:1346	Hit_Wood 01	PCM16LE	False	probable_reencoding	resources.assets:1649	Hit_Wood 01	0	0
+itch	resources.assets:1347	[300021] Vireth	Vorbis	False	identical_bank	resources.assets:1650	[300021] Vireth	1	1
+itch	resources.assets:1348	Zombie_8	PCM16LE	False	identical_bank	resources.assets:1651	Zombie_8	1	1
+itch	resources.assets:1349	Game Kick 3	PCM16LE	False	identical_bank	resources.assets:1652	Game Kick 3	1	1
+itch	resources.assets:1350	voice_female_b_hurt_pain_11	PCM16LE	False	identical_bank	resources.assets:1653	voice_female_b_hurt_pain_11	1	1
+itch	resources.assets:1351	Male running loop (Brething) 1	Vorbis	False	probable_reencoding	resources.assets:1655	Male running loop (Brething) 1	0	0
+itch	resources.assets:1352	Sword Woosh 3	PCM16LE	False	identical_bank	resources.assets:1656	Sword Woosh 3	1	1
+itch	resources.assets:1353	STEPS Wood, Creaky, Run 23	PCM16LE	True	no_exact_or_same_name_match			0	0
+itch	resources.assets:1354	[300028] Baron	Vorbis	False	identical_bank	resources.assets:1657	[300028] Baron	1	1
+itch	resources.assets:1355	Zombie_22 - Growl	Vorbis	False	probable_reencoding	resources.assets:1658	Zombie_22 - Growl	0	0
+itch	sharedassets1.assets:24	5-Dark Fantasy Studio- Hope is gone (seamless)	Vorbis	False	identical_bank	sharedassets1.assets:387	5-Dark Fantasy Studio- Hope is gone (seamless)	1	1
+itch	sharedassets1.assets:25	gun_machinegun_auto_heavy_shot_00_last_with_tail_01	Vorbis	False	probable_reencoding	sharedassets1.assets:388	gun_machinegun_auto_heavy_shot_00_last_with_tail_01	0	0
+itch	sharedassets1.assets:26	Asylum_Bass_Deep_Drum_Impact_2_Organic	Vorbis	False	identical_bank	sharedassets1.assets:389	Asylum_Bass_Deep_Drum_Impact_2_Organic	1	1
+itch	sharedassets1.assets:27	Asylum_Strange_Phases_Hit	Vorbis	False	identical_bank	sharedassets1.assets:390	Asylum_Strange_Phases_Hit	1	1
+itch	sharedassets2.assets:5	Asylum_Double_Edged_Woosh_Edited	Vorbis	False	identical_bank	sharedassets2.assets:18	Asylum_Double_Edged_Woosh_Edited	1	1
+itch	sharedassets2.assets:6	Writing on map 2	Vorbis	False	identical_bank	sharedassets2.assets:19	Writing on map 2	1	1
+itch	sharedassets2.assets:7	18-Dark Fantasy Studio- Dark secret (seamless)	Vorbis	False	identical_bank	sharedassets2.assets:20	18-Dark Fantasy Studio- Dark secret (seamless)	1	1
+itch	sharedassets3.assets:26	Asylum_Drone_Hit	Vorbis	False	identical_bank	sharedassets3.assets:29	Asylum_Drone_Hit	1	1
+itch	sharedassets3.assets:27	Asylum_Tension_Cinematic_Suspense_Impact_3	Vorbis	False	identical_bank	sharedassets3.assets:30	Asylum_Tension_Cinematic_Suspense_Impact_3	1	1
+itch	sharedassets4.assets:634	Whispering LOOP	Vorbis	False	identical_bank	sharedassets4.assets:945	Whispering LOOP	1	1
+itch	sharedassets4.assets:635	Asylum_Talking_Ghosts_Woosh_4	Vorbis	False	probable_reencoding	sharedassets4.assets:946	Asylum_Talking_Ghosts_Woosh_4	0	0
+itch	sharedassets4.assets:636	Heartbeat SINGLE 1	PCM16LE	False	identical_bank	sharedassets4.assets:947	Heartbeat SINGLE 1	1	1
+itch	sharedassets4.assets:637	DOOR_Metal_Door_Locked_Try_Open_Slight_Gap_stereo	PCM16LE	False	identical_bank	sharedassets4.assets:948	DOOR_Metal_Door_Locked_Try_Open_Slight_Gap_stereo	1	1
+itch	sharedassets4.assets:638	The Ceramic Vase Breaks Sound	PCM16LE	False	identical_bank	sharedassets4.assets:949	The Ceramic Vase Breaks Sound	1	1
+itch	sharedassets4.assets:639	mystic_shoot_lightning2	PCM16LE	False	identical_bank	sharedassets4.assets:950	mystic_shoot_lightning2	1	1
+itch	sharedassets4.assets:640	Wood Impact Hard surface 9	PCM16LE	False	identical_bank	sharedassets4.assets:951	Wood Impact Hard surface 9	1	1
+itch	sharedassets4.assets:641	Demonic_Portal_end	PCM16LE	False	identical_bank	sharedassets4.assets:953	Demonic_Portal_end	1	1
+itch	sharedassets4.assets:642	Asylum_Dense_Harp_Hit	Vorbis	False	probable_reencoding	sharedassets4.assets:955	Asylum_Dense_Harp_Hit	0	0
+itch	sharedassets4.assets:643	Asylum_Metal_Whoosh_1	Vorbis	False	same_name_similar_waveform	sharedassets4.assets:956	Asylum_Metal_Whoosh_1	0	0
+itch	sharedassets4.assets:644	Asylum_Deep_Crunch_Hit	Vorbis	False	probable_reencoding	sharedassets4.assets:957	Asylum_Deep_Crunch_Hit	0	0
+itch	sharedassets4.assets:645	FireExplosion2	Vorbis	False	same_name_similar_waveform	sharedassets4.assets:959	FireExplosion2	0	0
+itch	sharedassets4.assets:646	Asylum_Horror_Synth_Whoosh_1	Vorbis	False	same_name_similar_waveform	sharedassets4.assets:961	Asylum_Horror_Synth_Whoosh_1	0	0
+itch	sharedassets4.assets:647	Asylum_Fast_Spectre_Woosh_2	Vorbis	False	same_name_similar_waveform	sharedassets4.assets:962	Asylum_Fast_Spectre_Woosh_2	0	0
+itch	sharedassets4.assets:648	DOOR_Indoor_Wood_Close_stereo	PCM16LE	False	identical_bank	sharedassets4.assets:963	DOOR_Indoor_Wood_Close_stereo	1	1
+itch	sharedassets4.assets:649	Asylum_Deep_Breath_Slam_2	Vorbis	False	probable_reencoding	sharedassets4.assets:964	Asylum_Deep_Breath_Slam_2	0	0
+itch	sharedassets4.assets:650	FireGasLoop	Vorbis	False	same_name_different_or_unresolved_audio	sharedassets4.assets:965	FireGasLoop	0	0
+itch	sharedassets4.assets:651	Asylum_Enemy_In_the_Dark_Hit	Vorbis	False	probable_reencoding	sharedassets4.assets:966	Asylum_Enemy_In_the_Dark_Hit	0	0
+itch	sharedassets4.assets:652	315918__bevibeldesign__electric-zap	IMA ADPCM	False	identical_bank	sharedassets4.assets:967	315918__bevibeldesign__electric-zap	1	1
+itch	sharedassets4.assets:653	Asylum_Deep_Breath_Slam_1	Vorbis	False	probable_reencoding	sharedassets4.assets:968	Asylum_Deep_Breath_Slam_1	0	0
+itch	sharedassets4.assets:654	Asylum_Deep_Door_Slam	Vorbis	False	probable_reencoding	sharedassets4.assets:969	Asylum_Deep_Door_Slam	0	0
+itch	sharedassets4.assets:655	DOOR_Indoor_Wood_Open_stereo	PCM16LE	False	identical_bank	sharedassets4.assets:970	DOOR_Indoor_Wood_Open_stereo	1	1
+itch	sharedassets4.assets:656	FireIdleLoop	Vorbis	False	probable_reencoding	sharedassets4.assets:971	FireIdleLoop	0	0
+itch	sharedassets4.assets:657	IMPACT_Wood_Plank_On_Wood_Pile_04_Multiple_mono	PCM16LE	False	identical_bank	sharedassets4.assets:972	IMPACT_Wood_Plank_On_Wood_Pile_04_Multiple_mono	1	1
+itch	sharedassets4.assets:658	Asylum_Deep_Cinematic_Horror_Whoosh_1	Vorbis	False	probable_reencoding	sharedassets4.assets:973	Asylum_Deep_Cinematic_Horror_Whoosh_1	0	0
+itch	sharedassets4.assets:659	Asylum_Echo_Anvil_Hit	Vorbis	False	probable_reencoding	sharedassets4.assets:974	Asylum_Echo_Anvil_Hit	0	0
+itch	sharedassets4.assets:660	Hit_Wood 06	PCM16LE	False	probable_reencoding	sharedassets4.assets:975	Hit_Wood 06	0	0
+itch	sharedassets4.assets:661	Asylum_Talking_Ghosts_Woosh_3	Vorbis	False	same_name_similar_waveform	sharedassets4.assets:976	Asylum_Talking_Ghosts_Woosh_3	0	0
+itch	sharedassets4.assets:662	Dark Fantasy Studio- Blood on snow (seamless)	Vorbis	False	identical_bank	sharedassets4.assets:977	Dark Fantasy Studio- Blood on snow (seamless)	1	1
+itch	sharedassets4.assets:663	etfx_explosion_lightning	PCM16LE	False	probable_reencoding	sharedassets4.assets:979	etfx_explosion_lightning	0	0
+itch	sharedassets4.assets:664	Demonic_Portal_loop	Vorbis	False	same_name_different_or_unresolved_audio	sharedassets4.assets:980	Demonic_Portal_loop	0	0
+itch	sharedassets4.assets:665	Asylum_Zombie_Gasp_Hit	Vorbis	False	probable_reencoding	sharedassets4.assets:981	Asylum_Zombie_Gasp_Hit	0	0
+itch	sharedassets4.assets:666	Asylum_Horror_Cinematic_Whoosh_2	Vorbis	False	probable_reencoding	sharedassets4.assets:984	Asylum_Horror_Cinematic_Whoosh_2	0	0
+itch	sharedassets4.assets:667	Ayslum_Double_Edged_Woosh	Vorbis	False	probable_reencoding	sharedassets4.assets:985	Ayslum_Double_Edged_Woosh	0	0
+itch	sharedassets4.assets:668	Asylum_Stroke_Of_Midnight_Hit	Vorbis	False	same_name_similar_waveform	sharedassets4.assets:986	Asylum_Stroke_Of_Midnight_Hit	0	0
+itch	sharedassets4.assets:669	door_A_creak_04	PCM16LE	False	same_name_different_or_unresolved_audio	sharedassets4.assets:987	door_A_creak_04	0	0
+itch	sharedassets4.assets:670	Ambience_Horror_Classic_03	Vorbis	False	identical_bank	sharedassets4.assets:988	Ambience_Horror_Classic_03	1	1
+itch	sharedassets4.assets:671	Wood Impact Hard surface 2	PCM16LE	False	identical_bank	sharedassets4.assets:990	Wood Impact Hard surface 2	1	1
+itch	sharedassets4.assets:672	Asylum_Horror_Synth_Whoosh_2	Vorbis	False	same_name_similar_waveform	sharedassets4.assets:991	Asylum_Horror_Synth_Whoosh_2	0	0
+itch	sharedassets5.assets:83	SFX_FireSmall_L	Vorbis	False	identical_bank	sharedassets5.assets:119	SFX_FireSmall_L	1	1
+itch	sharedassets6.assets:355	Dark Empty LOOP	Vorbis	False	probable_reencoding	sharedassets6.assets:385	Dark Empty LOOP	0	0
+itch	sharedassets6.assets:356	winter wind	Vorbis	False	identical_bank	sharedassets5.assets:120	winter wind	1	1
+steam	resources.assets:1278	[300025] Vireth	Vorbis	False	identical_bank	resources.assets:1001	[300025] Vireth	1	1
+steam	resources.assets:1279	[320004] Bruno	Vorbis	False	identical_bank	resources.assets:1002	[320004] Bruno	1	1
+steam	resources.assets:1280	[300005] Joseph	Vorbis	False	identical_bank	resources.assets:1003	[300005] Joseph	1	1
+steam	resources.assets:1281	[300022] Joseph	Vorbis	False	identical_bank	resources.assets:1004	[300022] Joseph	1	1
+steam	resources.assets:1282	footstep_wood_walk_01	PCM16LE	False	probable_reencoding	resources.assets:1005	footstep_wood_walk_01	0	0
+steam	resources.assets:1283	monster_angry_05_eleven_labs	PCM16LE	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1284	monster_injury_01_eleven_labs	PCM16LE	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1285	footstep_metal_low_walk_03	Vorbis	False	identical_bank	resources.assets:1006	footstep_metal_low_walk_03	1	1
+steam	resources.assets:1286	Short_zombie_dying_1_ElvenLabs	PCM16LE	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1287	footstep_grass_walk_01	Vorbis	False	identical_bank	resources.assets:1007	footstep_grass_walk_01	1	1
+steam	resources.assets:1288	Ghoul_Short & Raw 1	PCM16LE	False	identical_bank	resources.assets:1008	Ghoul_Short & Raw 1	1	1
+steam	resources.assets:1289	[320204] Bruno	Vorbis	False	identical_bank	resources.assets:1009	[320204] Bruno	1	1
+steam	resources.assets:1290	punch_heavy_huge_distorted_04	PCM16LE	False	identical_bank	resources.assets:1010	punch_heavy_huge_distorted_04	1	1
+steam	resources.assets:1291	RELOAD_Rechamber_Leaver_Action_stereo	PCM16LE	False	identical_bank	resources.assets:1011	RELOAD_Rechamber_Leaver_Action_stereo	1	1
+steam	resources.assets:1292	[320002] Bruno	Vorbis	False	identical_bank	resources.assets:1012	[320002] Bruno	1	1
+steam	resources.assets:1293	gun_shotgun_pickup_01	Vorbis	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1294	footstep_concrete_run_18	Vorbis	False	identical_bank	resources.assets:1013	footstep_concrete_run_18	1	1
+steam	resources.assets:1295	bullet_impact_body_thump_07	PCM16LE	False	identical_bank	resources.assets:1014	bullet_impact_body_thump_07	1	1
+steam	resources.assets:1296	footstep_gravel_run_02	Vorbis	False	identical_bank	resources.assets:1015	footstep_gravel_run_02	1	1
+steam	resources.assets:1297	Torch Swing 6	PCM16LE	False	probable_reencoding	resources.assets:1016	Torch Swing 6	0	0
+steam	resources.assets:1298	[300003] Joseph	Vorbis	False	identical_bank	resources.assets:1018	[300003] Joseph	1	1
+steam	resources.assets:1299	STEPS Wood, Creaky, Walk 05	PCM16LE	False	identical_bank	resources.assets:1019	STEPS Wood, Creaky, Walk 05	1	1
+steam	resources.assets:1300	MetalHammer05 - Mono	PCM16LE	False	identical_bank	resources.assets:1020	MetalHammer05 - Mono	1	1
+steam	resources.assets:1301	[310016] Bruno	Vorbis	False	identical_bank	resources.assets:1021	[310016] Bruno	1	1
+steam	resources.assets:1302	Cock Revolver_01	PCM16LE	False	identical_bank	resources.assets:1022	Cock Revolver_01	1	1
+steam	resources.assets:1303	gun_pistol_cock_07	PCM16LE	False	identical_bank	resources.assets:1023	gun_pistol_cock_07	1	1
+steam	resources.assets:1304	punch_heavy_huge_distorted_01	PCM16LE	False	identical_bank	resources.assets:1024	punch_heavy_huge_distorted_01	1	1
+steam	resources.assets:1305	[320211] Vireth	Vorbis	False	identical_bank	resources.assets:1025	[320211] Vireth	1	1
+steam	resources.assets:1306	[310015] Isabeau	Vorbis	False	identical_bank	resources.assets:1026	[310015] Isabeau	1	1
+steam	resources.assets:1307	[320212] Bruno	Vorbis	False	identical_bank	resources.assets:1027	[320212] Bruno	1	1
+steam	resources.assets:1308	Shotgun Draw	Vorbis	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1309	footstep_concrete_run_04	PCM16LE	False	identical_bank	resources.assets:1028	footstep_concrete_run_04	1	1
+steam	resources.assets:1310	Pistol Holster	PCM16LE	False	identical_bank	resources.assets:1029	Pistol Holster	1	1
+steam	resources.assets:1311	Ghoul Long Scream 2	PCM16LE	False	identical_bank	resources.assets:1030	Ghoul Long Scream 2	1	1
+steam	resources.assets:1312	[320001] Joseph	Vorbis	False	identical_bank	resources.assets:1031	[320001] Joseph	3	3
+steam	resources.assets:1313	[310005] Baron	Vorbis	False	identical_bank	resources.assets:1032	[310005] Baron	1	1
+steam	resources.assets:1314	CASING_7-62_mm_Hard_Surface_RR2_mono	PCM16LE	False	identical_bank	resources.assets:1033	CASING_7-62_mm_Hard_Surface_RR2_mono	1	1
+steam	resources.assets:1315	[310014] Joseph	Vorbis	False	identical_bank	resources.assets:1034	[310014] Joseph	1	1
+steam	resources.assets:1316	[310003] Joseph	Vorbis	False	identical_bank	resources.assets:1035	[310003] Joseph	1	1
+steam	resources.assets:1317	Body Drop 1	PCM16LE	False	identical_bank	resources.assets:1036	Body Drop 1	1	1
+steam	resources.assets:1318	item_pickup_swipe_01	IMA ADPCM	False	same_name_similar_waveform	resources.assets:1037	item_pickup_swipe_01	0	0
+steam	resources.assets:1319	footstep_concrete_walk_02	Vorbis	False	identical_bank	resources.assets:1038	footstep_concrete_walk_02	1	1
+steam	resources.assets:1320	IMPACT_Bullet_Metal_01_mono	Vorbis	False	identical_bank	resources.assets:1039	IMPACT_Bullet_Metal_01_mono	1	1
+steam	resources.assets:1321	[320002] Bruno	Vorbis	False	identical_bank	resources.assets:1040	[320002] Bruno	1	1
+steam	resources.assets:1322	monster_injury_03_eleven_labs	PCM16LE	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1323	[320209] Vireth	Vorbis	False	identical_bank	resources.assets:1042	[320209] Vireth	1	1
+steam	resources.assets:1324	voice_female_b_effort_jump_action_04	PCM16LE	False	identical_bank	resources.assets:1043	voice_female_b_effort_jump_action_04	1	1
+steam	resources.assets:1325	[310002] Bruno	Vorbis	False	identical_bank	resources.assets:1044	[310002] Bruno	1	1
+steam	resources.assets:1326	[320016] Baron	Vorbis	False	identical_bank	resources.assets:1045	[320016] Baron	1	1
+steam	resources.assets:1327	Sword Woosh 20	PCM16LE	False	identical_bank	resources.assets:1046	Sword Woosh 20	1	1
+steam	resources.assets:1328	Sword Woosh 18	PCM16LE	False	identical_bank	resources.assets:1047	Sword Woosh 18	1	1
+steam	resources.assets:1329	gun_machinegun_auto_heavy_shot_02	PCM16LE	False	identical_bank	resources.assets:1048	gun_machinegun_auto_heavy_shot_02	1	1
+steam	resources.assets:1330	Sword Woosh 15	PCM16LE	False	identical_bank	resources.assets:1049	Sword Woosh 15	1	1
+steam	resources.assets:1331	Alien Hit_01	PCM16LE	False	probable_reencoding	resources.assets:1051	Alien Hit_01	0	0
+steam	resources.assets:1332	IMPACT_Bullet_Metal_08_mono	PCM16LE	False	identical_bank	resources.assets:1052	IMPACT_Bullet_Metal_08_mono	1	1
+steam	resources.assets:1333	[300002] Baron	Vorbis	False	identical_bank	resources.assets:1053	[300002] Baron	1	1
+steam	resources.assets:1334	ShotGun_Saiga12_Reload	PCM16LE	False	identical_bank	resources.assets:1054	ShotGun_Saiga12_Reload	1	1
+steam	resources.assets:1335	footstep_wood_run_03	PCM16LE	False	probable_reencoding	resources.assets:1055	footstep_wood_run_03	0	0
+steam	resources.assets:1336	Blacksmith hitting hammer 3	PCM16LE	False	identical_bank	resources.assets:1056	Blacksmith hitting hammer 3	1	1
+steam	resources.assets:1337	[320001] Joseph	Vorbis	False	identical_bank	resources.assets:1031	[320001] Joseph	3	3
+steam	resources.assets:1338	Short_zombie_dying_3_ElvenLabs	PCM16LE	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1339	[310007] Isabeau	Vorbis	False	identical_bank	resources.assets:1058	[310007] Isabeau	1	1
+steam	resources.assets:1340	gun_machinegun_auto_heavy_shot_01	PCM16LE	False	identical_bank	resources.assets:1059	gun_machinegun_auto_heavy_shot_01	1	1
+steam	resources.assets:1341	CASING_7-62_mm_Hard_Surface_RR1_mono	PCM16LE	False	identical_bank	resources.assets:1060	CASING_7-62_mm_Hard_Surface_RR1_mono	1	1
+steam	resources.assets:1342	footstep_grass_run_04	Vorbis	False	identical_bank	resources.assets:1061	footstep_grass_run_04	1	1
+steam	resources.assets:1343	[300006] Baron	Vorbis	False	identical_bank	resources.assets:1062	[300006] Baron	1	1
+steam	resources.assets:1344	magic_flame_of_light_03	IMA ADPCM	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1345	whoosh_swish_high_big_01	PCM16LE	False	identical_bank	resources.assets:1063	whoosh_swish_high_big_01	1	1
+steam	resources.assets:1346	[310018] Tony	Vorbis	False	identical_bank	resources.assets:1064	[310018] Tony	1	1
+steam	resources.assets:1347	gun_machinegun_auto_heavy_shot_05	PCM16LE	False	identical_bank	resources.assets:1065	gun_machinegun_auto_heavy_shot_05	1	1
+steam	resources.assets:1348	[310012] Joseph	Vorbis	False	identical_bank	resources.assets:1066	[310012] Joseph	1	1
+steam	resources.assets:1349	footstep_concrete_walk_18	Vorbis	False	identical_bank	resources.assets:1068	footstep_concrete_walk_18	1	1
+steam	resources.assets:1350	footstep_dirt_walk_run_08	Vorbis	False	identical_bank	resources.assets:1069	footstep_dirt_walk_run_08	1	1
+steam	resources.assets:1351	Zombie_12 - Aggressive	PCM16LE	False	identical_bank	resources.assets:1070	Zombie_12 - Aggressive	1	1
+steam	resources.assets:1352	Sword Woosh 7	PCM16LE	False	identical_bank	resources.assets:1071	Sword Woosh 7	1	1
+steam	resources.assets:1353	[320018] Bruno	Vorbis	False	identical_bank	resources.assets:1072	[320018] Bruno	1	1
+steam	resources.assets:1354	STEPS Wood, Creaky, Walk 04	PCM16LE	False	identical_bank	resources.assets:1073	STEPS Wood, Creaky, Walk 04	1	1
+steam	resources.assets:1355	STEPS Wood, Creaky, Walk 01	PCM16LE	False	identical_bank	resources.assets:1074	STEPS Wood, Creaky, Walk 01	1	1
+steam	resources.assets:1356	Sword Woosh 1	PCM16LE	False	identical_bank	resources.assets:1075	Sword Woosh 1	1	1
+steam	resources.assets:1357	Heavy sword woosh 10	PCM16LE	False	identical_bank	resources.assets:1076	Heavy sword woosh 10	1	1
+steam	resources.assets:1358	Pistol Draw	PCM16LE	False	identical_bank	resources.assets:1077	Pistol Draw	1	1
+steam	resources.assets:1359	monster_angry_07_eleven_labs	PCM16LE	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1360	footstep_dirt_walk_run_05	Vorbis	False	identical_bank	resources.assets:1078	footstep_dirt_walk_run_05	1	1
+steam	resources.assets:1361	[320001] Joseph	Vorbis	False	identical_bank	resources.assets:1031	[320001] Joseph	3	3
+steam	resources.assets:1362	[310004] Bruno	Vorbis	False	identical_bank	resources.assets:1080	[310004] Bruno	1	1
+steam	resources.assets:1363	gun_revolver_pistol_shot_04	PCM16LE	False	probable_reencoding	resources.assets:1081	gun_revolver_pistol_shot_04	0	0
+steam	resources.assets:1364	[300032] Bruno	Vorbis	False	identical_bank	resources.assets:1082	[300032] Bruno	1	1
+steam	resources.assets:1365	BigBluntingImpact - Mono	PCM16LE	False	identical_bank	resources.assets:1083	BigBluntingImpact - Mono	1	1
+steam	resources.assets:1366	Ghoul Guttural Growl	PCM16LE	False	identical_bank	resources.assets:1084	Ghoul Guttural Growl	1	1
+steam	resources.assets:1367	Zombie_7	PCM16LE	False	identical_bank	resources.assets:1085	Zombie_7	1	1
+steam	resources.assets:1368	unsheathe_sword_with_ringout	Vorbis	False	identical_bank	resources.assets:1086	unsheathe_sword_with_ringout	1	1
+steam	resources.assets:1369	M107A1_OneShot_1	PCM16LE	False	identical_bank	resources.assets:1087	M107A1_OneShot_1	1	1
+steam	resources.assets:1370	[300027] Joseph	Vorbis	False	identical_bank	resources.assets:1088	[300027] Joseph	1	1
+steam	resources.assets:1371	[310008] Bruno	Vorbis	False	identical_bank	resources.assets:1089	[310008] Bruno	1	1
+steam	resources.assets:1372	Alien Death_02	PCM16LE	False	probable_reencoding	resources.assets:1090	Alien Death_02	0	0
+steam	resources.assets:1373	Fire bolt 2	PCM16LE	False	probable_reencoding	resources.assets:1091	Fire bolt 2	0	0
+steam	resources.assets:1374	[320003] Tony	Vorbis	False	identical_bank	resources.assets:1092	[320003] Tony	1	1
+steam	resources.assets:1375	[300026] Joseph	Vorbis	False	identical_bank	resources.assets:1093	[300026] Joseph	1	1
+steam	resources.assets:1376	MARTIAL_ARTS_Kick_Punch_RR6_mono	PCM16LE	False	identical_bank	resources.assets:1094	MARTIAL_ARTS_Kick_Punch_RR6_mono	1	1
+steam	resources.assets:1377	Revolver Holster	PCM16LE	False	identical_bank	resources.assets:1095	Revolver Holster	1	1
+steam	resources.assets:1378	footstep_metal_low_walk_02	Vorbis	False	identical_bank	resources.assets:1096	footstep_metal_low_walk_02	1	1
+steam	resources.assets:1379	SWORD_Hit_Armor_Hard_RR6_mono	PCM16LE	False	identical_bank	resources.assets:1097	SWORD_Hit_Armor_Hard_RR6_mono	1	1
+steam	resources.assets:1380	bullet_impact_metal_light_03	Vorbis	False	identical_bank	resources.assets:1098	bullet_impact_metal_light_03	1	1
+steam	resources.assets:1381	voice_female_a_breath_run_loop	PCM16LE	False	probable_reencoding	resources.assets:1099	voice_female_a_breath_run_loop	0	0
+steam	resources.assets:1382	[310010] Bruno	Vorbis	False	identical_bank	resources.assets:1100	[310010] Bruno	1	1
+steam	resources.assets:1383	footstep_metal_low_walk_01	Vorbis	False	identical_bank	resources.assets:1101	footstep_metal_low_walk_01	1	1
+steam	resources.assets:1384	monster_claw_woosh_eleven_labs	PCM16LE	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1385	IMPACT_Bullet_Metal_06_mono	PCM16LE	False	identical_bank	resources.assets:1102	IMPACT_Bullet_Metal_06_mono	1	1
+steam	resources.assets:1386	CinmaticWoosh_reversed_customized_Elevenlabs	PCM16LE	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1387	gun_machinegun_auto_heavy_shot_04	PCM16LE	False	identical_bank	resources.assets:1103	gun_machinegun_auto_heavy_shot_04	1	1
+steam	resources.assets:1388	Ghoul_Short & Raw 6	PCM16LE	False	identical_bank	resources.assets:1104	Ghoul_Short & Raw 6	1	1
+steam	resources.assets:1389	gun_pistol_dry_fire_06	PCM16LE	False	identical_bank	resources.assets:1105	gun_pistol_dry_fire_06	1	1
+steam	resources.assets:1390	voice_male_b_hurt_pain_set_5_15	PCM16LE	False	identical_bank	resources.assets:1106	voice_male_b_hurt_pain_set_5_15	1	1
+steam	resources.assets:1391	monster_death_03_eleven_labs	PCM16LE	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1392	gun_revolver_pistol_cylinder_close_03	PCM16LE	False	identical_bank	resources.assets:1107	gun_revolver_pistol_cylinder_close_03	1	1
+steam	resources.assets:1393	footstep_sand_slide_04	PCM16LE	False	identical_bank	resources.assets:1108	footstep_sand_slide_04	1	1
+steam	resources.assets:1394	Hit_Wood 02	IMA ADPCM	False	probable_reencoding	resources.assets:1109	Hit_Wood 02	0	0
+steam	resources.assets:1395	PostEffect2	IMA ADPCM	False	probable_reencoding	resources.assets:1110	PostEffect2	0	0
+steam	resources.assets:1396	Ghoul Long Scream 1	PCM16LE	False	probable_reencoding	resources.assets:1111	Ghoul Long Scream 1	0	0
+steam	resources.assets:1397	footstep_grass_walk_03	Vorbis	False	identical_bank	resources.assets:1112	footstep_grass_walk_03	1	1
+steam	resources.assets:1398	Short_zombie_dying_4_ElvenLabs	PCM16LE	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1399	Short_zombie_dying_2_ElvenLabs	PCM16LE	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1400	Torch Swing 1	PCM16LE	False	identical_bank	resources.assets:1113	Torch Swing 1	1	1
+steam	resources.assets:1401	[320014] Joseph	Vorbis	False	identical_bank	resources.assets:1114	[320014] Joseph	1	1
+steam	resources.assets:1402	[300007] Joseph	Vorbis	False	identical_bank	resources.assets:1115	[300007] Joseph	1	1
+steam	resources.assets:1403	Rock 7	PCM16LE	False	identical_bank	resources.assets:1116	Rock 7	1	1
+steam	resources.assets:1404	[300004] Baron	Vorbis	False	identical_bank	resources.assets:1117	[300004] Baron	1	1
+steam	resources.assets:1405	footstep_dirt_walk_run_07	Vorbis	False	identical_bank	resources.assets:1118	footstep_dirt_walk_run_07	1	1
+steam	resources.assets:1406	SWORD_Hit_Armor_Hard_RR7_mono	PCM16LE	False	identical_bank	resources.assets:1119	SWORD_Hit_Armor_Hard_RR7_mono	1	1
+steam	resources.assets:1407	footstep_wood_land_v2_01	PCM16LE	False	identical_bank	resources.assets:1120	footstep_wood_land_v2_01	1	1
+steam	resources.assets:1408	Glass 1	PCM16LE	False	identical_bank	resources.assets:1121	Glass 1	1	1
+steam	resources.assets:1409	[320019] Baron	Vorbis	False	identical_bank	resources.assets:1122	[320019] Baron	1	1
+steam	resources.assets:1410	[300023] Vireth	Vorbis	False	identical_bank	resources.assets:1123	[300023] Vireth	1	1
+steam	resources.assets:1411	gun_machinegun_auto_heavy_reload_02	PCM16LE	False	identical_bank	resources.assets:1125	gun_machinegun_auto_heavy_reload_02	1	1
+steam	resources.assets:1412	gun_machinegun_auto_heavy_shot_03	PCM16LE	False	identical_bank	resources.assets:1126	gun_machinegun_auto_heavy_shot_03	1	1
+steam	resources.assets:1413	[320011] Vireth	Vorbis	False	identical_bank	resources.assets:1127	[320011] Vireth	1	1
+steam	resources.assets:1414	[310019] Baron	Vorbis	False	identical_bank	resources.assets:1128	[310019] Baron	1	1
+steam	resources.assets:1415	Fire bolt 3	PCM16LE	False	probable_reencoding	resources.assets:1129	Fire bolt 3	0	0
+steam	resources.assets:1416	[310001] Joseph	Vorbis	False	identical_bank	resources.assets:1130	[310001] Joseph	1	1
+steam	resources.assets:1417	gun_rifle_grab_pickup_01	PCM16LE	False	identical_bank	resources.assets:1131	gun_rifle_grab_pickup_01	1	1
+steam	resources.assets:1418	UTS15_manipulated	PCM16LE	False	identical_bank	resources.assets:1132	UTS15_manipulated	1	1
+steam	resources.assets:1419	[320210] Joseph	Vorbis	False	identical_bank	resources.assets:1133	[320210] Joseph	1	2
+steam	resources.assets:1420	voice_male_b_hurt_pain_set_5_16	PCM16LE	False	identical_bank	resources.assets:1134	voice_male_b_hurt_pain_set_5_16	1	1
+steam	resources.assets:1421	footstep_wood_walk_03	PCM16LE	False	probable_reencoding	resources.assets:1135	footstep_wood_walk_03	0	0
+steam	resources.assets:1422	Plastic Foley Impact 1	PCM16LE	False	identical_bank	resources.assets:1136	Plastic Foley Impact 1	1	1
+steam	resources.assets:1423	gun_revolver_pistol_shot_01	PCM16LE	False	probable_reencoding	resources.assets:1137	gun_revolver_pistol_shot_01	0	0
+steam	resources.assets:1424	[300031] Joseph	Vorbis	False	identical_bank	resources.assets:1138	[300031] Joseph	1	1
+steam	resources.assets:1425	[320104] Tony	Vorbis	False	identical_bank	resources.assets:1139	[320104] Tony	1	1
+steam	resources.assets:1426	Alien Growl_04	PCM16LE	False	probable_reencoding	resources.assets:1140	Alien Growl_04	0	0
+steam	resources.assets:1427	Zombie_2 - Growl	PCM16LE	False	identical_bank	resources.assets:1141	Zombie_2 - Growl	1	1
+steam	resources.assets:1428	AR Draw	PCM16LE	False	identical_bank	resources.assets:1142	AR Draw	1	1
+steam	resources.assets:1429	gun_revolver_pistol_shot_03	PCM16LE	False	probable_reencoding	resources.assets:1143	gun_revolver_pistol_shot_03	0	0
+steam	resources.assets:1430	[320008] Baron	Vorbis	False	identical_bank	resources.assets:1144	[320008] Baron	3	3
+steam	resources.assets:1431	gun_machinegun_auto_heavy_shot_06	PCM16LE	False	identical_bank	resources.assets:1145	gun_machinegun_auto_heavy_shot_06	1	1
+steam	resources.assets:1432	footstep_wood_very_loud_3_Elevenlabs	PCM16LE	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1433	[300010] Baron	Vorbis	False	identical_bank	resources.assets:1146	[300010] Baron	1	1
+steam	resources.assets:1434	AR Holster	PCM16LE	False	identical_bank	resources.assets:1147	AR Holster	1	1
+steam	resources.assets:1435	Rock 8	PCM16LE	False	identical_bank	resources.assets:1148	Rock 8	1	1
+steam	resources.assets:1436	[320008] Baron	Vorbis	False	identical_bank	resources.assets:1144	[320008] Baron	3	3
+steam	resources.assets:1437	[320009] Joseph	Vorbis	False	identical_bank	resources.assets:1150	[320009] Joseph	1	1
+steam	resources.assets:1438	[320207] Joseph	Vorbis	False	identical_bank	resources.assets:1151	[320207] Joseph	1	1
+steam	resources.assets:1439	[320114] Vireth	Vorbis	False	identical_bank	resources.assets:1152	[320114] Vireth	1	1
+steam	resources.assets:1440	Shotgun Holster	Vorbis	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1441	footstep_concrete_run_01	Vorbis	False	identical_bank	resources.assets:1153	footstep_concrete_run_01	1	1
+steam	resources.assets:1442	[320020] Joseph	Vorbis	False	identical_bank	resources.assets:1154	[320020] Joseph	3	3
+steam	resources.assets:1443	Male running loop (Brething) 3	PCM16LE	False	probable_reencoding	resources.assets:1155	Male running loop (Brething) 3	0	0
+steam	resources.assets:1444	Zombie_11 - Aggressive	PCM16LE	False	identical_bank	resources.assets:1156	Zombie_11 - Aggressive	1	1
+steam	resources.assets:1445	M134 Rotate [END]	PCM16LE	False	identical_bank	resources.assets:1157	M134 Rotate [END]	1	1
+steam	resources.assets:1446	Glass 7	PCM16LE	False	identical_bank	resources.assets:1158	Glass 7	1	1
+steam	resources.assets:1447	Ghoul_Short & Raw 12	PCM16LE	False	identical_bank	resources.assets:1159	Ghoul_Short & Raw 12	1	1
+steam	resources.assets:1448	[320102] Isabeau	Vorbis	False	identical_bank	resources.assets:1160	[320102] Isabeau	1	1
+steam	resources.assets:1449	gun_machinegun_auto_heavy_shot_08	PCM16LE	False	identical_bank	resources.assets:1161	gun_machinegun_auto_heavy_shot_08	1	1
+steam	resources.assets:1450	Alien Death_01	PCM16LE	False	probable_reencoding	resources.assets:1162	Alien Death_01	0	0
+steam	resources.assets:1451	voice_male_b_effort_jump_09	PCM16LE	False	identical_bank	resources.assets:1163	voice_male_b_effort_jump_09	1	1
+steam	resources.assets:1452	FireExplosion4	IMA ADPCM	False	probable_reencoding	resources.assets:1164	FireExplosion4	0	0
+steam	resources.assets:1453	Shotgun_PumpEnd 01	Vorbis	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1454	bullet_impact_dirt_01	PCM16LE	False	identical_bank	resources.assets:1165	bullet_impact_dirt_01	1	1
+steam	resources.assets:1455	footstep_concrete_walk_20	Vorbis	False	identical_bank	resources.assets:1166	footstep_concrete_walk_20	1	1
+steam	resources.assets:1456	footstep_concrete_run_06	PCM16LE	False	identical_bank	resources.assets:1167	footstep_concrete_run_06	1	1
+steam	resources.assets:1457	voice_male_b_hurt_pain_set_5_17	PCM16LE	False	identical_bank	resources.assets:1168	voice_male_b_hurt_pain_set_5_17	1	1
+steam	resources.assets:1458	[320108] Joseph	Vorbis	False	identical_bank	resources.assets:1169	[320108] Joseph	1	1
+steam	resources.assets:1459	bullet_impact_rock_07	Vorbis	False	identical_bank	resources.assets:1170	bullet_impact_rock_07	1	1
+steam	resources.assets:1460	voice_male_b_effort_jump_08	PCM16LE	False	identical_bank	resources.assets:1171	voice_male_b_effort_jump_08	1	1
+steam	resources.assets:1461	Zombie_10 - Aggressive	PCM16LE	False	identical_bank	resources.assets:1172	Zombie_10 - Aggressive	1	1
+steam	resources.assets:1462	Body Drop 3	PCM16LE	False	identical_bank	resources.assets:1173	Body Drop 3	1	1
+steam	resources.assets:1463	Body Drop 4	PCM16LE	False	identical_bank	resources.assets:1174	Body Drop 4	1	1
+steam	resources.assets:1464	[300017] Isabeau	Vorbis	False	identical_bank	resources.assets:1175	[300017] Isabeau	1	1
+steam	resources.assets:1465	footstep_gravel_walk_13	Vorbis	False	identical_bank	resources.assets:1176	footstep_gravel_walk_13	1	1
+steam	resources.assets:1466	[300016] Joseph	Vorbis	False	identical_bank	resources.assets:1177	[300016] Joseph	1	1
+steam	resources.assets:1467	[320208] Baron	Vorbis	False	identical_bank	resources.assets:1178	[320208] Baron	1	1
+steam	resources.assets:1468	Alien Die!	PCM16LE	False	probable_reencoding	resources.assets:1179	Alien Die!	0	0
+steam	resources.assets:1469	footstep_metal_low_run_03	Vorbis	False	identical_bank	resources.assets:1180	footstep_metal_low_run_03	1	1
+steam	resources.assets:1470	monster_injury_00_eleven_labs	PCM16LE	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1471	[320007] Bruno	Vorbis	False	identical_bank	resources.assets:1181	[320007] Bruno	1	1
+steam	resources.assets:1472	IMPACT_Metal_Cling_Dual_Tone_mono	PCM16LE	False	identical_bank	resources.assets:1182	IMPACT_Metal_Cling_Dual_Tone_mono	1	1
+steam	resources.assets:1473	punch_heavy_huge_distorted_03	PCM16LE	False	identical_bank	resources.assets:1183	punch_heavy_huge_distorted_03	1	1
+steam	resources.assets:1474	Zombie_4 - Growl	PCM16LE	False	probable_reencoding	resources.assets:1184	Zombie_4 - Growl	0	0
+steam	resources.assets:1475	voice_male_b_effort_jump_02	PCM16LE	False	identical_bank	resources.assets:1185	voice_male_b_effort_jump_02	1	1
+steam	resources.assets:1476	etfx_explosion_rocket	PCM16LE	False	identical_bank	resources.assets:1186	etfx_explosion_rocket	1	1
+steam	resources.assets:1477	[300018] Joseph	Vorbis	False	identical_bank	resources.assets:1187	[300018] Joseph	1	1
+steam	resources.assets:1478	[320208] Baron	Vorbis	False	identical_bank	resources.assets:1188	[320208] Baron	1	1
+steam	resources.assets:1479	Ghoul_Short & Raw 11	PCM16LE	False	identical_bank	resources.assets:1189	Ghoul_Short & Raw 11	1	1
+steam	resources.assets:1480	[300019] Vireth	Vorbis	False	identical_bank	resources.assets:1190	[300019] Vireth	1	1
+steam	resources.assets:1481	voice_female_b_effort_jump_action_01	PCM16LE	False	identical_bank	resources.assets:1191	voice_female_b_effort_jump_action_01	1	1
+steam	resources.assets:1482	[320012] Joseph	Vorbis	False	identical_bank	resources.assets:1192	[320012] Joseph	1	2
+steam	resources.assets:1483	monster_angry_06_eleven_labs	PCM16LE	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1484	Zombie_1 - Growl	PCM16LE	False	identical_bank	resources.assets:1193	Zombie_1 - Growl	1	1
+steam	resources.assets:1485	etfx_explosion_nuke	Vorbis	False	identical_bank	resources.assets:1194	etfx_explosion_nuke	1	1
+steam	resources.assets:1486	footstep_grass_run_01	Vorbis	False	identical_bank	resources.assets:1195	footstep_grass_run_01	1	1
+steam	resources.assets:1487	Asylum_Gore_Slash_2	IMA ADPCM	False	probable_reencoding	resources.assets:1196	Asylum_Gore_Slash_2	0	0
+steam	resources.assets:1488	[300020] Joseph	Vorbis	False	identical_bank	resources.assets:1197	[300020] Joseph	1	1
+steam	resources.assets:1489	voice_female_b_hurt_pain_12	PCM16LE	False	identical_bank	resources.assets:1198	voice_female_b_hurt_pain_12	1	1
+steam	resources.assets:1490	[320106] Tony	Vorbis	False	identical_bank	resources.assets:1199	[320106] Tony	1	1
+steam	resources.assets:1491	Alien Attack_02	PCM16LE	False	probable_reencoding	resources.assets:1200	Alien Attack_02	0	0
+steam	resources.assets:1492	Glass 3	IMA ADPCM	False	probable_reencoding	resources.assets:1201	Glass 3	0	0
+steam	resources.assets:1493	Ghoul_Short & Raw 9	PCM16LE	False	identical_bank	resources.assets:1202	Ghoul_Short & Raw 9	1	1
+steam	resources.assets:1494	gun_machinegun_auto_heavy_shot_00_tail_only_01	PCM16LE	False	probable_reencoding	resources.assets:1203	gun_machinegun_auto_heavy_shot_00_tail_only_01	0	0
+steam	resources.assets:1495	[320015] Vireth	Vorbis	False	identical_bank	resources.assets:1204	[320015] Vireth	1	1
+steam	resources.assets:1496	[300024] Tony	Vorbis	False	identical_bank	resources.assets:1205	[300024] Tony	1	1
+steam	resources.assets:1497	bullet_impact_metal_heavy_01	PCM16LE	False	identical_bank	resources.assets:1206	bullet_impact_metal_heavy_01	1	1
+steam	resources.assets:1498	[320008] Baron	Vorbis	False	identical_bank	resources.assets:1144	[320008] Baron	3	3
+steam	resources.assets:1499	UTS15_reload_8	PCM16LE	False	identical_bank	resources.assets:1208	UTS15_reload_8	1	1
+steam	resources.assets:1500	[320209] Vireth	Vorbis	False	identical_bank	resources.assets:1209	[320209] Vireth	1	1
+steam	resources.assets:1501	footstep_wood_very_loud_3_1_Elevenlabs	PCM16LE	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1502	footstep_grass_run_03	Vorbis	False	identical_bank	resources.assets:1210	footstep_grass_run_03	1	1
+steam	resources.assets:1503	Alien Attack_03	PCM16LE	False	probable_reencoding	resources.assets:1211	Alien Attack_03	0	0
+steam	resources.assets:1504	Revolver Draw	PCM16LE	False	identical_bank	resources.assets:1212	Revolver Draw	1	1
+steam	resources.assets:1505	monster_claw_hit_00_eleven_labs	PCM16LE	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1506	Asylum_Gore_Slash	IMA ADPCM	False	probable_reencoding	resources.assets:1213	Asylum_Gore_Slash	0	0
+steam	resources.assets:1507	M107A1_OneShot_2	PCM16LE	False	identical_bank	resources.assets:1214	M107A1_OneShot_2	1	1
+steam	resources.assets:1508	polygon_explosion_energynuke2	Vorbis	False	identical_bank	resources.assets:1215	polygon_explosion_energynuke2	1	1
+steam	resources.assets:1509	Ghoul Screams 2	PCM16LE	False	probable_reencoding	resources.assets:1216	Ghoul Screams 2	0	0
+steam	resources.assets:1510	[320010] Baron	Vorbis	False	identical_bank	resources.assets:1217	[320010] Baron	1	1
+steam	resources.assets:1511	FIRE_Campfire_Active_Smooth_01_loop_mono	PCM16LE	False	probable_reencoding	resources.assets:1218	FIRE_Campfire_Active_Smooth_01_loop_mono	0	0
+steam	resources.assets:1512	monster_claw_woosh_02_eleven_labs	PCM16LE	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1513	[310011] Bruno	Vorbis	False	identical_bank	resources.assets:1219	[310011] Bruno	1	1
+steam	resources.assets:1514	[320020] Joseph	Vorbis	False	identical_bank	resources.assets:1154	[320020] Joseph	3	3
+steam	resources.assets:1515	[320017] Tony	Vorbis	False	identical_bank	resources.assets:1221	[320017] Tony	1	1
+steam	resources.assets:1516	Alien Growl_03	PCM16LE	False	identical_bank	resources.assets:1223	Alien Growl_03	1	1
+steam	resources.assets:1517	M134 Rotate [LOOP]	PCM16LE	False	probable_reencoding	resources.assets:1224	M134 Rotate [LOOP]	0	0
+steam	resources.assets:1518	footstep_concrete_run_05	Vorbis	False	identical_bank	resources.assets:1225	footstep_concrete_run_05	1	1
+steam	resources.assets:1519	Sword Woosh 14	PCM16LE	False	identical_bank	resources.assets:1226	Sword Woosh 14	1	1
+steam	resources.assets:1520	footstep_concrete_walk_22	Vorbis	False	identical_bank	resources.assets:1227	footstep_concrete_walk_22	1	1
+steam	resources.assets:1521	footstep_snow_land_03	PCM16LE	False	identical_bank	resources.assets:1228	footstep_snow_land_03	1	1
+steam	resources.assets:1522	Gun_LoadCartridge 01	Vorbis	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1523	IMPACT_Bullet_Metal_07_mono	PCM16LE	False	identical_bank	resources.assets:1229	IMPACT_Bullet_Metal_07_mono	1	1
+steam	resources.assets:1524	[320113] Tony	Vorbis	False	identical_bank	resources.assets:1230	[320113] Tony	1	1
+steam	resources.assets:1525	monster_angry_04_eleven_labs	PCM16LE	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1526	voice_male_b_hurt_pain_set_3_03	PCM16LE	False	identical_bank	resources.assets:1231	voice_male_b_hurt_pain_set_3_03	1	1
+steam	resources.assets:1527	[310013] Bruno	Vorbis	False	identical_bank	resources.assets:1232	[310013] Bruno	1	1
+steam	resources.assets:1528	monster_claw_woosh_01_eleven_labs	PCM16LE	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1529	Shotgun1_Shoot 02	Vorbis	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1530	gun_machinegun_auto_heavy_shot_07	PCM16LE	False	identical_bank	resources.assets:1233	gun_machinegun_auto_heavy_shot_07	1	1
+steam	resources.assets:1531	[320013] Baron	Vorbis	False	identical_bank	resources.assets:1234	[320013] Baron	1	1
+steam	resources.assets:1532	[300030] Bruno	Vorbis	False	identical_bank	resources.assets:1235	[300030] Bruno	1	1
+steam	resources.assets:1533	Shotgun_PumpStart 01	Vorbis	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1534	[320105] Tony	Vorbis	False	identical_bank	resources.assets:1236	[320105] Tony	1	1
+steam	resources.assets:1535	PortalIn	IMA ADPCM	False	probable_reencoding	resources.assets:1238	PortalIn	0	0
+steam	resources.assets:1536	footstep_wood_run_04	PCM16LE	False	identical_bank	resources.assets:1239	footstep_wood_run_04	1	1
+steam	resources.assets:1537	Powerful_Zombie_Scream_4_ElevenLabs	PCM16LE	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1538	footstep_concrete_walk_21	Vorbis	False	identical_bank	resources.assets:1240	footstep_concrete_walk_21	1	1
+steam	resources.assets:1539	footstep_metal_low_run_04	Vorbis	False	identical_bank	resources.assets:1241	footstep_metal_low_run_04	1	1
+steam	resources.assets:1540	Alien Death_04	PCM16LE	False	probable_reencoding	resources.assets:1242	Alien Death_04	0	0
+steam	resources.assets:1541	[310017] Joseph	Vorbis	False	identical_bank	resources.assets:1243	[310017] Joseph	1	1
+steam	resources.assets:1542	Back_v1_Elevenlabs	IMA ADPCM	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1543	footstep_wood_run_02	PCM16LE	False	probable_reencoding	resources.assets:1244	footstep_wood_run_02	0	0
+steam	resources.assets:1544	monster_death_02_eleven_labs	PCM16LE	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1545	[320012] Joseph	Vorbis	False	identical_bank	resources.assets:1245	[320012] Joseph	1	1
+steam	resources.assets:1546	Sword Woosh 10	PCM16LE	False	identical_bank	resources.assets:1246	Sword Woosh 10	1	1
+steam	resources.assets:1547	Ghoul_Short & Raw 15	PCM16LE	False	probable_reencoding	resources.assets:1247	Ghoul_Short & Raw 15	0	0
+steam	resources.assets:1548	footstep_concrete_land_10	PCM16LE	False	identical_bank	resources.assets:1248	footstep_concrete_land_10	1	1
+steam	resources.assets:1549	Bloody Axe Impact 9	PCM16LE	False	identical_bank	resources.assets:1249	Bloody Axe Impact 9	1	1
+steam	resources.assets:1550	gun_machinegun_auto_heavy_reload_01	PCM16LE	False	identical_bank	resources.assets:1250	gun_machinegun_auto_heavy_reload_01	1	1
+steam	resources.assets:1551	Glass 4	PCM16LE	False	identical_bank	resources.assets:1251	Glass 4	1	1
+steam	resources.assets:1552	footstep_concrete_walk_05	Vorbis	False	identical_bank	resources.assets:1252	footstep_concrete_walk_05	1	1
+steam	resources.assets:1553	SWORD_Hit_Armor_Hard_RR8_mono	PCM16LE	False	identical_bank	resources.assets:1253	SWORD_Hit_Armor_Hard_RR8_mono	1	1
+steam	resources.assets:1554	gun_revolver_pistol_shot_02	PCM16LE	False	probable_reencoding	resources.assets:1254	gun_revolver_pistol_shot_02	0	0
+steam	resources.assets:1555	[300013] Hector	Vorbis	False	identical_bank	resources.assets:1256	[300013] Hector	1	1
+steam	resources.assets:1556	STEPS Wood, Creaky, Walk 03	PCM16LE	False	identical_bank	resources.assets:1257	STEPS Wood, Creaky, Walk 03	1	1
+steam	resources.assets:1557	footstep_concrete_run_03	Vorbis	False	identical_bank	resources.assets:1258	footstep_concrete_run_03	1	1
+steam	resources.assets:1558	gun_semi_auto_rifle_dry_fire_02	PCM16LE	False	identical_bank	resources.assets:1259	gun_semi_auto_rifle_dry_fire_02	1	1
+steam	resources.assets:1559	Torch Swing 3	PCM16LE	False	identical_bank	resources.assets:1260	Torch Swing 3	1	1
+steam	resources.assets:1560	footstep_wood_walk_04	PCM16LE	False	probable_reencoding	resources.assets:1261	footstep_wood_walk_04	0	0
+steam	resources.assets:1561	footstep_wood_walk_02	PCM16LE	False	probable_reencoding	resources.assets:1262	footstep_wood_walk_02	0	0
+steam	resources.assets:1562	footstep_concrete_walk_04	Vorbis	False	identical_bank	resources.assets:1263	footstep_concrete_walk_04	1	1
+steam	resources.assets:1563	M107A1_OneShot_4	PCM16LE	False	identical_bank	resources.assets:1264	M107A1_OneShot_4	1	1
+steam	resources.assets:1564	EXPLOSION_Medium_Blast_Scatter_Debris_stereo	IMA ADPCM	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1565	footstep_wood_land_03	PCM16LE	False	identical_bank	resources.assets:1265	footstep_wood_land_03	1	1
+steam	resources.assets:1566	Sword Stab (Flesh) 5	PCM16LE	False	identical_bank	resources.assets:1266	Sword Stab (Flesh) 5	1	1
+steam	resources.assets:1567	RELOAD_Eject_Leaver_Action_stereo	PCM16LE	False	identical_bank	resources.assets:1267	RELOAD_Eject_Leaver_Action_stereo	1	1
+steam	resources.assets:1568	footstep_gravel_walk_08	Vorbis	False	identical_bank	resources.assets:1268	footstep_gravel_walk_08	1	1
+steam	resources.assets:1569	SWORD_Hit_Armor_Hard_RR3_mono	PCM16LE	False	identical_bank	resources.assets:1269	SWORD_Hit_Armor_Hard_RR3_mono	1	1
+steam	resources.assets:1570	Powerful_Zombie_Scream_ElevenLabs	PCM16LE	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1571	voice_male_b_hurt_pain_set_3_02	PCM16LE	False	identical_bank	resources.assets:1270	voice_male_b_hurt_pain_set_3_02	1	1
+steam	resources.assets:1572	[320006] Isabeau	Vorbis	False	identical_bank	resources.assets:1271	[320006] Isabeau	1	1
+steam	resources.assets:1573	[320213] Vireth	Vorbis	False	identical_bank	resources.assets:1272	[320213] Vireth	1	1
+steam	resources.assets:1574	SWORD_Hit_Armor_Hard_RR5_mono	PCM16LE	False	identical_bank	resources.assets:1273	SWORD_Hit_Armor_Hard_RR5_mono	1	1
+steam	resources.assets:1575	Zombie_14 - Aggressive	PCM16LE	False	identical_bank	resources.assets:1274	Zombie_14 - Aggressive	1	1
+steam	resources.assets:1576	[300011] Baron	Vorbis	False	identical_bank	resources.assets:1275	[300011] Baron	1	1
+steam	resources.assets:1577	Revolver Ejection Bullets	PCM16LE	False	identical_bank	resources.assets:1277	Revolver Ejection Bullets	1	1
+steam	resources.assets:1578	Ghoul_Short & Raw 10	PCM16LE	False	identical_bank	resources.assets:1278	Ghoul_Short & Raw 10	1	1
+steam	resources.assets:1579	Sword Stab (Flesh) 1	PCM16LE	False	identical_bank	resources.assets:1279	Sword Stab (Flesh) 1	1	1
+steam	resources.assets:1580	fear_confuse_horror_spell_02	IMA ADPCM	False	probable_reencoding	resources.assets:1280	fear_confuse_horror_spell_02	0	0
+steam	resources.assets:1581	[320004] Bruno	Vorbis	False	identical_bank	resources.assets:1281	[320004] Bruno	1	1
+steam	resources.assets:1582	footstep_concrete_walk_12	PCM16LE	False	identical_bank	resources.assets:1282	footstep_concrete_walk_12	1	1
+steam	resources.assets:1583	Alien Attack_01	PCM16LE	False	probable_reencoding	resources.assets:1284	Alien Attack_01	0	0
+steam	resources.assets:1584	footstep_concrete_walk_16	PCM16LE	False	identical_bank	resources.assets:1285	footstep_concrete_walk_16	1	1
+steam	resources.assets:1585	Zombie_15 - Aggressive	PCM16LE	False	identical_bank	resources.assets:1286	Zombie_15 - Aggressive	1	1
+steam	resources.assets:1586	footstep_concrete_walk_01	Vorbis	False	identical_bank	resources.assets:1287	footstep_concrete_walk_01	1	1
+steam	resources.assets:1587	[310006] Bruno	Vorbis	False	identical_bank	resources.assets:1288	[310006] Bruno	1	1
+steam	resources.assets:1588	voice_male_b_death_torture_13_modified	PCM16LE	False	identical_bank	resources.assets:1289	voice_male_b_death_torture_13_modified	1	1
+steam	resources.assets:1589	Shotgun1_Shoot 01	Vorbis	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1590	footstep_concrete_land_v2_02	PCM16LE	False	identical_bank	resources.assets:1290	footstep_concrete_land_v2_02	1	1
+steam	resources.assets:1591	voice_male_b_effort_jump_01	PCM16LE	False	identical_bank	resources.assets:1291	voice_male_b_effort_jump_01	1	1
+steam	resources.assets:1592	gun_revolver_pistol_cylinder_open_01	PCM16LE	False	identical_bank	resources.assets:1292	gun_revolver_pistol_cylinder_open_01	1	1
+steam	resources.assets:1593	CinematicSlowingWoosh_Elevenlabs	PCM16LE	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1594	footstep_grass_walk_02	Vorbis	False	identical_bank	resources.assets:1293	footstep_grass_walk_02	1	1
+steam	resources.assets:1595	sword_ringout	PCM16LE	False	identical_bank	resources.assets:1294	sword_ringout	1	1
+steam	resources.assets:1596	monster_footstep_00_eleven_labs	PCM16LE	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1597	sword_impact_body	PCM16LE	False	identical_bank	resources.assets:1295	sword_impact_body	1	1
+steam	resources.assets:1598	Zombie_13 - Aggressive	PCM16LE	False	identical_bank	resources.assets:1296	Zombie_13 - Aggressive	1	1
+steam	resources.assets:1599	MARTIAL_ARTS_Kick_Punch_RR5_mono	PCM16LE	False	identical_bank	resources.assets:1297	MARTIAL_ARTS_Kick_Punch_RR5_mono	1	1
+steam	resources.assets:1600	footstep_metal_low_walk_05	Vorbis	False	identical_bank	resources.assets:1298	footstep_metal_low_walk_05	1	1
+steam	resources.assets:1601	Rock 6	PCM16LE	False	identical_bank	resources.assets:1299	Rock 6	1	1
+steam	resources.assets:1602	[320020] Joseph	Vorbis	False	identical_bank	resources.assets:1154	[320020] Joseph	3	3
+steam	resources.assets:1603	Fire bolt 15	PCM16LE	False	probable_reencoding	resources.assets:1301	Fire bolt 15	0	0
+steam	resources.assets:1604	[300015] Isabeau	Vorbis	False	identical_bank	resources.assets:1302	[300015] Isabeau	1	1
+steam	resources.assets:1605	Shotgun1_ShootTail 01	Vorbis	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1606	M107A1_OneShot_3	PCM16LE	False	identical_bank	resources.assets:1304	M107A1_OneShot_3	1	1
+steam	resources.assets:1607	Torch Swing 2	PCM16LE	False	identical_bank	resources.assets:1305	Torch Swing 2	1	1
+steam	resources.assets:1608	M134 Rotate [START]	PCM16LE	False	identical_bank	resources.assets:1306	M134 Rotate [START]	1	1
+steam	resources.assets:1609	Drinking 9	Vorbis	False	identical_bank	resources.assets:1307	Drinking 9	1	1
+steam	resources.assets:1610	Zombie_6	PCM16LE	False	probable_reencoding	resources.assets:1308	Zombie_6	0	0
+steam	resources.assets:1611	footstep_gravel_run_05	Vorbis	False	identical_bank	resources.assets:1309	footstep_gravel_run_05	1	1
+steam	resources.assets:1612	footstep_dirt_walk_run_03	Vorbis	False	identical_bank	resources.assets:1310	footstep_dirt_walk_run_03	1	1
+steam	resources.assets:1613	[300009] Joseph	Vorbis	False	identical_bank	resources.assets:1311	[300009] Joseph	1	1
+steam	resources.assets:1614	footstep_grass_run_02	Vorbis	False	identical_bank	resources.assets:1312	footstep_grass_run_02	1	1
+steam	resources.assets:1615	voice_female_b_death_torture_05_modified	PCM16LE	False	identical_bank	resources.assets:1313	voice_female_b_death_torture_05_modified	1	1
+steam	resources.assets:1616	footstep_concrete_run_21	Vorbis	False	identical_bank	resources.assets:1314	footstep_concrete_run_21	1	1
+steam	resources.assets:1617	footstep_grass_walk_04	Vorbis	False	identical_bank	resources.assets:1315	footstep_grass_walk_04	1	1
+steam	resources.assets:1618	footstep_wood_run_01	PCM16LE	False	probable_reencoding	resources.assets:1316	footstep_wood_run_01	0	0
+steam	resources.assets:1619	[300029] Joseph	Vorbis	False	identical_bank	resources.assets:1317	[300029] Joseph	1	1
+steam	resources.assets:1620	Sword Stab (Flesh) 6	PCM16LE	False	identical_bank	resources.assets:1318	Sword Stab (Flesh) 6	1	1
+steam	resources.assets:1621	[320005] Bruno	Vorbis	False	identical_bank	resources.assets:1319	[320005] Bruno	1	1
+steam	resources.assets:1622	footstep_metal_low_run_02	Vorbis	False	identical_bank	resources.assets:1320	footstep_metal_low_run_02	1	1
+steam	resources.assets:1623	Explosion W Sweep_01	IMA ADPCM	False	probable_reencoding	resources.assets:1321	Explosion W Sweep_01	0	0
+steam	resources.assets:1624	Rock 2	PCM16LE	False	identical_bank	resources.assets:1322	Rock 2	1	1
+steam	resources.assets:1625	Zombie_3 - Growl	PCM16LE	False	probable_reencoding	resources.assets:1323	Zombie_3 - Growl	0	0
+steam	resources.assets:1626	[300014] Joseph	Vorbis	False	identical_bank	resources.assets:1324	[300014] Joseph	1	1
+steam	resources.assets:1627	[320103] Tony	Vorbis	False	identical_bank	resources.assets:1325	[320103] Tony	1	1
+steam	resources.assets:1628	[300012] Joseph	Vorbis	False	identical_bank	resources.assets:1326	[300012] Joseph	1	1
+steam	resources.assets:1629	voice_female_b_hurt_pain_13	PCM16LE	False	identical_bank	resources.assets:1327	voice_female_b_hurt_pain_13	1	1
+steam	resources.assets:1630	[300001] Joseph	Vorbis	False	identical_bank	resources.assets:1328	[300001] Joseph	1	1
+steam	resources.assets:1631	Game Kick 4	PCM16LE	False	identical_bank	resources.assets:1329	Game Kick 4	1	1
+steam	resources.assets:1632	footstep_metal_low_run_01	Vorbis	False	identical_bank	resources.assets:1330	footstep_metal_low_run_01	1	1
+steam	resources.assets:1633	voice_male_b_hurt_pain_set_3_01	PCM16LE	False	identical_bank	resources.assets:1331	voice_male_b_hurt_pain_set_3_01	1	1
+steam	resources.assets:1634	Fire bolt 1	PCM16LE	False	probable_reencoding	resources.assets:1332	Fire bolt 1	0	0
+steam	resources.assets:1635	[300008] Baron	Vorbis	False	identical_bank	resources.assets:1333	[300008] Baron	1	1
+steam	resources.assets:1636	[310009] Bruno	Vorbis	False	identical_bank	resources.assets:1334	[310009] Bruno	1	1
+steam	resources.assets:1637	Alien Aggro_01	PCM16LE	False	probable_reencoding	resources.assets:1336	Alien Aggro_01	0	0
+steam	resources.assets:1638	voice_female_b_effort_jump_action_10	PCM16LE	False	identical_bank	resources.assets:1337	voice_female_b_effort_jump_action_10	1	1
+steam	resources.assets:1639	CASING_7-62_mm_Hard_Surface_RR3_mono	PCM16LE	False	identical_bank	resources.assets:1338	CASING_7-62_mm_Hard_Surface_RR3_mono	1	1
+steam	resources.assets:1640	footstep_gravel_land_11	Vorbis	False	identical_bank	resources.assets:1339	footstep_gravel_land_11	1	1
+steam	resources.assets:1641	footstep_wood_land_v2_05	PCM16LE	False	identical_bank	resources.assets:1340	footstep_wood_land_v2_05	1	1
+steam	resources.assets:1642	[320112] Vireth	Vorbis	False	identical_bank	resources.assets:1341	[320112] Vireth	1	1
+steam	resources.assets:1643	stomp4	IMA ADPCM	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1644	[320205] Bruno	Vorbis	False	identical_bank	resources.assets:1342	[320205] Bruno	1	1
+steam	resources.assets:1645	voice_male_b_effort_jump_03	PCM16LE	False	identical_bank	resources.assets:1343	voice_male_b_effort_jump_03	1	1
+steam	resources.assets:1646	gun_semi_auto_rifle_cock_01	PCM16LE	False	identical_bank	resources.assets:1344	gun_semi_auto_rifle_cock_01	1	1
+steam	resources.assets:1647	Whispering_SHORT_LOOP	Vorbis	False	identical_bank	resources.assets:1345	Whispering_SHORT_LOOP	1	1
+steam	resources.assets:1648	Powerful_Zombie_Scream_2_ElevenLabs	PCM16LE	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1649	Hit_Wood 01	IMA ADPCM	False	probable_reencoding	resources.assets:1346	Hit_Wood 01	0	0
+steam	resources.assets:1650	[300021] Vireth	Vorbis	False	identical_bank	resources.assets:1347	[300021] Vireth	1	1
+steam	resources.assets:1651	Zombie_8	PCM16LE	False	identical_bank	resources.assets:1348	Zombie_8	1	1
+steam	resources.assets:1652	Game Kick 3	PCM16LE	False	identical_bank	resources.assets:1349	Game Kick 3	1	1
+steam	resources.assets:1653	voice_female_b_hurt_pain_11	PCM16LE	False	identical_bank	resources.assets:1350	voice_female_b_hurt_pain_11	1	1
+steam	resources.assets:1654	Powerful_Zombie_Scream_3_ElevenLabs	PCM16LE	True	no_exact_or_same_name_match			0	0
+steam	resources.assets:1655	Male running loop (Brething) 1	PCM16LE	False	probable_reencoding	resources.assets:1351	Male running loop (Brething) 1	0	0
+steam	resources.assets:1656	Sword Woosh 3	PCM16LE	False	identical_bank	resources.assets:1352	Sword Woosh 3	1	1
+steam	resources.assets:1657	[300028] Baron	Vorbis	False	identical_bank	resources.assets:1354	[300028] Baron	1	1
+steam	resources.assets:1658	Zombie_22 - Growl	PCM16LE	False	probable_reencoding	resources.assets:1355	Zombie_22 - Growl	0	0
+steam	sharedassets1.assets:387	5-Dark Fantasy Studio- Hope is gone (seamless)	Vorbis	False	identical_bank	sharedassets1.assets:24	5-Dark Fantasy Studio- Hope is gone (seamless)	1	1
+steam	sharedassets1.assets:388	gun_machinegun_auto_heavy_shot_00_last_with_tail_01	PCM16LE	False	probable_reencoding	sharedassets1.assets:25	gun_machinegun_auto_heavy_shot_00_last_with_tail_01	0	0
+steam	sharedassets1.assets:389	Asylum_Bass_Deep_Drum_Impact_2_Organic	Vorbis	False	identical_bank	sharedassets1.assets:26	Asylum_Bass_Deep_Drum_Impact_2_Organic	1	1
+steam	sharedassets1.assets:390	Asylum_Strange_Phases_Hit	Vorbis	False	identical_bank	sharedassets1.assets:27	Asylum_Strange_Phases_Hit	1	1
+steam	sharedassets2.assets:18	Asylum_Double_Edged_Woosh_Edited	Vorbis	False	identical_bank	sharedassets2.assets:5	Asylum_Double_Edged_Woosh_Edited	1	1
+steam	sharedassets2.assets:19	Writing on map 2	Vorbis	False	identical_bank	sharedassets2.assets:6	Writing on map 2	1	1
+steam	sharedassets2.assets:20	18-Dark Fantasy Studio- Dark secret (seamless)	Vorbis	False	identical_bank	sharedassets2.assets:7	18-Dark Fantasy Studio- Dark secret (seamless)	1	1
+steam	sharedassets3.assets:29	Asylum_Drone_Hit	Vorbis	False	identical_bank	sharedassets3.assets:26	Asylum_Drone_Hit	1	1
+steam	sharedassets3.assets:30	Asylum_Tension_Cinematic_Suspense_Impact_3	Vorbis	False	identical_bank	sharedassets3.assets:27	Asylum_Tension_Cinematic_Suspense_Impact_3	1	1
+steam	sharedassets3.assets:31	deep_ui_notification_ElevenLabs	PCM16LE	True	no_exact_or_same_name_match			0	0
+steam	sharedassets4.assets:945	Whispering LOOP	Vorbis	False	identical_bank	sharedassets4.assets:634	Whispering LOOP	1	1
+steam	sharedassets4.assets:946	Asylum_Talking_Ghosts_Woosh_4	IMA ADPCM	False	probable_reencoding	sharedassets4.assets:635	Asylum_Talking_Ghosts_Woosh_4	0	0
+steam	sharedassets4.assets:947	Heartbeat SINGLE 1	PCM16LE	False	identical_bank	sharedassets4.assets:636	Heartbeat SINGLE 1	1	1
+steam	sharedassets4.assets:948	DOOR_Metal_Door_Locked_Try_Open_Slight_Gap_stereo	PCM16LE	False	identical_bank	sharedassets4.assets:637	DOOR_Metal_Door_Locked_Try_Open_Slight_Gap_stereo	1	1
+steam	sharedassets4.assets:949	The Ceramic Vase Breaks Sound	PCM16LE	False	identical_bank	sharedassets4.assets:638	The Ceramic Vase Breaks Sound	1	1
+steam	sharedassets4.assets:950	mystic_shoot_lightning2	PCM16LE	False	identical_bank	sharedassets4.assets:639	mystic_shoot_lightning2	1	1
+steam	sharedassets4.assets:951	Wood Impact Hard surface 9	PCM16LE	False	identical_bank	sharedassets4.assets:640	Wood Impact Hard surface 9	1	1
+steam	sharedassets4.assets:952	Hit_Wood 03	IMA ADPCM	True	no_exact_or_same_name_match			0	0
+steam	sharedassets4.assets:953	Demonic_Portal_end	PCM16LE	False	identical_bank	sharedassets4.assets:641	Demonic_Portal_end	1	1
+steam	sharedassets4.assets:954	electric_sparks_lightning_out	IMA ADPCM	True	no_exact_or_same_name_match			0	0
+steam	sharedassets4.assets:955	Asylum_Dense_Harp_Hit	IMA ADPCM	False	probable_reencoding	sharedassets4.assets:642	Asylum_Dense_Harp_Hit	0	0
+steam	sharedassets4.assets:956	Asylum_Metal_Whoosh_1	IMA ADPCM	False	same_name_similar_waveform	sharedassets4.assets:643	Asylum_Metal_Whoosh_1	0	0
+steam	sharedassets4.assets:957	Asylum_Deep_Crunch_Hit	IMA ADPCM	False	probable_reencoding	sharedassets4.assets:644	Asylum_Deep_Crunch_Hit	0	0
+steam	sharedassets4.assets:958	WOOD_PLANK1	IMA ADPCM	True	no_exact_or_same_name_match			0	0
+steam	sharedassets4.assets:959	FireExplosion2	IMA ADPCM	False	same_name_similar_waveform	sharedassets4.assets:645	FireExplosion2	0	0
+steam	sharedassets4.assets:960	Wood Light 6	IMA ADPCM	True	no_exact_or_same_name_match			0	0
+steam	sharedassets4.assets:961	Asylum_Horror_Synth_Whoosh_1	IMA ADPCM	False	same_name_similar_waveform	sharedassets4.assets:646	Asylum_Horror_Synth_Whoosh_1	0	0
+steam	sharedassets4.assets:962	Asylum_Fast_Spectre_Woosh_2	IMA ADPCM	False	same_name_similar_waveform	sharedassets4.assets:647	Asylum_Fast_Spectre_Woosh_2	0	0
+steam	sharedassets4.assets:963	DOOR_Indoor_Wood_Close_stereo	PCM16LE	False	identical_bank	sharedassets4.assets:648	DOOR_Indoor_Wood_Close_stereo	1	1
+steam	sharedassets4.assets:964	Asylum_Deep_Breath_Slam_2	IMA ADPCM	False	probable_reencoding	sharedassets4.assets:649	Asylum_Deep_Breath_Slam_2	0	0
+steam	sharedassets4.assets:965	FireGasLoop	IMA ADPCM	False	same_name_different_or_unresolved_audio	sharedassets4.assets:650	FireGasLoop	0	0
+steam	sharedassets4.assets:966	Asylum_Enemy_In_the_Dark_Hit	IMA ADPCM	False	probable_reencoding	sharedassets4.assets:651	Asylum_Enemy_In_the_Dark_Hit	0	0
+steam	sharedassets4.assets:967	315918__bevibeldesign__electric-zap	IMA ADPCM	False	identical_bank	sharedassets4.assets:652	315918__bevibeldesign__electric-zap	1	1
+steam	sharedassets4.assets:968	Asylum_Deep_Breath_Slam_1	IMA ADPCM	False	probable_reencoding	sharedassets4.assets:653	Asylum_Deep_Breath_Slam_1	0	0
+steam	sharedassets4.assets:969	Asylum_Deep_Door_Slam	IMA ADPCM	False	probable_reencoding	sharedassets4.assets:654	Asylum_Deep_Door_Slam	0	0
+steam	sharedassets4.assets:970	DOOR_Indoor_Wood_Open_stereo	PCM16LE	False	identical_bank	sharedassets4.assets:655	DOOR_Indoor_Wood_Open_stereo	1	1
+steam	sharedassets4.assets:971	FireIdleLoop	IMA ADPCM	False	probable_reencoding	sharedassets4.assets:656	FireIdleLoop	0	0
+steam	sharedassets4.assets:972	IMPACT_Wood_Plank_On_Wood_Pile_04_Multiple_mono	PCM16LE	False	identical_bank	sharedassets4.assets:657	IMPACT_Wood_Plank_On_Wood_Pile_04_Multiple_mono	1	1
+steam	sharedassets4.assets:973	Asylum_Deep_Cinematic_Horror_Whoosh_1	IMA ADPCM	False	probable_reencoding	sharedassets4.assets:658	Asylum_Deep_Cinematic_Horror_Whoosh_1	0	0
+steam	sharedassets4.assets:974	Asylum_Echo_Anvil_Hit	IMA ADPCM	False	probable_reencoding	sharedassets4.assets:659	Asylum_Echo_Anvil_Hit	0	0
+steam	sharedassets4.assets:975	Hit_Wood 06	IMA ADPCM	False	probable_reencoding	sharedassets4.assets:660	Hit_Wood 06	0	0
+steam	sharedassets4.assets:976	Asylum_Talking_Ghosts_Woosh_3	IMA ADPCM	False	same_name_similar_waveform	sharedassets4.assets:661	Asylum_Talking_Ghosts_Woosh_3	0	0
+steam	sharedassets4.assets:977	Dark Fantasy Studio- Blood on snow (seamless)	Vorbis	False	identical_bank	sharedassets4.assets:662	Dark Fantasy Studio- Blood on snow (seamless)	1	1
+steam	sharedassets4.assets:978	WOOD_PLANK3	IMA ADPCM	True	no_exact_or_same_name_match			0	0
+steam	sharedassets4.assets:979	etfx_explosion_lightning	IMA ADPCM	False	probable_reencoding	sharedassets4.assets:663	etfx_explosion_lightning	0	0
+steam	sharedassets4.assets:980	Demonic_Portal_loop	IMA ADPCM	False	same_name_different_or_unresolved_audio	sharedassets4.assets:664	Demonic_Portal_loop	0	0
+steam	sharedassets4.assets:981	Asylum_Zombie_Gasp_Hit	IMA ADPCM	False	probable_reencoding	sharedassets4.assets:665	Asylum_Zombie_Gasp_Hit	0	0
+steam	sharedassets4.assets:982	Hit_Wood 04	IMA ADPCM	True	no_exact_or_same_name_match			0	0
+steam	sharedassets4.assets:983	WOOD_PLANK2	IMA ADPCM	True	no_exact_or_same_name_match			0	0
+steam	sharedassets4.assets:984	Asylum_Horror_Cinematic_Whoosh_2	IMA ADPCM	False	probable_reencoding	sharedassets4.assets:666	Asylum_Horror_Cinematic_Whoosh_2	0	0
+steam	sharedassets4.assets:985	Ayslum_Double_Edged_Woosh	IMA ADPCM	False	probable_reencoding	sharedassets4.assets:667	Ayslum_Double_Edged_Woosh	0	0
+steam	sharedassets4.assets:986	Asylum_Stroke_Of_Midnight_Hit	IMA ADPCM	False	same_name_similar_waveform	sharedassets4.assets:668	Asylum_Stroke_Of_Midnight_Hit	0	0
+steam	sharedassets4.assets:987	door_A_creak_04	IMA ADPCM	False	same_name_different_or_unresolved_audio	sharedassets4.assets:669	door_A_creak_04	0	0
+steam	sharedassets4.assets:988	Ambience_Horror_Classic_03	Vorbis	False	identical_bank	sharedassets4.assets:670	Ambience_Horror_Classic_03	1	1
+steam	sharedassets4.assets:989	Hit_Wood 05	IMA ADPCM	True	no_exact_or_same_name_match			0	0
+steam	sharedassets4.assets:990	Wood Impact Hard surface 2	PCM16LE	False	identical_bank	sharedassets4.assets:671	Wood Impact Hard surface 2	1	1
+steam	sharedassets4.assets:991	Asylum_Horror_Synth_Whoosh_2	IMA ADPCM	False	same_name_similar_waveform	sharedassets4.assets:672	Asylum_Horror_Synth_Whoosh_2	0	0
+steam	sharedassets5.assets:119	SFX_FireSmall_L	Vorbis	False	identical_bank	sharedassets5.assets:83	SFX_FireSmall_L	1	1
+steam	sharedassets5.assets:120	winter wind	Vorbis	False	identical_bank	sharedassets6.assets:356	winter wind	1	1
+steam	sharedassets6.assets:385	Dark Empty LOOP	IMA ADPCM	False	probable_reencoding	sharedassets6.assets:355	Dark Empty LOOP	0	0
+steam	sharedassets7.assets:302	dripping-water-in-cave-114694	Vorbis	True	no_exact_or_same_name_match			0	0

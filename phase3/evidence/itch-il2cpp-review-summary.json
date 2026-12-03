@@ -1,0 +1,15 @@
+{
+  "rows_reviewed": {
+    "type": 1984,
+    "method": 12210,
+    "field": 10754,
+    "literals_all_assemblies": 19749
+  },
+  "context_control_counts": {
+    "type": 7,
+    "method": 59,
+    "field": 57
+  },
+  "explicit_matches": [],
+  "literal_urls": 57
+}

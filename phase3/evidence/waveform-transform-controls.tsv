@@ -1,0 +1,3 @@
+itch_key	steam_key	query_build	forward_window_r	forward_full_r	forward_overlap	forward_lag_ms	reverse_window_r	reverse_full_r	reverse_overlap	reverse_lag_ms	query_window_ms
+source_Hit_Wood_02	reversed_offset_polarity_and_gain	itch	0.29233	0.280919	0.129451	1408	-0.961856	-0.962001	1	100	180
+source_Hit_Wood_02	forward_offset_polarity_and_gain	itch	-1	-1	1	100	-0.529265	-0.526808	0.159068	-1263.5	180

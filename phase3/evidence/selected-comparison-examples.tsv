@@ -1,0 +1,18 @@
+itch_key	itch_name	steam_key	steam_name	identical_bank	identical_encoded_frames	identical_decoded_pcm	same_name	classification	itch_codec	steam_codec	itch_duration_s	steam_duration_s	query_build	forward_window_r	forward_full_r	overlap_shorter	lag_ms	query_window_ms
+resources.assets:1109	Hit_Wood 02	resources.assets:1394	Hit_Wood 02	False	False	False	True	probable_reencoding	PCM16LE	IMA ADPCM	1.502653061	1.503492063	itch	0.998419	0.998174	1.0	0.0	180.0
+resources.assets:1111	Ghoul Long Scream 1	resources.assets:1396	Ghoul Long Scream 1	False	False	False	True	probable_reencoding	Vorbis	PCM16LE	2.140479167	2.140479167	itch	0.999977	0.999939	1.0	0.0	180.0
+resources.assets:1133	[320210] Joseph	resources.assets:1419	[320210] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	0.862040816	0.862040816	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1133	[320210] Joseph	resources.assets:1482	[320012] Joseph	False	True	True	False	identical_decoded_samples	Vorbis	Vorbis	0.862040816	0.862040816	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1178	[320208] Baron	resources.assets:1467	[320208] Baron	True	True	True	True	identical_bank	Vorbis	Vorbis	2.089795918	2.089795918	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1178	[320208] Baron	resources.assets:1478	[320208] Baron	False	False	False	True	same_name_similar_waveform	Vorbis	Vorbis	2.089795918	1.802448980	steam	1.0	1.0	1.0	0.0	180.0
+resources.assets:1188	[320208] Baron	resources.assets:1467	[320208] Baron	False	False	False	True	same_name_similar_waveform	Vorbis	Vorbis	1.802448980	2.089795918	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1188	[320208] Baron	resources.assets:1478	[320208] Baron	True	True	True	True	identical_bank	Vorbis	Vorbis	1.802448980	1.802448980	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1192	[320012] Joseph	resources.assets:1419	[320210] Joseph	False	True	True	False	identical_decoded_samples	Vorbis	Vorbis	0.862040816	0.862040816	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1192	[320012] Joseph	resources.assets:1482	[320012] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	0.862040816	0.862040816	itch	1.0	1.0	1.0	0.0	180.0
+resources.assets:1192	[320012] Joseph	resources.assets:1545	[320012] Joseph	False	False	False	True	same_name_different_or_unresolved_audio	Vorbis	Vorbis	0.862040816	3.892244898	itch	-0.599668	-0.502008	0.936195	-55.0	180.0
+resources.assets:1245	[320012] Joseph	resources.assets:1482	[320012] Joseph	False	False	False	True	same_name_different_or_unresolved_audio	Vorbis	Vorbis	3.892244898	0.862040816	steam	-0.599668	-0.502008	0.936195	-55.0	180.0
+resources.assets:1245	[320012] Joseph	resources.assets:1545	[320012] Joseph	True	True	True	True	identical_bank	Vorbis	Vorbis	3.892244898	3.892244898	itch	1.0	1.0	1.0	0.0	180.0
+sharedassets4.assets:643	Asylum_Metal_Whoosh_1	sharedassets4.assets:956	Asylum_Metal_Whoosh_1	False	False	False	True	same_name_similar_waveform	Vorbis	IMA ADPCM	3.894125000	3.894666667	itch	0.992704	0.942485	1.0	0.0	180.0
+sharedassets4.assets:650	FireGasLoop	sharedassets4.assets:965	FireGasLoop	False	False	False	True	same_name_different_or_unresolved_audio	Vorbis	IMA ADPCM	5.142843750	5.144000000	itch	0.998424	0.821078	1.0	1.0	180.0
+sharedassets4.assets:664	Demonic_Portal_loop	sharedassets4.assets:980	Demonic_Portal_loop	False	False	False	True	same_name_different_or_unresolved_audio	Vorbis	IMA ADPCM	5.698854167	5.700000000	itch	0.993932	0.845698	1.0	1.0	180.0
+sharedassets4.assets:669	door_A_creak_04	sharedassets4.assets:987	door_A_creak_04	False	False	False	True	same_name_different_or_unresolved_audio	PCM16LE	IMA ADPCM	1.984708333	1.985333333	itch	0.839557	0.821387	1.0	0.5	180.0

@@ -1,0 +1,12 @@
+match_class	kind	assembly	raw_metadata_offset	native_va	term	symbol_or_literal
+context_control	type	Assembly-CSharp.dll	0xba4218		NavMesh	Assembly-CSharp.dll.Game.Gameplay.AI.NavMeshUtils
+context_control	method	Assembly-CSharp.dll	0x3f3ba6	0x18057e710	Prompt	Assembly-CSharp.dll.Game.GUI.RebindActionControl.get_rebindPrompt
+context_control	method	Assembly-CSharp.dll	0x3fbaea	0x180643540	Prompt	Assembly-CSharp.dll.Game.GUI.BetaExitPromptView.OpenURL
+context_control	method	Assembly-CSharp.dll	0x41d7bc	0x180717110	NavMesh	Assembly-CSharp.dll.Game.Gameplay.AI.NavMeshUtils.GetSafeNavmeshPosition
+context_control	method	Assembly-CSharp.dll	0x41d7da	0x180717360	NavMesh	Assembly-CSharp.dll.Game.Gameplay.AI.NavMeshUtils.GetSafeNavmeshPosition
+context_control	method	Assembly-CSharp.dll	0x41d7f8	0x180717680	NavMesh	Assembly-CSharp.dll.Game.Gameplay.AI.NavMeshUtils.GetTotalPathDistance
+context_control	method	Assembly-CSharp.dll	0x41d816	0x180717000	NavMesh	Assembly-CSharp.dll.Game.Gameplay.AI.NavMeshUtils.GetRandomNavMeshPosition
+context_control	method	Assembly-CSharp.dll	0x41d834	0x180716ee0	NavMesh	Assembly-CSharp.dll.Game.Gameplay.AI.NavMeshUtils.GetLastCorner
+context_control	method	Assembly-CSharp.dll	0x41d852	0x1807177f0	NavMesh	Assembly-CSharp.dll.Game.Gameplay.AI.NavMeshUtils..cctor
+context_control	field	Assembly-CSharp.dll	0x9dc8a6		NavMesh	Assembly-CSharp.dll.Game.Gameplay.AI.NavMeshUtils.m_Path
+context_control	field	Assembly-CSharp.dll	0x9dc8b0		NavMesh	Assembly-CSharp.dll.Game.Gameplay.AI.NavMeshUtils.m_Corners
