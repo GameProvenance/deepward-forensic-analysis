@@ -1,0 +1,86 @@
+{
+  "october": {
+    "unity_player_version": "6000.3.25f1",
+    "unity_serialized_versions": {
+      "DEEPWARD_Demo_Data/Resources/unity default resources": "6000.3.19f1",
+      "DEEPWARD_Demo_Data/Resources/unity_builtin_extra": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/globalgamemanagers": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/globalgamemanagers.assets": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/level0": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/level1": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/level2": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/level3": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/level4": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/level5": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/level6": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/level7": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/resources.assets": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/sharedassets0.assets": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/sharedassets1.assets": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/sharedassets2.assets": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/sharedassets3.assets": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/sharedassets4.assets": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/sharedassets5.assets": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/sharedassets6.assets": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/sharedassets7.assets": "6000.3.25f1"
+    },
+    "platform": "Windows x64",
+    "scripting": "IL2CPP",
+    "gameassembly_clr_directory_rva_and_size": [
+      0,
+      0
+    ],
+    "metadata_version": 39,
+    "managed_assembly_csharp_files": 0,
+    "boot_config": {
+      "gfx-enable-gfx-jobs": "1",
+      "gfx-threading-mode": "6",
+      "wait-for-native-debugger": "0",
+      "hdr-display-enabled": "0",
+      "gc-max-time-slice": "3",
+      "build-guid": "c370f89e0efe464a8a422968bbb01d05"
+    }
+  },
+  "december": {
+    "unity_player_version": "6000.3.25f1",
+    "unity_serialized_versions": {
+      "DEEPWARD_Demo_Data/Resources/unity default resources": "6000.3.19f1",
+      "DEEPWARD_Demo_Data/Resources/unity_builtin_extra": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/globalgamemanagers": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/globalgamemanagers.assets": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/level0": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/level1": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/level2": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/level3": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/level4": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/level5": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/level6": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/level7": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/resources.assets": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/sharedassets0.assets": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/sharedassets1.assets": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/sharedassets2.assets": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/sharedassets3.assets": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/sharedassets4.assets": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/sharedassets5.assets": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/sharedassets6.assets": "6000.3.25f1",
+      "DEEPWARD_Demo_Data/sharedassets7.assets": "6000.3.25f1"
+    },
+    "platform": "Windows x64",
+    "scripting": "IL2CPP",
+    "gameassembly_clr_directory_rva_and_size": [
+      0,
+      0
+    ],
+    "metadata_version": 39,
+    "managed_assembly_csharp_files": 0,
+    "boot_config": {
+      "gfx-enable-gfx-jobs": "1",
+      "gfx-threading-mode": "6",
+      "wait-for-native-debugger": "0",
+      "hdr-display-enabled": "0",
+      "gc-max-time-slice": "3",
+      "build-guid": "133183e574ef42d9962393821ec7d66b"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+assembly	namespace	type	method	parameter_count	october_count	december_count
+Assembly-CSharp.dll		IPlayerActions	OnBlock	1	0	1
+Assembly-CSharp.dll	Game.Gameplay	ComponentWeaponsPlayer	CancelAttack	0	0	1
+Assembly-CSharp.dll	Game.Gameplay	ComponentWeaponsPlayer	ChargeAfterBlocking	0	0	1
+Assembly-CSharp.dll	Game.Gameplay	ComponentWeaponsPlayer	PlayBlockReaction	3	0	1
+Assembly-CSharp.dll	Game.Gameplay	ComponentWeaponsPlayer	TryPerformBufferedCombo	0	0	1
+Assembly-CSharp.dll	Game.Gameplay	ComponentWeaponsPlayer	TryReturnToBlocking	0	0	1
+Assembly-CSharp.dll	Game.Gameplay	FPSHandsAnimController	BeginBlocking	0	0	1
+Assembly-CSharp.dll	Game.Gameplay	FPSHandsAnimController	CancelAttack	0	0	1
+Assembly-CSharp.dll	Game.Gameplay	FPSHandsAnimController	CompleteBlockAttack	0	0	1
+Assembly-CSharp.dll	Game.Gameplay	FPSHandsAnimController	EndBlocking	0	0	1
+Assembly-CSharp.dll	Game.Gameplay	FPSHandsAnimController	PlayBlockReaction	1	0	1
+Assembly-CSharp.dll	Game.Gameplay	FPSHandsBlockingController	BeginBlockAttack	0	0	1
+Assembly-CSharp.dll	Game.Gameplay	FPSHandsBlockingController	BeginBlocking	0	0	1
+Assembly-CSharp.dll	Game.Gameplay	FPSHandsBlockingController	CompleteBlockAttack	0	0	1
+Assembly-CSharp.dll	Game.Gameplay	FPSHandsBlockingController	EndBlocking	0	0	1
+Assembly-CSharp.dll	Game.Gameplay	FPSHandsBlockingController	PlayBlockReaction	1	0	1
+Assembly-CSharp.dll	Game.Gameplay	Player	BeginBlocking	0	0	1
+Assembly-CSharp.dll	Game.Gameplay	Player	EndBlocking	0	0	1

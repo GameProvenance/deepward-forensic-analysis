@@ -1,0 +1,5 @@
+source_symbol	source_va	callsite_va	callsite_raw_offset	target_va	possible_target_symbols
+HUDActivableItemControl.ReadyEffect	0x18064ae90	0x18064af43	0x649543	0x182c2bd00	AudioSource.PlayOneShot
+ComponentFootSteps.PlayFootstepSound	0x1806ccbe0	0x1806ccd4b	0x6cb34b	0x182c2bd00	AudioSource.PlayOneShot
+StompGadget.OnSpawned	0x18072b330	0x18072b6c2	0x729cc2	0x182c2bd00	AudioSource.PlayOneShot
+TauntState.PlaySound	0x1807d22e0	0x1807d238a	0x7d098a	0x182c2bd00	AudioSource.PlayOneShot

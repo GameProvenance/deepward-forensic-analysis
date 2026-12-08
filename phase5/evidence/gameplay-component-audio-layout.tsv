@@ -1,0 +1,117 @@
+file	october_component	december_component	script	owner_hierarchy	october_object_bytes	december_object_bytes	relative_offset	october_clip	october_clip_key	december_clip	december_clip_key
+resources.assets	10303	10330	Assembly-CSharp/Game.Gameplay.SlowTimeGadget	GadgetDeadtime	104	116	60	CinematicSlowingWoosh_Elevenlabs	resources.assets:1593	cinematic_slowdown_sweep	resources.assets:1582
+resources.assets	10303	10330	Assembly-CSharp/Game.Gameplay.SlowTimeGadget	GadgetDeadtime	104	116	92	CinmaticWoosh_reversed_customized_Elevenlabs	resources.assets:1386		
+resources.assets	10303	10330	Assembly-CSharp/Game.Gameplay.SlowTimeGadget	GadgetDeadtime	104	116	104			cinematic_reverse_sweep	resources.assets:1411
+resources.assets	10452	10481	Assembly-CSharp/Game.Gameplay.ComponentFootSteps	Bruno	256	256	48	footstep_sand_slide_04	resources.assets:1393	footstep_sand_slide_04	resources.assets:1419
+resources.assets	10452	10481	Assembly-CSharp/Game.Gameplay.ComponentFootSteps	Bruno	256	256	60	footstep_snow_land_03	resources.assets:1521	footstep_snow_land_03	resources.assets:1521
+resources.assets	10452	10481	Assembly-CSharp/Game.Gameplay.ComponentFootSteps	Bruno	256	256	132	footstep_wood_very_loud_3_Elevenlabs	resources.assets:1432	heavy_wood_step_03	resources.assets:1451
+resources.assets	10452	10481	Assembly-CSharp/Game.Gameplay.ComponentFootSteps	Bruno	256	256	144	footstep_wood_very_loud_3_1_Elevenlabs	resources.assets:1501	heavy_wood_step_03_alt	resources.assets:1503
+resources.assets	10452	10481	Assembly-CSharp/Game.Gameplay.ComponentFootSteps	Bruno	256	256	164	footstep_wood_land_v2_05	resources.assets:1641	footstep_wood_land_v2_05	resources.assets:1620
+resources.assets	10452	10481	Assembly-CSharp/Game.Gameplay.ComponentFootSteps	Bruno	256	256	212	footstep_wood_very_loud_3_Elevenlabs	resources.assets:1432	heavy_wood_step_03	resources.assets:1451
+resources.assets	10452	10481	Assembly-CSharp/Game.Gameplay.ComponentFootSteps	Bruno	256	256	224	footstep_wood_very_loud_3_1_Elevenlabs	resources.assets:1501	heavy_wood_step_03_alt	resources.assets:1503
+resources.assets	10452	10481	Assembly-CSharp/Game.Gameplay.ComponentFootSteps	Bruno	256	256	244	footstep_concrete_land_v2_02	resources.assets:1590	footstep_concrete_land_v2_02	resources.assets:1579
+resources.assets	10567	10596	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieGrayBeard_OneHanded	848	848	448	Zombie_22 - Growl	resources.assets:1658	Zombie_22 - Growl	resources.assets:1633
+resources.assets	10567	10596	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieGrayBeard_OneHanded	848	848	460	Zombie_1 - Growl	resources.assets:1484	Zombie_1 - Growl	resources.assets:1491
+resources.assets	10567	10596	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieGrayBeard_OneHanded	848	848	472	Zombie_2 - Growl	resources.assets:1427	Zombie_2 - Growl	resources.assets:1446
+resources.assets	10567	10596	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieGrayBeard_OneHanded	848	848	484	Zombie_3 - Growl	resources.assets:1625	Zombie_3 - Growl	resources.assets:1610
+resources.assets	10567	10596	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieGrayBeard_OneHanded	848	848	496	Zombie_4 - Growl	resources.assets:1474	Zombie_4 - Growl	resources.assets:1484
+resources.assets	10567	10596	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieGrayBeard_OneHanded	848	848	568	Zombie_10 - Aggressive	resources.assets:1461	Zombie_10 - Aggressive	resources.assets:1472
+resources.assets	10567	10596	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieGrayBeard_OneHanded	848	848	580	Zombie_11 - Aggressive	resources.assets:1444	Zombie_11 - Aggressive	resources.assets:1457
+resources.assets	10567	10596	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieGrayBeard_OneHanded	848	848	592	Zombie_12 - Aggressive	resources.assets:1351	Zombie_12 - Aggressive	resources.assets:1387
+resources.assets	10567	10596	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieGrayBeard_OneHanded	848	848	604	Zombie_13 - Aggressive	resources.assets:1598	Zombie_13 - Aggressive	resources.assets:1586
+resources.assets	10567	10596	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieGrayBeard_OneHanded	848	848	616	Zombie_14 - Aggressive	resources.assets:1575	Zombie_14 - Aggressive	resources.assets:1567
+resources.assets	10567	10596	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieGrayBeard_OneHanded	848	848	628	Zombie_15 - Aggressive	resources.assets:1585	Zombie_15 - Aggressive	resources.assets:1575
+resources.assets	10567	10596	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieGrayBeard_OneHanded	848	848	672	Zombie_22 - Growl	resources.assets:1658	Zombie_22 - Growl	resources.assets:1633
+resources.assets	10567	10596	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieGrayBeard_OneHanded	848	848	684	Powerful_Zombie_Scream_2_ElevenLabs	resources.assets:1648	zombie_scream_intense_02	resources.assets:1625
+resources.assets	10567	10596	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieGrayBeard_OneHanded	848	848	696	Powerful_Zombie_Scream_3_ElevenLabs	resources.assets:1654	zombie_scream_intense_03	resources.assets:1631
+resources.assets	10567	10596	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieGrayBeard_OneHanded	848	848	708	Powerful_Zombie_Scream_4_ElevenLabs	resources.assets:1537	zombie_scream_intense_04	resources.assets:1532
+resources.assets	10567	10596	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieGrayBeard_OneHanded	848	848	720	Powerful_Zombie_Scream_ElevenLabs	resources.assets:1570	zombie_scream_intense_01	resources.assets:1564
+resources.assets	10668	10698	Assembly-CSharp/Game.Gameplay.Enemy	Enemy_ZombieGrayBeard_OneHanded	236	236	84	Zombie_7	resources.assets:1367	Zombie_7	resources.assets:1397
+resources.assets	10668	10698	Assembly-CSharp/Game.Gameplay.Enemy	Enemy_ZombieGrayBeard_OneHanded	236	236	96	Zombie_8	resources.assets:1651	Zombie_8	resources.assets:1627
+resources.assets	10668	10698	Assembly-CSharp/Game.Gameplay.Enemy	Enemy_ZombieGrayBeard_OneHanded	236	236	112	Zombie_22 - Growl	resources.assets:1658	Zombie_22 - Growl	resources.assets:1633
+resources.assets	10668	10698	Assembly-CSharp/Game.Gameplay.Enemy	Enemy_ZombieGrayBeard_OneHanded	236	236	124	Zombie_3 - Growl	resources.assets:1625	Zombie_3 - Growl	resources.assets:1610
+resources.assets	10668	10698	Assembly-CSharp/Game.Gameplay.Enemy	Enemy_ZombieGrayBeard_OneHanded	236	236	136	Short_zombie_dying_1_ElvenLabs	resources.assets:1286	zombie_death_short_01	resources.assets:1344
+resources.assets	10668	10698	Assembly-CSharp/Game.Gameplay.Enemy	Enemy_ZombieGrayBeard_OneHanded	236	236	148	Short_zombie_dying_2_ElvenLabs	resources.assets:1399	zombie_death_short_02	resources.assets:1426
+resources.assets	10668	10698	Assembly-CSharp/Game.Gameplay.Enemy	Enemy_ZombieGrayBeard_OneHanded	236	236	160	Short_zombie_dying_3_ElvenLabs	resources.assets:1338	zombie_death_short_03	resources.assets:1378
+resources.assets	10668	10698	Assembly-CSharp/Game.Gameplay.Enemy	Enemy_ZombieGrayBeard_OneHanded	236	236	172	Short_zombie_dying_4_ElvenLabs	resources.assets:1398	zombie_death_short_04	resources.assets:1425
+resources.assets	10668	10698	Assembly-CSharp/Game.Gameplay.Enemy	Enemy_ZombieGrayBeard_OneHanded	236	236	200	Body Drop 1	resources.assets:1317	Body Drop 1	resources.assets:1365
+resources.assets	10774	10805	Assembly-CSharp/Game.Gameplay.Enemy	Enemy_Mutant_OneArmed	176	176	84	monster_injury_00_eleven_labs	resources.assets:1470	mutant_pain_vocal_00	resources.assets:1480
+resources.assets	10774	10805	Assembly-CSharp/Game.Gameplay.Enemy	Enemy_Mutant_OneArmed	176	176	96	monster_injury_03_eleven_labs	resources.assets:1322	mutant_pain_vocal_03	resources.assets:1369
+resources.assets	10774	10805	Assembly-CSharp/Game.Gameplay.Enemy	Enemy_Mutant_OneArmed	176	176	112	monster_death_03_eleven_labs	resources.assets:1391	mutant_death_vocal_03	resources.assets:1417
+resources.assets	10774	10805	Assembly-CSharp/Game.Gameplay.Enemy	Enemy_Mutant_OneArmed	176	176	140	Body Drop 1	resources.assets:1317	Body Drop 1	resources.assets:1365
+resources.assets	10790	10821	Assembly-CSharp/Game.Gameplay.WeaponMelee	Weapon_Enemy_Monster_Claw_OneArmed	152	252	100	monster_claw_woosh_eleven_labs	resources.assets:1384	one_armed_mutant_claw_sweep	resources.assets:1409
+resources.assets	10790	10821	Assembly-CSharp/Game.Gameplay.WeaponMelee	Weapon_Enemy_Monster_Claw_OneArmed	152	252	136	monster_claw_hit_00_eleven_labs	resources.assets:1505		
+resources.assets	10790	10821	Assembly-CSharp/Game.Gameplay.WeaponMelee	Weapon_Enemy_Monster_Claw_OneArmed	152	252	176			mutant_claw_impact_00	resources.assets:1508
+resources.assets	10791	10822	Assembly-CSharp/Game.Gameplay.WeaponMelee	Weapon_Enemy_Monster_Claw_Mouthless	164	264	100	monster_claw_woosh_02_eleven_labs	resources.assets:1512	mutant_claw_sweep_02	resources.assets:1514
+resources.assets	10791	10822	Assembly-CSharp/Game.Gameplay.WeaponMelee	Weapon_Enemy_Monster_Claw_Mouthless	164	264	112	monster_claw_woosh_01_eleven_labs	resources.assets:1528	mutant_claw_sweep_01	resources.assets:1526
+resources.assets	10791	10822	Assembly-CSharp/Game.Gameplay.WeaponMelee	Weapon_Enemy_Monster_Claw_Mouthless	164	264	148	monster_claw_hit_00_eleven_labs	resources.assets:1505		
+resources.assets	10791	10822	Assembly-CSharp/Game.Gameplay.WeaponMelee	Weapon_Enemy_Monster_Claw_Mouthless	164	264	188			mutant_claw_impact_00	resources.assets:1508
+resources.assets	10796	10827	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_Mutant_OneArmed	688	688	448	monster_angry_04_eleven_labs	resources.assets:1525	mutant_rage_vocal_04	resources.assets:1524
+resources.assets	10796	10827	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_Mutant_OneArmed	688	688	560	monster_angry_05_eleven_labs	resources.assets:1283	mutant_rage_vocal_05	resources.assets:1341
+resources.assets	10925	10957	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_Mutant_Mouthless	692	692	448	monster_angry_04_eleven_labs	resources.assets:1525	mutant_rage_vocal_04	resources.assets:1524
+resources.assets	10925	10957	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_Mutant_Mouthless	692	692	460	monster_angry_07_eleven_labs	resources.assets:1359	mutant_rage_vocal_07	resources.assets:1392
+resources.assets	10925	10957	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_Mutant_Mouthless	692	692	564	monster_angry_06_eleven_labs	resources.assets:1483	mutant_rage_vocal_06	resources.assets:1490
+resources.assets	11026	11060	Assembly-CSharp/Game.Gameplay.Enemy	Enemy_ZombieFisherman_TwoHanded	236	236	84	Zombie_7	resources.assets:1367	Zombie_7	resources.assets:1397
+resources.assets	11026	11060	Assembly-CSharp/Game.Gameplay.Enemy	Enemy_ZombieFisherman_TwoHanded	236	236	96	Zombie_8	resources.assets:1651	Zombie_8	resources.assets:1627
+resources.assets	11026	11060	Assembly-CSharp/Game.Gameplay.Enemy	Enemy_ZombieFisherman_TwoHanded	236	236	112	Zombie_22 - Growl	resources.assets:1658	Zombie_22 - Growl	resources.assets:1633
+resources.assets	11026	11060	Assembly-CSharp/Game.Gameplay.Enemy	Enemy_ZombieFisherman_TwoHanded	236	236	124	Zombie_3 - Growl	resources.assets:1625	Zombie_3 - Growl	resources.assets:1610
+resources.assets	11026	11060	Assembly-CSharp/Game.Gameplay.Enemy	Enemy_ZombieFisherman_TwoHanded	236	236	136	Short_zombie_dying_1_ElvenLabs	resources.assets:1286	zombie_death_short_01	resources.assets:1344
+resources.assets	11026	11060	Assembly-CSharp/Game.Gameplay.Enemy	Enemy_ZombieFisherman_TwoHanded	236	236	148	Short_zombie_dying_2_ElvenLabs	resources.assets:1399	zombie_death_short_02	resources.assets:1426
+resources.assets	11026	11060	Assembly-CSharp/Game.Gameplay.Enemy	Enemy_ZombieFisherman_TwoHanded	236	236	160	Short_zombie_dying_3_ElvenLabs	resources.assets:1338	zombie_death_short_03	resources.assets:1378
+resources.assets	11026	11060	Assembly-CSharp/Game.Gameplay.Enemy	Enemy_ZombieFisherman_TwoHanded	236	236	172	Short_zombie_dying_4_ElvenLabs	resources.assets:1398	zombie_death_short_04	resources.assets:1425
+resources.assets	11026	11060	Assembly-CSharp/Game.Gameplay.Enemy	Enemy_ZombieFisherman_TwoHanded	236	236	200	Body Drop 1	resources.assets:1317	Body Drop 1	resources.assets:1365
+resources.assets	11079	11114	Assembly-CSharp/Game.Gameplay.Enemy	Enemy_ZombieSkeleton_Torch	248	248	84	Zombie_7	resources.assets:1367	Zombie_7	resources.assets:1397
+resources.assets	11079	11114	Assembly-CSharp/Game.Gameplay.Enemy	Enemy_ZombieSkeleton_Torch	248	248	96	Zombie_8	resources.assets:1651	Zombie_8	resources.assets:1627
+resources.assets	11079	11114	Assembly-CSharp/Game.Gameplay.Enemy	Enemy_ZombieSkeleton_Torch	248	248	112	Zombie_22 - Growl	resources.assets:1658	Zombie_22 - Growl	resources.assets:1633
+resources.assets	11079	11114	Assembly-CSharp/Game.Gameplay.Enemy	Enemy_ZombieSkeleton_Torch	248	248	124	Zombie_3 - Growl	resources.assets:1625	Zombie_3 - Growl	resources.assets:1610
+resources.assets	11079	11114	Assembly-CSharp/Game.Gameplay.Enemy	Enemy_ZombieSkeleton_Torch	248	248	136	Short_zombie_dying_1_ElvenLabs	resources.assets:1286	zombie_death_short_01	resources.assets:1344
+resources.assets	11079	11114	Assembly-CSharp/Game.Gameplay.Enemy	Enemy_ZombieSkeleton_Torch	248	248	148	Short_zombie_dying_2_ElvenLabs	resources.assets:1399	zombie_death_short_02	resources.assets:1426
+resources.assets	11079	11114	Assembly-CSharp/Game.Gameplay.Enemy	Enemy_ZombieSkeleton_Torch	248	248	160	Short_zombie_dying_3_ElvenLabs	resources.assets:1338	zombie_death_short_03	resources.assets:1378
+resources.assets	11079	11114	Assembly-CSharp/Game.Gameplay.Enemy	Enemy_ZombieSkeleton_Torch	248	248	172	Short_zombie_dying_4_ElvenLabs	resources.assets:1398	zombie_death_short_04	resources.assets:1425
+resources.assets	11079	11114	Assembly-CSharp/Game.Gameplay.Enemy	Enemy_ZombieSkeleton_Torch	248	248	200	Body Drop 3	resources.assets:1462	Body Drop 3	resources.assets:1473
+resources.assets	11079	11114	Assembly-CSharp/Game.Gameplay.Enemy	Enemy_ZombieSkeleton_Torch	248	248	212	Body Drop 4	resources.assets:1463	Body Drop 4	resources.assets:1474
+resources.assets	11127	11163	Assembly-CSharp/Game.Gameplay.StompGadget	GadgetStomp	208	220	88	Back_v1_Elevenlabs	resources.assets:1542		
+resources.assets	11127	11163	Assembly-CSharp/Game.Gameplay.StompGadget	GadgetStomp	208	220	100	stomp4	resources.assets:1643	bruno_stomp_battle_cry	resources.assets:1536
+resources.assets	11127	11163	Assembly-CSharp/Game.Gameplay.StompGadget	GadgetStomp	208	220	112			stomp4	resources.assets:1621
+resources.assets	11220	11256	Assembly-CSharp/Game.Gameplay.ComponentFootSteps	Enemy_Mutant_Mouthless	188	188	156	monster_footstep_00_eleven_labs	resources.assets:1596	heavy_creature_step_00	resources.assets:1584
+resources.assets	11220	11256	Assembly-CSharp/Game.Gameplay.ComponentFootSteps	Enemy_Mutant_Mouthless	188	188	172	monster_footstep_00_eleven_labs	resources.assets:1596	heavy_creature_step_00	resources.assets:1584
+resources.assets	11236	11273	Assembly-CSharp/Game.Gameplay.Enemy	Enemy_Mutant_Mouthless	188	188	84	monster_injury_01_eleven_labs	resources.assets:1284	mutant_pain_vocal_01	resources.assets:1342
+resources.assets	11236	11273	Assembly-CSharp/Game.Gameplay.Enemy	Enemy_Mutant_Mouthless	188	188	96	monster_injury_03_eleven_labs	resources.assets:1322	mutant_pain_vocal_03	resources.assets:1369
+resources.assets	11236	11273	Assembly-CSharp/Game.Gameplay.Enemy	Enemy_Mutant_Mouthless	188	188	112	monster_death_02_eleven_labs	resources.assets:1544	mutant_death_vocal_02	resources.assets:1538
+resources.assets	11236	11273	Assembly-CSharp/Game.Gameplay.Enemy	Enemy_Mutant_Mouthless	188	188	124	monster_death_03_eleven_labs	resources.assets:1391	mutant_death_vocal_03	resources.assets:1417
+resources.assets	11236	11273	Assembly-CSharp/Game.Gameplay.Enemy	Enemy_Mutant_Mouthless	188	188	152	Body Drop 1	resources.assets:1317	Body Drop 1	resources.assets:1365
+resources.assets	11385	11424	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieFisherman_TwoHanded	848	848	448	Zombie_22 - Growl	resources.assets:1658	Zombie_22 - Growl	resources.assets:1633
+resources.assets	11385	11424	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieFisherman_TwoHanded	848	848	460	Zombie_1 - Growl	resources.assets:1484	Zombie_1 - Growl	resources.assets:1491
+resources.assets	11385	11424	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieFisherman_TwoHanded	848	848	472	Zombie_2 - Growl	resources.assets:1427	Zombie_2 - Growl	resources.assets:1446
+resources.assets	11385	11424	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieFisherman_TwoHanded	848	848	484	Zombie_3 - Growl	resources.assets:1625	Zombie_3 - Growl	resources.assets:1610
+resources.assets	11385	11424	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieFisherman_TwoHanded	848	848	496	Zombie_4 - Growl	resources.assets:1474	Zombie_4 - Growl	resources.assets:1484
+resources.assets	11385	11424	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieFisherman_TwoHanded	848	848	568	Zombie_10 - Aggressive	resources.assets:1461	Zombie_10 - Aggressive	resources.assets:1472
+resources.assets	11385	11424	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieFisherman_TwoHanded	848	848	580	Zombie_11 - Aggressive	resources.assets:1444	Zombie_11 - Aggressive	resources.assets:1457
+resources.assets	11385	11424	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieFisherman_TwoHanded	848	848	592	Zombie_12 - Aggressive	resources.assets:1351	Zombie_12 - Aggressive	resources.assets:1387
+resources.assets	11385	11424	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieFisherman_TwoHanded	848	848	604	Zombie_13 - Aggressive	resources.assets:1598	Zombie_13 - Aggressive	resources.assets:1586
+resources.assets	11385	11424	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieFisherman_TwoHanded	848	848	616	Zombie_14 - Aggressive	resources.assets:1575	Zombie_14 - Aggressive	resources.assets:1567
+resources.assets	11385	11424	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieFisherman_TwoHanded	848	848	628	Zombie_15 - Aggressive	resources.assets:1585	Zombie_15 - Aggressive	resources.assets:1575
+resources.assets	11385	11424	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieFisherman_TwoHanded	848	848	672	Zombie_22 - Growl	resources.assets:1658	Zombie_22 - Growl	resources.assets:1633
+resources.assets	11385	11424	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieFisherman_TwoHanded	848	848	684	Powerful_Zombie_Scream_2_ElevenLabs	resources.assets:1648	zombie_scream_intense_02	resources.assets:1625
+resources.assets	11385	11424	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieFisherman_TwoHanded	848	848	696	Powerful_Zombie_Scream_3_ElevenLabs	resources.assets:1654	zombie_scream_intense_03	resources.assets:1631
+resources.assets	11385	11424	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieFisherman_TwoHanded	848	848	708	Powerful_Zombie_Scream_4_ElevenLabs	resources.assets:1537	zombie_scream_intense_04	resources.assets:1532
+resources.assets	11385	11424	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieFisherman_TwoHanded	848	848	720	Powerful_Zombie_Scream_ElevenLabs	resources.assets:1570	zombie_scream_intense_01	resources.assets:1564
+resources.assets	11433	11472	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieSkeleton_Torch	848	848	448	Zombie_22 - Growl	resources.assets:1658	Zombie_22 - Growl	resources.assets:1633
+resources.assets	11433	11472	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieSkeleton_Torch	848	848	460	Zombie_1 - Growl	resources.assets:1484	Zombie_1 - Growl	resources.assets:1491
+resources.assets	11433	11472	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieSkeleton_Torch	848	848	472	Zombie_2 - Growl	resources.assets:1427	Zombie_2 - Growl	resources.assets:1446
+resources.assets	11433	11472	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieSkeleton_Torch	848	848	484	Zombie_3 - Growl	resources.assets:1625	Zombie_3 - Growl	resources.assets:1610
+resources.assets	11433	11472	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieSkeleton_Torch	848	848	496	Zombie_4 - Growl	resources.assets:1474	Zombie_4 - Growl	resources.assets:1484
+resources.assets	11433	11472	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieSkeleton_Torch	848	848	568	Zombie_10 - Aggressive	resources.assets:1461	Zombie_10 - Aggressive	resources.assets:1472
+resources.assets	11433	11472	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieSkeleton_Torch	848	848	580	Zombie_11 - Aggressive	resources.assets:1444	Zombie_11 - Aggressive	resources.assets:1457
+resources.assets	11433	11472	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieSkeleton_Torch	848	848	592	Zombie_12 - Aggressive	resources.assets:1351	Zombie_12 - Aggressive	resources.assets:1387
+resources.assets	11433	11472	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieSkeleton_Torch	848	848	604	Zombie_13 - Aggressive	resources.assets:1598	Zombie_13 - Aggressive	resources.assets:1586
+resources.assets	11433	11472	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieSkeleton_Torch	848	848	616	Zombie_14 - Aggressive	resources.assets:1575	Zombie_14 - Aggressive	resources.assets:1567
+resources.assets	11433	11472	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieSkeleton_Torch	848	848	628	Zombie_15 - Aggressive	resources.assets:1585	Zombie_15 - Aggressive	resources.assets:1575
+resources.assets	11433	11472	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieSkeleton_Torch	848	848	672	Zombie_22 - Growl	resources.assets:1658	Zombie_22 - Growl	resources.assets:1633
+resources.assets	11433	11472	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieSkeleton_Torch	848	848	684	Powerful_Zombie_Scream_2_ElevenLabs	resources.assets:1648	zombie_scream_intense_02	resources.assets:1625
+resources.assets	11433	11472	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieSkeleton_Torch	848	848	696	Powerful_Zombie_Scream_3_ElevenLabs	resources.assets:1654	zombie_scream_intense_03	resources.assets:1631
+resources.assets	11433	11472	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieSkeleton_Torch	848	848	708	Powerful_Zombie_Scream_4_ElevenLabs	resources.assets:1537	zombie_scream_intense_04	resources.assets:1532
+resources.assets	11433	11472	Assembly-CSharp/Game.Gameplay.AIConfig	Enemy_ZombieSkeleton_Torch	848	848	720	Powerful_Zombie_Scream_ElevenLabs	resources.assets:1570	zombie_scream_intense_01	resources.assets:1564
+resources.assets	11437	11476	Assembly-CSharp/Game.Gameplay.ComponentFootSteps	Enemy_Mutant_OneArmed	188	188	156	monster_footstep_00_eleven_labs	resources.assets:1596	heavy_creature_step_00	resources.assets:1584
+resources.assets	11437	11476	Assembly-CSharp/Game.Gameplay.ComponentFootSteps	Enemy_Mutant_OneArmed	188	188	172	monster_footstep_00_eleven_labs	resources.assets:1596	heavy_creature_step_00	resources.assets:1584
+sharedassets3.assets	214	238	Assembly-CSharp/Game.GUI.HUDActivableItemControl	HUDActivableItemControl	80	80	32	deep_ui_notification_ElevenLabs	sharedassets3.assets:31	ui_item_ready_cue	sharedassets3.assets:43

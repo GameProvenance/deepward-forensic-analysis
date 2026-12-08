@@ -1,0 +1,23 @@
+file	encoding	term	october_count	december_count	october_offsets	december_offsets	assessment
+DEEPWARD_Demo_Data/Plugins/x86_64/nvngx_dlss.dll	utf-8	c2pa	5	5	0x1ccb76,0x2a4b9e,0x325b26,0x3b56de,0x949945	0x1ccb76,0x2a4b9e,0x325b26,0x3b56de,0x949945	substring only; no corresponding valid provenance or model container established
+DEEPWARD_Demo_Data/Plugins/x86_64/nvngx_dlss.dll	utf-8	gguf	3	3	0x1dadb2,0x687e35,0x73b0ad	0x1dadb2,0x687e35,0x73b0ad	substring only; no corresponding valid provenance or model container established
+DEEPWARD_Demo_Data/il2cpp_data/Metadata/global-metadata.dat	utf-8	.cursor	4	4	0x153a7d,0x162d33,0x162e81,0x162f12	0x156122,0x1653ce,0x16551c,0x1655ad	Unity cursor symbols and API references
+DEEPWARD_Demo_Data/il2cpp_data/Metadata/global-metadata.dat	utf-8	compilergeneratedattribute	2	2	0x12431e,0x25c556	0x1269a2,0x25ebe9	compiler/library code-generation attributes
+DEEPWARD_Demo_Data/il2cpp_data/Metadata/global-metadata.dat	utf-8	generatedcodeattribute	1	1	0x1ff361	0x201a29	compiler/library code-generation attributes
+DEEPWARD_Demo_Data/il2cpp_data/Metadata/global-metadata.dat	utf-8	unity.ai.assistant	2	2	0xcd0fbc,0xd6ca26	0xcdab24,0xd76626	Unity InternalsVisibleToAttribute entries; see attribute ownership table
+DEEPWARD_Demo_Data/il2cpp_data/Resources/mscorlib.dll-resources.dat	utf-8	gguf	1	1	0x3351f	0x3351f	substring only; no corresponding valid provenance or model container established
+DEEPWARD_Demo_Data/level4.resS	utf-8	c2pa	2	2	0xb3a4e8,0xb3a6f0	0xa76548,0xa76750	substring only; no corresponding valid provenance or model container established
+DEEPWARD_Demo_Data/resources.assets	utf-8	eleven_labs	14	0	0x6cd0d25,0x6cd0d96,0x6cd1d46,0x6cd2cb5,0x6cd36d7,0x6cd3a05,0x6cd5a66,0x6cd5fd5,0x6cd68d8,0x6cd6bca,0x6cd7125,0x6cd726a,0x6cd7935,0x6cd8f88		October AudioClip provenance label removed
+DEEPWARD_Demo_Data/resources.assets	utf-8	elevenlabs	9	0	0x6cd37c6,0x6cd4aee,0x6cd6730,0x6cd763d,0x6cd784c,0x6cd846b,0x6cd8e4a,0x6cda4ed,0x6cda75d		October AudioClip provenance label removed
+DEEPWARD_Demo_Data/resources.assets	utf-8	elvenlabs	4	0	0x6cd0e79,0x6cd23d9,0x6cd3d09,0x6cd3d79		October AudioClip provenance label removed
+DEEPWARD_Demo_Data/resources.assets.resS	utf-8	c2pa	2	1	0xed916b,0x3b33a0b0	0xed916b	substring only; no corresponding valid provenance or model container established
+DEEPWARD_Demo_Data/resources.resource	utf-8	gguf	1	1	0x59ab069	0x5a2d4e9	substring only; no corresponding valid provenance or model container established
+DEEPWARD_Demo_Data/sharedassets1.assets.resS	utf-8	gguf	3	3	0x13a9a2ac,0x1ec0fc1a,0x21b3211b	0x13f254fc,0x1f1276ea,0x220d37fb	substring only; no corresponding valid provenance or model container established
+DEEPWARD_Demo_Data/sharedassets3.assets	utf-8	elevenlabs	1	0	0x4079c9		October AudioClip provenance label removed
+DEEPWARD_Demo_Data/sharedassets4.assets.resS	utf-8	gguf	4	4	0x16480e9,0x162916ba,0x2fe810a2,0x3242ae2a	0x16480e9,0x162916ba,0x2fe810a2,0x3242ae2a	substring only; no corresponding valid provenance or model container established
+DEEPWARD_Demo_Data/sharedassets5.assets.resS	utf-8	gguf	1	1	0x6e4524b	0x6e4524b	substring only; no corresponding valid provenance or model container established
+DEEPWARD_Demo_Data/sharedassets6.assets.resS	utf-8	gguf	1	1	0x2215528c	0x2215528c	substring only; no corresponding valid provenance or model container established
+DEEPWARD_Demo_Data/sharedassets7.assets.resS	utf-8	gguf	1	1	0x34171d5	0x34171d5	substring only; no corresponding valid provenance or model container established
+GameAssembly.dll	utf-8	.cursor	7	7	0x318c5e3,0x318c60b,0x318c63b,0x318c663,0x318c685,0x318c6ab,0x318c6f5	0x32889b3,0x32889db,0x3288a0b,0x3288a33,0x3288a55,0x3288a7b,0x3288ac5	Unity cursor symbols and API references
+UnityPlayer.dll	utf-8	.cursor	5	5	0x1d03f1b,0x1d03f43,0x1d03f63,0x1d03f83,0x1d04043	0x1d03f1b,0x1d03f43,0x1d03f63,0x1d03f83,0x1d04043	Unity cursor symbols and API references
+UnityPlayer.dll	utf-8	generated with	1	1	0x1ddfc08	0x1ddfc08	Unity sprite-tiling diagnostic

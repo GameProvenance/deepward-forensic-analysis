@@ -1,0 +1,798 @@
+record_side	strongest_join	october_key	december_key	october_name	december_name	same_name	same_bank	same_encoded_frames	same_pcm	waveform_r	longer_clip_coverage	direction	lag_ms
+october	waveform candidate only	resources.assets:1278	resources.assets:1468	[300025] Vireth	footstep_concrete_run_06	False	False	False	False	-0.758407	0.140654	reverse	-65.5
+october	waveform candidate only	resources.assets:1279	resources.assets:1389	[320004] Bruno	STEPS Wood, Creaky, Walk 01	False	False	False	False	-0.567976	0.201633	reverse	787.5
+october	waveform candidate only	resources.assets:1280	resources.assets:1537	[300005] Joseph	footstep_wood_run_02	False	False	False	False	-0.632083	0.107846	forward	1214.5
+october	waveform candidate only	resources.assets:1281	resources.assets:1390	[300022] Joseph	Heavy sword woosh 10	False	False	False	False	0.368925	0.358322	forward	676.5
+october	identical FSB bank	resources.assets:1282	resources.assets:1340	footstep_wood_walk_01	footstep_wood_walk_01	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1283	resources.assets:1588	monster_angry_05_eleven_labs	footstep_metal_low_walk_05	False	False	False	False	-0.480376	0.136500	forward	1727
+october	waveform candidate only	resources.assets:1284	resources.assets:1503	monster_injury_01_eleven_labs	heavy_wood_step_03_alt	False	False	False	False	-0.342684	0.818000	forward	75.5
+october	identical FSB bank	resources.assets:1285	resources.assets:1343	footstep_metal_low_walk_03	footstep_metal_low_walk_03	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1286	resources.assets:1344	Short_zombie_dying_1_ElvenLabs	zombie_death_short_01	False	False	False	False	0.922361	1.000000	forward	0
+october	identical FSB bank	resources.assets:1287	resources.assets:1345	footstep_grass_walk_01	footstep_grass_walk_01	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1288	resources.assets:1346	Ghoul_Short & Raw 1	Ghoul_Short & Raw 1	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1289	resources.assets:1389	[320204] Bruno	STEPS Wood, Creaky, Walk 01	False	False	False	False	0.746944	0.070992	reverse	3966.5
+october	identical FSB bank	resources.assets:1290	resources.assets:1347	punch_heavy_huge_distorted_04	punch_heavy_huge_distorted_04	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1291	resources.assets:1348	RELOAD_Rechamber_Leaver_Action_stereo	RELOAD_Rechamber_Leaver_Action_stereo	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1292	resources.assets:1595	[320002] Bruno	Drinking 9	False	False	False	False	-0.256543	0.454478	forward	2214
+october	identical FSB bank	resources.assets:1293	resources.assets:1349	gun_shotgun_pickup_01	gun_shotgun_pickup_01	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1294	resources.assets:1350	footstep_concrete_run_18	footstep_concrete_run_18	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1295	resources.assets:1351	bullet_impact_body_thump_07	bullet_impact_body_thump_07	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1296	resources.assets:1352	footstep_gravel_run_02	footstep_gravel_run_02	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1297	resources.assets:1353	Torch Swing 6	Torch Swing 6	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1298	resources.assets:1358	[300003] Joseph	punch_heavy_huge_distorted_01	False	False	False	False	0.405950	0.276286	forward	423
+october	identical FSB bank	resources.assets:1299	resources.assets:1354	STEPS Wood, Creaky, Walk 05	STEPS Wood, Creaky, Walk 05	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1300	resources.assets:1355	MetalHammer05 - Mono	MetalHammer05 - Mono	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1301	resources.assets:1550	[310016] Bruno	footstep_concrete_run_03	False	False	False	False	0.634117	0.136682	reverse	1629
+october	identical FSB bank	resources.assets:1302	resources.assets:1356	Cock Revolver_01	Cock Revolver_01	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1303	resources.assets:1357	gun_pistol_cock_07	gun_pistol_cock_07	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1304	resources.assets:1358	punch_heavy_huge_distorted_01	punch_heavy_huge_distorted_01	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1305	resources.assets:1390	[320211] Vireth	Heavy sword woosh 10	False	False	False	False	0.418207	0.727088	forward	335
+october	waveform candidate only	resources.assets:1306	resources.assets:1555	[310015] Isabeau	footstep_concrete_walk_04	False	False	False	False	-0.673340	0.211813	reverse	21.5
+october	waveform candidate only	resources.assets:1307	resources.assets:1390	[320212] Bruno	Heavy sword woosh 10	False	False	False	False	0.410231	0.376471	reverse	412.5
+october	identical FSB bank	resources.assets:1308	resources.assets:1360	Shotgun Draw	Shotgun Draw	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1309	resources.assets:1361	footstep_concrete_run_04	footstep_concrete_run_04	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1310	resources.assets:1362	Pistol Holster	Pistol Holster	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1311	resources.assets:1363	Ghoul Long Scream 2	Ghoul Long Scream 2	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1312	resources.assets:1389	[320001] Joseph	STEPS Wood, Creaky, Walk 01	False	False	False	False	0.430229	0.349590	reverse	-11.5
+october	waveform candidate only	resources.assets:1313	resources.assets:1486	[310005] Baron	etfx_explosion_rocket	False	False	False	False	0.312441	0.629674	forward	619
+october	identical FSB bank	resources.assets:1314	resources.assets:1364	CASING_7-62_mm_Hard_Surface_RR2_mono	CASING_7-62_mm_Hard_Surface_RR2_mono	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1315	resources.assets:1455	[310014] Joseph	footstep_concrete_run_01	False	False	False	False	-0.594587	0.136966	reverse	891.5
+october	waveform candidate only	resources.assets:1316	resources.assets:1389	[310003] Joseph	STEPS Wood, Creaky, Walk 01	False	False	False	False	-0.465648	0.368814	forward	441
+october	identical FSB bank	resources.assets:1317	resources.assets:1365	Body Drop 1	Body Drop 1	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1318	resources.assets:1366	item_pickup_swipe_01	item_pickup_swipe_01	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1319	resources.assets:1367	footstep_concrete_walk_02	footstep_concrete_walk_02	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1320	resources.assets:1368	IMPACT_Bullet_Metal_01_mono	IMPACT_Bullet_Metal_01_mono	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1321	resources.assets:1468	[320002] Bruno	footstep_concrete_run_06	False	False	False	False	0.643757	0.096094	reverse	-81.5
+october	waveform candidate only	resources.assets:1322	resources.assets:1581	monster_injury_03_eleven_labs	gun_revolver_pistol_cylinder_open_01	False	False	False	False	-0.415678	0.468000	forward	532
+october	waveform candidate only	resources.assets:1323	resources.assets:1550	[320209] Vireth	footstep_concrete_run_03	False	False	False	False	0.666690	0.082006	reverse	1764
+october	identical FSB bank	resources.assets:1324	resources.assets:1370	voice_female_b_effort_jump_action_04	voice_female_b_effort_jump_action_04	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1325	resources.assets:1553	[310002] Bruno	footstep_wood_walk_04	False	False	False	False	0.722264	0.134850	reverse	19
+october	waveform candidate only	resources.assets:1326	resources.assets:1390	[320016] Baron	Heavy sword woosh 10	False	False	False	False	-0.391298	0.602425	forward	73
+october	waveform candidate only	resources.assets:1327	resources.assets:1468	Sword Woosh 20	footstep_concrete_run_06	False	False	False	False	-0.659483	0.461861	forward	95
+october	waveform candidate only	resources.assets:1328	resources.assets:1459	Sword Woosh 18	Glass 7	False	False	False	False	-0.433420	0.797045	forward	-24
+october	identical FSB bank	resources.assets:1329	resources.assets:1372	gun_machinegun_auto_heavy_shot_02	gun_machinegun_auto_heavy_shot_02	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1330	resources.assets:1550	Sword Woosh 15	footstep_concrete_run_03	False	False	False	False	0.542459	0.375141	forward	157
+october	identical FSB bank	resources.assets:1331	resources.assets:1373	Alien Hit_01	Alien Hit_01	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1332	resources.assets:1374	IMPACT_Bullet_Metal_08_mono	IMPACT_Bullet_Metal_08_mono	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1333	resources.assets:1468	[300002] Baron	footstep_concrete_run_06	False	False	False	False	0.668003	0.095142	reverse	1555.5
+october	identical FSB bank	resources.assets:1334	resources.assets:1375	ShotGun_Saiga12_Reload	ShotGun_Saiga12_Reload	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1335	resources.assets:1376	footstep_wood_run_03	footstep_wood_run_03	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1336	resources.assets:1377	Blacksmith hitting hammer 3	Blacksmith hitting hammer 3	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1337	resources.assets:1389	[320001] Joseph	STEPS Wood, Creaky, Walk 01	False	False	False	False	0.430229	0.349590	reverse	-11.5
+october	waveform candidate only	resources.assets:1338	resources.assets:1378	Short_zombie_dying_3_ElvenLabs	zombie_death_short_03	False	False	False	False	0.983385	0.840909	forward	0
+october	waveform candidate only	resources.assets:1339	resources.assets:1376	[310007] Isabeau	footstep_wood_run_03	False	False	False	False	0.734766	0.116879	forward	874
+october	identical FSB bank	resources.assets:1340	resources.assets:1379	gun_machinegun_auto_heavy_shot_01	gun_machinegun_auto_heavy_shot_01	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1341	resources.assets:1380	CASING_7-62_mm_Hard_Surface_RR1_mono	CASING_7-62_mm_Hard_Surface_RR1_mono	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1342	resources.assets:1381	footstep_grass_run_04	footstep_grass_run_04	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1343	resources.assets:1533	[300006] Baron	footstep_concrete_walk_21	False	False	False	False	0.650773	0.153411	forward	1570
+october	identical FSB bank	resources.assets:1344	resources.assets:1382	magic_flame_of_light_03	magic_flame_of_light_03	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1345	resources.assets:1383	whoosh_swish_high_big_01	whoosh_swish_high_big_01	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1346	resources.assets:1531	[310018] Tony	footstep_wood_run_04	False	False	False	False	-0.695440	0.066488	reverse	404.5
+october	identical FSB bank	resources.assets:1347	resources.assets:1384	gun_machinegun_auto_heavy_shot_05	gun_machinegun_auto_heavy_shot_05	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1348	resources.assets:1570	[310012] Joseph	Sword Stab (Flesh) 1	False	False	False	False	0.350608	0.405809	forward	1094.5
+october	identical FSB bank	resources.assets:1349	resources.assets:1385	footstep_concrete_walk_18	footstep_concrete_walk_18	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1350	resources.assets:1386	footstep_dirt_walk_run_08	footstep_dirt_walk_run_08	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1351	resources.assets:1387	Zombie_12 - Aggressive	Zombie_12 - Aggressive	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1352	resources.assets:1367	Sword Woosh 7	footstep_concrete_walk_02	False	False	False	False	-0.638953	0.339286	forward	136.5
+october	waveform candidate only	resources.assets:1353	sharedassets4.assets:947	[320018] Bruno	Heartbeat SINGLE 1	False	False	False	False	-0.385019	0.425351	forward	147.5
+october	identical FSB bank	resources.assets:1354	resources.assets:1388	STEPS Wood, Creaky, Walk 04	STEPS Wood, Creaky, Walk 04	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1355	resources.assets:1389	STEPS Wood, Creaky, Walk 01	STEPS Wood, Creaky, Walk 01	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1356	resources.assets:1433	Sword Woosh 1	Glass 1	False	False	False	False	0.375421	0.837561	forward	-21
+october	identical FSB bank	resources.assets:1357	resources.assets:1390	Heavy sword woosh 10	Heavy sword woosh 10	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1358	resources.assets:1391	Pistol Draw	Pistol Draw	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1359	resources.assets:1503	monster_angry_07_eleven_labs	heavy_wood_step_03_alt	False	False	False	False	-0.445066	0.300000	forward	1400
+october	identical FSB bank	resources.assets:1360	resources.assets:1393	footstep_dirt_walk_run_05	footstep_dirt_walk_run_05	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1361	resources.assets:1389	[320001] Joseph	STEPS Wood, Creaky, Walk 01	False	False	False	False	0.430229	0.349590	reverse	-11.5
+october	waveform candidate only	resources.assets:1362	resources.assets:1389	[310004] Bruno	STEPS Wood, Creaky, Walk 01	False	False	False	False	0.710119	0.108785	reverse	1279
+october	identical FSB bank	resources.assets:1363	resources.assets:1394	gun_revolver_pistol_shot_04	gun_revolver_pistol_shot_04	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1364	resources.assets:1377	[300032] Bruno	Blacksmith hitting hammer 3	False	False	False	False	-0.367272	0.254454	forward	967.5
+october	identical FSB bank	resources.assets:1365	resources.assets:1395	BigBluntingImpact - Mono	BigBluntingImpact - Mono	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1366	resources.assets:1396	Ghoul Guttural Growl	Ghoul Guttural Growl	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1367	resources.assets:1397	Zombie_7	Zombie_7	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1368	resources.assets:1398	unsheathe_sword_with_ringout	unsheathe_sword_with_ringout	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1369	resources.assets:1399	M107A1_OneShot_1	M107A1_OneShot_1	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1370	resources.assets:1570	[300027] Joseph	Sword Stab (Flesh) 1	False	False	False	False	0.395283	0.267929	forward	1643.5
+october	waveform candidate only	resources.assets:1371	sharedassets4.assets:982	[310008] Bruno	Hit_Wood 04	False	False	False	False	-0.461329	0.423505	reverse	809
+october	identical FSB bank	resources.assets:1372	resources.assets:1400	Alien Death_02	Alien Death_02	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1373	resources.assets:1401	Fire bolt 2	Fire bolt 2	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1374	resources.assets:1554	[320003] Tony	footstep_wood_walk_02	False	False	False	False	-0.548793	0.212481	reverse	602
+october	waveform candidate only	resources.assets:1375	resources.assets:1525	[300026] Joseph	voice_male_b_hurt_pain_set_3_03	False	False	False	False	-0.494834	0.166711	forward	881
+october	identical FSB bank	resources.assets:1376	resources.assets:1402	MARTIAL_ARTS_Kick_Punch_RR6_mono	MARTIAL_ARTS_Kick_Punch_RR6_mono	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1377	resources.assets:1403	Revolver Holster	Revolver Holster	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1378	resources.assets:1404	footstep_metal_low_walk_02	footstep_metal_low_walk_02	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1379	resources.assets:1405	SWORD_Hit_Armor_Hard_RR6_mono	SWORD_Hit_Armor_Hard_RR6_mono	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1380	resources.assets:1406	bullet_impact_metal_light_03	bullet_impact_metal_light_03	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1381	resources.assets:1407	voice_female_a_breath_run_loop	voice_female_a_breath_run_loop	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1382	resources.assets:1468	[310010] Bruno	footstep_concrete_run_06	False	False	False	False	-0.815058	0.061931	reverse	3703.5
+october	identical FSB bank	resources.assets:1383	resources.assets:1408	footstep_metal_low_walk_01	footstep_metal_low_walk_01	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1384	resources.assets:1608	monster_claw_woosh_eleven_labs	Explosion W Sweep_01	False	False	False	False	-0.388188	0.762750	forward	474.5
+october	identical FSB bank	resources.assets:1385	resources.assets:1410	IMPACT_Bullet_Metal_06_mono	IMPACT_Bullet_Metal_06_mono	True	True	True	True	1.000000	1.000000	forward	0
+october	identical encoded frames	resources.assets:1386	resources.assets:1411	CinmaticWoosh_reversed_customized_Elevenlabs	cinematic_reverse_sweep	False	False	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1387	resources.assets:1412	gun_machinegun_auto_heavy_shot_04	gun_machinegun_auto_heavy_shot_04	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1388	resources.assets:1413	Ghoul_Short & Raw 6	Ghoul_Short & Raw 6	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1389	resources.assets:1415	gun_pistol_dry_fire_06	gun_pistol_dry_fire_06	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1390	resources.assets:1416	voice_male_b_hurt_pain_set_5_15	voice_male_b_hurt_pain_set_5_15	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1391	resources.assets:1364	monster_death_03_eleven_labs	CASING_7-62_mm_Hard_Surface_RR2_mono	False	False	False	False	0.387298	0.324000	forward	1352
+october	identical FSB bank	resources.assets:1392	resources.assets:1418	gun_revolver_pistol_cylinder_close_03	gun_revolver_pistol_cylinder_close_03	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1393	resources.assets:1419	footstep_sand_slide_04	footstep_sand_slide_04	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1394	resources.assets:1421	Hit_Wood 02	Hit_Wood 02	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1395	resources.assets:1422	PostEffect2	PostEffect2	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1396	resources.assets:1423	Ghoul Long Scream 1	Ghoul Long Scream 1	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1397	resources.assets:1424	footstep_grass_walk_03	footstep_grass_walk_03	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1398	resources.assets:1425	Short_zombie_dying_4_ElvenLabs	zombie_death_short_04	False	False	False	False	0.939767	1.000000	forward	0
+october	waveform candidate only	resources.assets:1399	resources.assets:1426	Short_zombie_dying_2_ElvenLabs	zombie_death_short_02	False	False	False	False	0.944972	0.814773	forward	0
+october	identical FSB bank	resources.assets:1400	resources.assets:1427	Torch Swing 1	Torch Swing 1	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1401	resources.assets:1374	[320014] Joseph	IMPACT_Bullet_Metal_08_mono	False	False	False	False	0.346345	0.499249	forward	667
+october	waveform candidate only	resources.assets:1402	resources.assets:1390	[300007] Joseph	Heavy sword woosh 10	False	False	False	False	0.459433	0.282357	reverse	-565.5
+october	identical FSB bank	resources.assets:1403	resources.assets:1429	Rock 7	Rock 7	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1404	resources.assets:1550	[300004] Baron	footstep_concrete_run_03	False	False	False	False	-0.599506	0.099886	forward	2757.5
+october	identical FSB bank	resources.assets:1405	resources.assets:1430	footstep_dirt_walk_run_07	footstep_dirt_walk_run_07	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1406	resources.assets:1431	SWORD_Hit_Armor_Hard_RR7_mono	SWORD_Hit_Armor_Hard_RR7_mono	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1407	resources.assets:1432	footstep_wood_land_v2_01	footstep_wood_land_v2_01	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1408	resources.assets:1433	Glass 1	Glass 1	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1409	resources.assets:1389	[320019] Baron	STEPS Wood, Creaky, Walk 01	False	False	False	False	0.566448	0.296547	forward	791
+october	waveform candidate only	resources.assets:1410	resources.assets:1605	[300023] Vireth	katana_heavy_slash_sweep_01	False	False	False	False	-0.327780	0.341504	forward	2391
+october	identical FSB bank	resources.assets:1411	resources.assets:1434	gun_machinegun_auto_heavy_reload_02	gun_machinegun_auto_heavy_reload_02	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1412	resources.assets:1436	gun_machinegun_auto_heavy_shot_03	gun_machinegun_auto_heavy_shot_03	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1413	resources.assets:1390	[320011] Vireth	Heavy sword woosh 10	False	False	False	False	-0.449332	0.138936	forward	895
+october	waveform candidate only	resources.assets:1414	resources.assets:1365	[310019] Baron	Body Drop 1	False	False	False	False	0.267374	0.331281	forward	1519.5
+october	identical FSB bank	resources.assets:1415	resources.assets:1438	Fire bolt 3	Fire bolt 3	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1416	resources.assets:1390	[310001] Joseph	Heavy sword woosh 10	False	False	False	False	-0.516661	0.421153	forward	1209.5
+october	identical FSB bank	resources.assets:1417	resources.assets:1439	gun_rifle_grab_pickup_01	gun_rifle_grab_pickup_01	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1418	resources.assets:1440	UTS15_manipulated	UTS15_manipulated	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1419	resources.assets:1340	[320210] Joseph	footstep_wood_walk_01	False	False	False	False	-0.703499	0.270882	forward	550.5
+october	identical FSB bank	resources.assets:1420	resources.assets:1441	voice_male_b_hurt_pain_set_5_16	voice_male_b_hurt_pain_set_5_16	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1421	resources.assets:1442	footstep_wood_walk_03	footstep_wood_walk_03	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1422	resources.assets:1443	Plastic Foley Impact 1	Plastic Foley Impact 1	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1423	resources.assets:1444	gun_revolver_pistol_shot_01	gun_revolver_pistol_shot_01	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1424	resources.assets:1376	[300031] Joseph	footstep_wood_run_03	False	False	False	False	0.717429	0.052866	reverse	1019
+october	waveform candidate only	resources.assets:1425	resources.assets:1377	[320104] Tony	Blacksmith hitting hammer 3	False	False	False	False	-0.380347	0.507787	forward	624
+october	identical FSB bank	resources.assets:1426	resources.assets:1445	Alien Growl_04	Alien Growl_04	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1427	resources.assets:1446	Zombie_2 - Growl	Zombie_2 - Growl	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1428	resources.assets:1447	AR Draw	AR Draw	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1429	resources.assets:1448	gun_revolver_pistol_shot_03	gun_revolver_pistol_shot_03	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1430	resources.assets:1576	[320008] Baron	footstep_concrete_walk_01	False	False	False	False	-0.583374	0.173418	forward	1464.5
+october	identical FSB bank	resources.assets:1431	resources.assets:1450	gun_machinegun_auto_heavy_shot_06	gun_machinegun_auto_heavy_shot_06	True	True	True	True	1.000000	1.000000	forward	0
+october	identical encoded frames	resources.assets:1432	resources.assets:1451	footstep_wood_very_loud_3_Elevenlabs	heavy_wood_step_03	False	False	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1433	resources.assets:1467	[300010] Baron	footstep_concrete_walk_20	False	False	False	False	-0.640386	0.060073	reverse	2795.5
+october	identical FSB bank	resources.assets:1434	resources.assets:1452	AR Holster	AR Holster	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1435	resources.assets:1453	Rock 8	Rock 8	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1436	resources.assets:1576	[320008] Baron	footstep_concrete_walk_01	False	False	False	False	-0.583374	0.173418	forward	1464.5
+october	waveform candidate only	resources.assets:1437	resources.assets:1451	[320009] Joseph	heavy_wood_step_03	False	False	False	False	0.371665	0.229118	forward	1993.5
+october	waveform candidate only	resources.assets:1438	resources.assets:1537	[320207] Joseph	footstep_wood_run_02	False	False	False	False	-0.771785	0.048623	reverse	1064
+october	waveform candidate only	resources.assets:1439	resources.assets:1390	[320114] Vireth	Heavy sword woosh 10	False	False	False	False	0.580767	0.268647	reverse	-333.5
+october	identical FSB bank	resources.assets:1440	resources.assets:1454	Shotgun Holster	Shotgun Holster	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1441	resources.assets:1455	footstep_concrete_run_01	footstep_concrete_run_01	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1442	resources.assets:1550	[320020] Joseph	footstep_concrete_run_03	False	False	False	False	0.744652	0.149550	reverse	797
+october	identical FSB bank	resources.assets:1443	resources.assets:1456	Male running loop (Brething) 3	Male running loop (Brething) 3	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1444	resources.assets:1457	Zombie_11 - Aggressive	Zombie_11 - Aggressive	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1445	resources.assets:1458	M134 Rotate [END]	M134 Rotate [END]	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1446	resources.assets:1459	Glass 7	Glass 7	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1447	resources.assets:1460	Ghoul_Short & Raw 12	Ghoul_Short & Raw 12	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1448	resources.assets:1545	[320102] Isabeau	footstep_concrete_walk_05	False	False	False	False	-0.425401	0.312260	reverse	-50
+october	identical FSB bank	resources.assets:1449	resources.assets:1461	gun_machinegun_auto_heavy_shot_08	gun_machinegun_auto_heavy_shot_08	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1450	resources.assets:1462	Alien Death_01	Alien Death_01	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1451	resources.assets:1463	voice_male_b_effort_jump_09	voice_male_b_effort_jump_09	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1452	resources.assets:1464	FireExplosion4	FireExplosion4	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1453	resources.assets:1465	Shotgun_PumpEnd 01	Shotgun_PumpEnd 01	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1454	resources.assets:1466	bullet_impact_dirt_01	bullet_impact_dirt_01	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1455	resources.assets:1467	footstep_concrete_walk_20	footstep_concrete_walk_20	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1456	resources.assets:1468	footstep_concrete_run_06	footstep_concrete_run_06	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1457	resources.assets:1469	voice_male_b_hurt_pain_set_5_17	voice_male_b_hurt_pain_set_5_17	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1458	resources.assets:1390	[320108] Joseph	Heavy sword woosh 10	False	False	False	False	-0.464816	0.216414	forward	1158
+october	identical FSB bank	resources.assets:1459	resources.assets:1470	bullet_impact_rock_07	bullet_impact_rock_07	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1460	resources.assets:1471	voice_male_b_effort_jump_08	voice_male_b_effort_jump_08	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1461	resources.assets:1472	Zombie_10 - Aggressive	Zombie_10 - Aggressive	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1462	resources.assets:1473	Body Drop 3	Body Drop 3	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1463	resources.assets:1474	Body Drop 4	Body Drop 4	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1464	resources.assets:1385	[300017] Isabeau	footstep_concrete_walk_18	False	False	False	False	0.591083	0.132515	reverse	245
+october	identical FSB bank	resources.assets:1465	resources.assets:1476	footstep_gravel_walk_13	footstep_gravel_walk_13	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1466	resources.assets:1390	[300016] Joseph	Heavy sword woosh 10	False	False	False	False	0.355905	0.530286	forward	822
+october	waveform candidate only	resources.assets:1467	resources.assets:1468	[320208] Baron	footstep_concrete_run_06	False	False	False	False	0.739698	0.087820	reverse	-146.5
+october	identical FSB bank	resources.assets:1468	resources.assets:1478	Alien Die!	Alien Die!	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1469	resources.assets:1479	footstep_metal_low_run_03	footstep_metal_low_run_03	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1470	resources.assets:1390	monster_injury_00_eleven_labs	Heavy sword woosh 10	False	False	False	False	0.297916	0.896000	forward	104
+october	waveform candidate only	resources.assets:1471	sharedassets4.assets:952	[320007] Bruno	Hit_Wood 03	False	False	False	False	-0.331845	0.250331	forward	2116.5
+october	identical FSB bank	resources.assets:1472	resources.assets:1482	IMPACT_Metal_Cling_Dual_Tone_mono	IMPACT_Metal_Cling_Dual_Tone_mono	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1473	resources.assets:1483	punch_heavy_huge_distorted_03	punch_heavy_huge_distorted_03	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1474	resources.assets:1484	Zombie_4 - Growl	Zombie_4 - Growl	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1475	resources.assets:1485	voice_male_b_effort_jump_02	voice_male_b_effort_jump_02	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1476	resources.assets:1486	etfx_explosion_rocket	etfx_explosion_rocket	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1477	resources.assets:1340	[300018] Joseph	footstep_wood_walk_01	False	False	False	False	-0.710495	0.110376	reverse	1370
+october	waveform candidate only	resources.assets:1478	resources.assets:1468	[320208] Baron	footstep_concrete_run_06	False	False	False	False	0.739698	0.101831	reverse	-146.5
+october	identical FSB bank	resources.assets:1479	resources.assets:1488	Ghoul_Short & Raw 11	Ghoul_Short & Raw 11	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1480	resources.assets:1616	[300019] Vireth	Alien Aggro_01	False	False	False	False	-0.544033	0.187788	forward	3352
+october	identical FSB bank	resources.assets:1481	resources.assets:1489	voice_female_b_effort_jump_action_01	voice_female_b_effort_jump_action_01	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1482	resources.assets:1340	[320012] Joseph	footstep_wood_walk_01	False	False	False	False	-0.703499	0.270882	forward	550.5
+october	waveform candidate only	resources.assets:1483	resources.assets:1385	monster_angry_06_eleven_labs	footstep_concrete_walk_18	False	False	False	False	-0.419906	0.135000	forward	1610
+october	identical FSB bank	resources.assets:1484	resources.assets:1491	Zombie_1 - Growl	Zombie_1 - Growl	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1485	resources.assets:1492	etfx_explosion_nuke	etfx_explosion_nuke	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1486	resources.assets:1493	footstep_grass_run_01	footstep_grass_run_01	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1487	resources.assets:1494	Asylum_Gore_Slash_2	Asylum_Gore_Slash_2	True	True	True	True	0.999999	1.000000	forward	0
+october	waveform candidate only	resources.assets:1488	resources.assets:1390	[300020] Joseph	Heavy sword woosh 10	False	False	False	False	-0.419281	0.128148	reverse	3714.5
+october	identical FSB bank	resources.assets:1489	resources.assets:1495	voice_female_b_hurt_pain_12	voice_female_b_hurt_pain_12	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1490	resources.assets:1377	[320106] Tony	Blacksmith hitting hammer 3	False	False	False	False	0.563328	0.126857	forward	5200
+october	identical FSB bank	resources.assets:1491	resources.assets:1496	Alien Attack_02	Alien Attack_02	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1492	resources.assets:1497	Glass 3	Glass 3	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1493	resources.assets:1498	Ghoul_Short & Raw 9	Ghoul_Short & Raw 9	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1494	resources.assets:1499	gun_machinegun_auto_heavy_shot_00_tail_only_01	gun_machinegun_auto_heavy_shot_00_tail_only_01	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1495	resources.assets:1361	[320015] Vireth	footstep_concrete_run_04	False	False	False	False	-0.647564	0.070396	reverse	2538.5
+october	waveform candidate only	resources.assets:1496	resources.assets:1617	[300024] Tony	voice_female_b_effort_jump_action_10	False	False	False	False	0.475467	0.292925	forward	456
+october	identical FSB bank	resources.assets:1497	resources.assets:1500	bullet_impact_metal_heavy_01	bullet_impact_metal_heavy_01	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1498	resources.assets:1576	[320008] Baron	footstep_concrete_walk_01	False	False	False	False	-0.583374	0.173418	forward	1464.5
+october	identical FSB bank	resources.assets:1499	resources.assets:1502	UTS15_reload_8	UTS15_reload_8	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1500	resources.assets:1390	[320209] Vireth	Heavy sword woosh 10	False	False	False	False	-0.392472	0.242393	reverse	1385.5
+october	identical encoded frames	resources.assets:1501	resources.assets:1503	footstep_wood_very_loud_3_1_Elevenlabs	heavy_wood_step_03_alt	False	False	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1502	resources.assets:1504	footstep_grass_run_03	footstep_grass_run_03	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1503	resources.assets:1505	Alien Attack_03	Alien Attack_03	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1504	resources.assets:1507	Revolver Draw	Revolver Draw	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1505	sharedassets4.assets:975	monster_claw_hit_00_eleven_labs	Hit_Wood 06	False	False	False	False	-0.465185	0.742000	forward	516
+october	identical FSB bank	resources.assets:1506	resources.assets:1509	Asylum_Gore_Slash	Asylum_Gore_Slash	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1507	resources.assets:1510	M107A1_OneShot_2	M107A1_OneShot_2	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1508	resources.assets:1511	polygon_explosion_energynuke2	polygon_explosion_energynuke2	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1509	resources.assets:1512	Ghoul Screams 2	Ghoul Screams 2	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1510	resources.assets:1570	[320010] Baron	Sword Stab (Flesh) 1	False	False	False	False	-0.273583	0.368965	reverse	1328
+october	identical FSB bank	resources.assets:1511	resources.assets:1513	FIRE_Campfire_Active_Smooth_01_loop_mono	FIRE_Campfire_Active_Smooth_01_loop_mono	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1512	sharedassets3.assets:43	monster_claw_woosh_02_eleven_labs	ui_item_ready_cue	False	False	False	False	-0.595955	0.500000	forward	401
+october	waveform candidate only	resources.assets:1513	sharedassets4.assets:982	[310011] Bruno	Hit_Wood 04	False	False	False	False	0.502517	0.201379	reverse	1690
+october	waveform candidate only	resources.assets:1514	resources.assets:1550	[320020] Joseph	footstep_concrete_run_03	False	False	False	False	0.744652	0.149550	reverse	797
+october	waveform candidate only	resources.assets:1515	resources.assets:1385	[320017] Tony	footstep_concrete_walk_18	False	False	False	False	-0.459550	0.229592	forward	752.5
+october	identical FSB bank	resources.assets:1516	resources.assets:1516	Alien Growl_03	Alien Growl_03	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1517	resources.assets:1517	M134 Rotate [LOOP]	M134 Rotate [LOOP]	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1518	resources.assets:1518	footstep_concrete_run_05	footstep_concrete_run_05	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1519	resources.assets:1389	Sword Woosh 14	STEPS Wood, Creaky, Walk 01	False	False	False	False	0.667155	0.587798	forward	199
+october	identical FSB bank	resources.assets:1520	resources.assets:1519	footstep_concrete_walk_22	footstep_concrete_walk_22	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1521	resources.assets:1521	footstep_snow_land_03	footstep_snow_land_03	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1522	resources.assets:1522	Gun_LoadCartridge 01	Gun_LoadCartridge 01	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1523	resources.assets:1523	IMPACT_Bullet_Metal_07_mono	IMPACT_Bullet_Metal_07_mono	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1524	resources.assets:1483	[320113] Tony	punch_heavy_huge_distorted_03	False	False	False	False	0.478509	0.399150	forward	522.5
+october	waveform candidate only	resources.assets:1525	sharedassets2.assets:28	monster_angry_04_eleven_labs	Asylum_Double_Edged_Woosh_Edited	False	False	False	False	0.288956	0.820000	forward	164
+october	identical FSB bank	resources.assets:1526	resources.assets:1525	voice_male_b_hurt_pain_set_3_03	voice_male_b_hurt_pain_set_3_03	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1527	resources.assets:1389	[310013] Bruno	STEPS Wood, Creaky, Walk 01	False	False	False	False	-0.623230	0.074796	reverse	3403
+october	waveform candidate only	resources.assets:1528	resources.assets:1390	monster_claw_woosh_01_eleven_labs	Heavy sword woosh 10	False	False	False	False	-0.458776	0.472000	forward	699.5
+october	identical FSB bank	resources.assets:1529	resources.assets:1527	Shotgun1_Shoot 02	Shotgun1_Shoot 02	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1530	resources.assets:1528	gun_machinegun_auto_heavy_shot_07	gun_machinegun_auto_heavy_shot_07	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1531	resources.assets:1616	[320013] Baron	Alien Aggro_01	False	False	False	False	0.183453	0.587733	forward	877
+october	waveform candidate only	resources.assets:1532	resources.assets:1628	[300030] Bruno	Game Kick 3	False	False	False	False	-0.454766	0.330015	forward	875
+october	identical FSB bank	resources.assets:1533	resources.assets:1529	Shotgun_PumpStart 01	Shotgun_PumpStart 01	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1534	resources.assets:1389	[320105] Tony	STEPS Wood, Creaky, Walk 01	False	False	False	False	0.627577	0.081738	reverse	1405
+october	identical FSB bank	resources.assets:1535	resources.assets:1530	PortalIn	PortalIn	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1536	resources.assets:1531	footstep_wood_run_04	footstep_wood_run_04	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1537	resources.assets:1618	Powerful_Zombie_Scream_4_ElevenLabs	CASING_7-62_mm_Hard_Surface_RR3_mono	False	False	False	False	0.261400	0.282292	forward	1597
+october	identical FSB bank	resources.assets:1538	resources.assets:1533	footstep_concrete_walk_21	footstep_concrete_walk_21	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1539	resources.assets:1534	footstep_metal_low_run_04	footstep_metal_low_run_04	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1540	resources.assets:1535	Alien Death_04	Alien Death_04	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1541	resources.assets:1474	[310017] Joseph	Body Drop 4	False	False	False	False	-0.276060	0.292087	reverse	3931
+october	identical encoded frames	resources.assets:1542	resources.assets:1536	Back_v1_Elevenlabs	bruno_stomp_battle_cry	False	False	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1543	resources.assets:1537	footstep_wood_run_02	footstep_wood_run_02	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1544	sharedassets3.assets:43	monster_death_02_eleven_labs	ui_item_ready_cue	False	False	False	False	0.312050	0.500000	forward	989.5
+october	waveform candidate only	resources.assets:1545	resources.assets:1340	[320012] Joseph	footstep_wood_walk_01	False	False	False	False	-0.833622	0.059995	reverse	1023
+october	waveform candidate only	resources.assets:1546	resources.assets:1550	Sword Woosh 10	footstep_concrete_run_03	False	False	False	False	0.598850	0.347280	forward	121
+october	identical FSB bank	resources.assets:1547	resources.assets:1540	Ghoul_Short & Raw 15	Ghoul_Short & Raw 15	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1548	resources.assets:1541	footstep_concrete_land_10	footstep_concrete_land_10	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1549	resources.assets:1542	Bloody Axe Impact 9	Bloody Axe Impact 9	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1550	resources.assets:1543	gun_machinegun_auto_heavy_reload_01	gun_machinegun_auto_heavy_reload_01	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1551	resources.assets:1544	Glass 4	Glass 4	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1552	resources.assets:1545	footstep_concrete_walk_05	footstep_concrete_walk_05	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1553	resources.assets:1547	SWORD_Hit_Armor_Hard_RR8_mono	SWORD_Hit_Armor_Hard_RR8_mono	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1554	resources.assets:1548	gun_revolver_pistol_shot_02	gun_revolver_pistol_shot_02	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1555	resources.assets:1550	[300013] Hector	footstep_concrete_run_03	False	False	False	False	0.727473	0.115559	reverse	1465.5
+october	identical FSB bank	resources.assets:1556	resources.assets:1549	STEPS Wood, Creaky, Walk 03	STEPS Wood, Creaky, Walk 03	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1557	resources.assets:1550	footstep_concrete_run_03	footstep_concrete_run_03	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1558	resources.assets:1551	gun_semi_auto_rifle_dry_fire_02	gun_semi_auto_rifle_dry_fire_02	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1559	resources.assets:1552	Torch Swing 3	Torch Swing 3	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1560	resources.assets:1553	footstep_wood_walk_04	footstep_wood_walk_04	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1561	resources.assets:1554	footstep_wood_walk_02	footstep_wood_walk_02	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1562	resources.assets:1555	footstep_concrete_walk_04	footstep_concrete_walk_04	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1563	resources.assets:1557	M107A1_OneShot_4	M107A1_OneShot_4	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1564	resources.assets:1558	EXPLOSION_Medium_Blast_Scatter_Debris_stereo	EXPLOSION_Medium_Blast_Scatter_Debris_stereo	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1565	resources.assets:1559	footstep_wood_land_03	footstep_wood_land_03	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1566	resources.assets:1560	Sword Stab (Flesh) 5	Sword Stab (Flesh) 5	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1567	resources.assets:1561	RELOAD_Eject_Leaver_Action_stereo	RELOAD_Eject_Leaver_Action_stereo	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1568	resources.assets:1562	footstep_gravel_walk_08	footstep_gravel_walk_08	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1569	resources.assets:1563	SWORD_Hit_Armor_Hard_RR3_mono	SWORD_Hit_Armor_Hard_RR3_mono	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1570	resources.assets:1439	Powerful_Zombie_Scream_ElevenLabs	gun_rifle_grab_pickup_01	False	False	False	False	0.415427	0.171458	forward	1606
+october	identical FSB bank	resources.assets:1571	resources.assets:1565	voice_male_b_hurt_pain_set_3_02	voice_male_b_hurt_pain_set_3_02	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1572	resources.assets:1455	[320006] Isabeau	footstep_concrete_run_01	False	False	False	False	-0.717152	0.185743	reverse	-4.5
+october	waveform candidate only	resources.assets:1573	resources.assets:1519	[320213] Vireth	footstep_concrete_walk_22	False	False	False	False	0.733313	0.144111	reverse	825
+october	identical FSB bank	resources.assets:1574	resources.assets:1566	SWORD_Hit_Armor_Hard_RR5_mono	SWORD_Hit_Armor_Hard_RR5_mono	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1575	resources.assets:1567	Zombie_14 - Aggressive	Zombie_14 - Aggressive	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1576	sharedassets4.assets:952	[300011] Baron	Hit_Wood 03	False	False	False	False	0.273610	0.451705	forward	942
+october	identical FSB bank	resources.assets:1577	resources.assets:1568	Revolver Ejection Bullets	Revolver Ejection Bullets	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1578	resources.assets:1569	Ghoul_Short & Raw 10	Ghoul_Short & Raw 10	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1579	resources.assets:1570	Sword Stab (Flesh) 1	Sword Stab (Flesh) 1	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1580	resources.assets:1571	fear_confuse_horror_spell_02	fear_confuse_horror_spell_02	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1581	resources.assets:1377	[320004] Bruno	Blacksmith hitting hammer 3	False	False	False	False	-0.465010	0.188349	forward	1553.5
+october	identical FSB bank	resources.assets:1582	resources.assets:1572	footstep_concrete_walk_12	footstep_concrete_walk_12	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1583	resources.assets:1573	Alien Attack_01	Alien Attack_01	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1584	resources.assets:1574	footstep_concrete_walk_16	footstep_concrete_walk_16	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1585	resources.assets:1575	Zombie_15 - Aggressive	Zombie_15 - Aggressive	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1586	resources.assets:1576	footstep_concrete_walk_01	footstep_concrete_walk_01	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1587	resources.assets:1468	[310006] Bruno	footstep_concrete_run_06	False	False	False	False	-0.756936	0.062541	reverse	3273.5
+october	identical FSB bank	resources.assets:1588	resources.assets:1577	voice_male_b_death_torture_13_modified	voice_male_b_death_torture_13_modified	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1589	resources.assets:1578	Shotgun1_Shoot 01	Shotgun1_Shoot 01	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1590	resources.assets:1579	footstep_concrete_land_v2_02	footstep_concrete_land_v2_02	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1591	resources.assets:1580	voice_male_b_effort_jump_01	voice_male_b_effort_jump_01	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1592	resources.assets:1581	gun_revolver_pistol_cylinder_open_01	gun_revolver_pistol_cylinder_open_01	True	True	True	True	1.000000	1.000000	forward	0
+october	identical encoded frames	resources.assets:1593	resources.assets:1582	CinematicSlowingWoosh_Elevenlabs	cinematic_slowdown_sweep	False	False	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1594	resources.assets:1583	footstep_grass_walk_02	footstep_grass_walk_02	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1595	resources.assets:1398	sword_ringout	unsheathe_sword_with_ringout	False	False	False	False	0.913744	0.689956	forward	740.5
+october	identical encoded frames	resources.assets:1596	resources.assets:1584	monster_footstep_00_eleven_labs	heavy_creature_step_00	False	False	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1597	resources.assets:1585	sword_impact_body	sword_impact_body	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1598	resources.assets:1586	Zombie_13 - Aggressive	Zombie_13 - Aggressive	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1599	resources.assets:1587	MARTIAL_ARTS_Kick_Punch_RR5_mono	MARTIAL_ARTS_Kick_Punch_RR5_mono	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1600	resources.assets:1588	footstep_metal_low_walk_05	footstep_metal_low_walk_05	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1601	resources.assets:1589	Rock 6	Rock 6	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1602	resources.assets:1550	[320020] Joseph	footstep_concrete_run_03	False	False	False	False	0.744652	0.149550	reverse	797
+october	identical FSB bank	resources.assets:1603	resources.assets:1590	Fire bolt 15	Fire bolt 15	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1604	resources.assets:1595	[300015] Isabeau	Drinking 9	False	False	False	False	0.236258	0.684638	reverse	-1233
+october	identical FSB bank	resources.assets:1605	resources.assets:1591	Shotgun1_ShootTail 01	Shotgun1_ShootTail 01	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1606	resources.assets:1592	M107A1_OneShot_3	M107A1_OneShot_3	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1607	resources.assets:1593	Torch Swing 2	Torch Swing 2	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1608	resources.assets:1594	M134 Rotate [START]	M134 Rotate [START]	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1609	resources.assets:1595	Drinking 9	Drinking 9	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1610	resources.assets:1596	Zombie_6	Zombie_6	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1611	resources.assets:1597	footstep_gravel_run_05	footstep_gravel_run_05	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1612	resources.assets:1599	footstep_dirt_walk_run_03	footstep_dirt_walk_run_03	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1613	resources.assets:1376	[300009] Joseph	footstep_wood_run_03	False	False	False	False	-0.627685	0.108655	reverse	398.5
+october	identical FSB bank	resources.assets:1614	resources.assets:1600	footstep_grass_run_02	footstep_grass_run_02	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1615	resources.assets:1601	voice_female_b_death_torture_05_modified	voice_female_b_death_torture_05_modified	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1616	resources.assets:1602	footstep_concrete_run_21	footstep_concrete_run_21	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1617	resources.assets:1603	footstep_grass_walk_04	footstep_grass_walk_04	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1618	resources.assets:1604	footstep_wood_run_01	footstep_wood_run_01	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1619	resources.assets:1550	[300029] Joseph	footstep_concrete_run_03	False	False	False	False	-0.725165	0.085877	reverse	582.5
+october	identical FSB bank	resources.assets:1620	resources.assets:1606	Sword Stab (Flesh) 6	Sword Stab (Flesh) 6	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1621	resources.assets:1390	[320005] Bruno	Heavy sword woosh 10	False	False	False	False	0.531582	0.401531	reverse	821.5
+october	identical FSB bank	resources.assets:1622	resources.assets:1607	footstep_metal_low_run_02	footstep_metal_low_run_02	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1623	resources.assets:1608	Explosion W Sweep_01	Explosion W Sweep_01	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1624	resources.assets:1609	Rock 2	Rock 2	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1625	resources.assets:1610	Zombie_3 - Growl	Zombie_3 - Growl	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1626	resources.assets:1550	[300014] Joseph	footstep_concrete_run_03	False	False	False	False	-0.683188	0.156937	reverse	634.5
+october	waveform candidate only	resources.assets:1627	resources.assets:1408	[320103] Tony	footstep_metal_low_walk_01	False	False	False	False	-0.556937	0.120277	forward	1397
+october	waveform candidate only	resources.assets:1628	resources.assets:1442	[300012] Joseph	footstep_wood_walk_03	False	False	False	False	-0.783074	0.065916	forward	318
+october	identical FSB bank	resources.assets:1629	resources.assets:1611	voice_female_b_hurt_pain_13	voice_female_b_hurt_pain_13	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1630	resources.assets:1390	[300001] Joseph	Heavy sword woosh 10	False	False	False	False	0.543607	0.219670	forward	1630.5
+october	identical FSB bank	resources.assets:1631	resources.assets:1612	Game Kick 4	Game Kick 4	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1632	resources.assets:1613	footstep_metal_low_run_01	footstep_metal_low_run_01	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1633	resources.assets:1614	voice_male_b_hurt_pain_set_3_01	voice_male_b_hurt_pain_set_3_01	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1634	resources.assets:1615	Fire bolt 1	Fire bolt 1	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1635	resources.assets:1588	[300008] Baron	footstep_metal_low_walk_05	False	False	False	False	-0.495321	0.209727	forward	1043.5
+october	waveform candidate only	resources.assets:1636	sharedassets4.assets:947	[310009] Bruno	Heartbeat SINGLE 1	False	False	False	False	-0.338741	0.301432	forward	546.5
+october	identical FSB bank	resources.assets:1637	resources.assets:1616	Alien Aggro_01	Alien Aggro_01	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1638	resources.assets:1617	voice_female_b_effort_jump_action_10	voice_female_b_effort_jump_action_10	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1639	resources.assets:1618	CASING_7-62_mm_Hard_Surface_RR3_mono	CASING_7-62_mm_Hard_Surface_RR3_mono	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1640	resources.assets:1619	footstep_gravel_land_11	footstep_gravel_land_11	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1641	resources.assets:1620	footstep_wood_land_v2_05	footstep_wood_land_v2_05	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1642	resources.assets:1390	[320112] Vireth	Heavy sword woosh 10	False	False	False	False	0.333583	0.478615	forward	640
+october	identical FSB bank	resources.assets:1643	resources.assets:1621	stomp4	stomp4	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1644	resources.assets:1550	[320205] Bruno	footstep_concrete_run_03	False	False	False	False	0.716477	0.055607	reverse	1694.5
+october	identical FSB bank	resources.assets:1645	resources.assets:1622	voice_male_b_effort_jump_03	voice_male_b_effort_jump_03	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1646	resources.assets:1623	gun_semi_auto_rifle_cock_01	gun_semi_auto_rifle_cock_01	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1647	resources.assets:1624	Whispering_SHORT_LOOP	Whispering_SHORT_LOOP	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1648	resources.assets:1576	Powerful_Zombie_Scream_2_ElevenLabs	footstep_concrete_walk_01	False	False	False	False	-0.457613	0.130208	forward	2003.5
+october	identical FSB bank	resources.assets:1649	resources.assets:1626	Hit_Wood 01	Hit_Wood 01	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1650	resources.assets:1468	[300021] Vireth	footstep_concrete_run_06	False	False	False	False	0.645743	0.056146	reverse	1867
+october	identical FSB bank	resources.assets:1651	resources.assets:1627	Zombie_8	Zombie_8	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1652	resources.assets:1628	Game Kick 3	Game Kick 3	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	resources.assets:1653	resources.assets:1629	voice_female_b_hurt_pain_11	voice_female_b_hurt_pain_11	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1654	resources.assets:1618	Powerful_Zombie_Scream_3_ElevenLabs	CASING_7-62_mm_Hard_Surface_RR3_mono	False	False	False	False	0.477047	0.282292	forward	1139.5
+october	identical FSB bank	resources.assets:1655	resources.assets:1632	Male running loop (Brething) 1	Male running loop (Brething) 1	True	True	True	True	1.000000	1.000000	forward	0
+october	waveform candidate only	resources.assets:1656	resources.assets:1602	Sword Woosh 3	footstep_concrete_run_21	False	False	False	False	-0.583911	0.325909	forward	196.5
+october	waveform candidate only	resources.assets:1657	resources.assets:1390	[300028] Baron	Heavy sword woosh 10	False	False	False	False	0.359303	0.446230	forward	280.5
+october	identical FSB bank	resources.assets:1658	resources.assets:1633	Zombie_22 - Growl	Zombie_22 - Growl	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets1.assets:387	sharedassets1.assets:401	5-Dark Fantasy Studio- Hope is gone (seamless)	5-Dark Fantasy Studio- Hope is gone (seamless)	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets1.assets:388	sharedassets1.assets:402	gun_machinegun_auto_heavy_shot_00_last_with_tail_01	gun_machinegun_auto_heavy_shot_00_last_with_tail_01	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets1.assets:389	sharedassets1.assets:403	Asylum_Bass_Deep_Drum_Impact_2_Organic	Asylum_Bass_Deep_Drum_Impact_2_Organic	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets1.assets:390	sharedassets1.assets:404	Asylum_Strange_Phases_Hit	Asylum_Strange_Phases_Hit	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets2.assets:18	sharedassets2.assets:28	Asylum_Double_Edged_Woosh_Edited	Asylum_Double_Edged_Woosh_Edited	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets2.assets:19	sharedassets2.assets:29	Writing on map 2	Writing on map 2	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets2.assets:20	sharedassets2.assets:30	18-Dark Fantasy Studio- Dark secret (seamless)	18-Dark Fantasy Studio- Dark secret (seamless)	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets3.assets:29	sharedassets3.assets:41	Asylum_Drone_Hit	Asylum_Drone_Hit	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets3.assets:30	sharedassets3.assets:42	Asylum_Tension_Cinematic_Suspense_Impact_3	Asylum_Tension_Cinematic_Suspense_Impact_3	True	True	True	True	0.999999	1.000000	forward	0
+october	identical encoded frames	sharedassets3.assets:31	sharedassets3.assets:43	deep_ui_notification_ElevenLabs	ui_item_ready_cue	False	False	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:945	sharedassets4.assets:945	Whispering LOOP	Whispering LOOP	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:946	sharedassets4.assets:946	Asylum_Talking_Ghosts_Woosh_4	Asylum_Talking_Ghosts_Woosh_4	True	True	True	True	0.999999	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:947	sharedassets4.assets:947	Heartbeat SINGLE 1	Heartbeat SINGLE 1	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:948	sharedassets4.assets:948	DOOR_Metal_Door_Locked_Try_Open_Slight_Gap_stereo	DOOR_Metal_Door_Locked_Try_Open_Slight_Gap_stereo	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:949	sharedassets4.assets:949	The Ceramic Vase Breaks Sound	The Ceramic Vase Breaks Sound	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:950	sharedassets4.assets:950	mystic_shoot_lightning2	mystic_shoot_lightning2	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:951	sharedassets4.assets:951	Wood Impact Hard surface 9	Wood Impact Hard surface 9	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:952	sharedassets4.assets:952	Hit_Wood 03	Hit_Wood 03	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:953	sharedassets4.assets:953	Demonic_Portal_end	Demonic_Portal_end	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:954	sharedassets4.assets:954	electric_sparks_lightning_out	electric_sparks_lightning_out	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:955	sharedassets4.assets:955	Asylum_Dense_Harp_Hit	Asylum_Dense_Harp_Hit	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:956	sharedassets4.assets:956	Asylum_Metal_Whoosh_1	Asylum_Metal_Whoosh_1	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:957	sharedassets4.assets:957	Asylum_Deep_Crunch_Hit	Asylum_Deep_Crunch_Hit	True	True	True	True	0.999999	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:958	sharedassets4.assets:958	WOOD_PLANK1	WOOD_PLANK1	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:959	sharedassets4.assets:959	FireExplosion2	FireExplosion2	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:960	sharedassets4.assets:960	Wood Light 6	Wood Light 6	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:961	sharedassets4.assets:961	Asylum_Horror_Synth_Whoosh_1	Asylum_Horror_Synth_Whoosh_1	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:962	sharedassets4.assets:962	Asylum_Fast_Spectre_Woosh_2	Asylum_Fast_Spectre_Woosh_2	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:963	sharedassets4.assets:963	DOOR_Indoor_Wood_Close_stereo	DOOR_Indoor_Wood_Close_stereo	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:964	sharedassets4.assets:964	Asylum_Deep_Breath_Slam_2	Asylum_Deep_Breath_Slam_2	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:965	sharedassets4.assets:965	FireGasLoop	FireGasLoop	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:966	sharedassets4.assets:966	Asylum_Enemy_In_the_Dark_Hit	Asylum_Enemy_In_the_Dark_Hit	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:967	sharedassets4.assets:967	315918__bevibeldesign__electric-zap	315918__bevibeldesign__electric-zap	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:968	sharedassets4.assets:968	Asylum_Deep_Breath_Slam_1	Asylum_Deep_Breath_Slam_1	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:969	sharedassets4.assets:969	Asylum_Deep_Door_Slam	Asylum_Deep_Door_Slam	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:970	sharedassets4.assets:970	DOOR_Indoor_Wood_Open_stereo	DOOR_Indoor_Wood_Open_stereo	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:971	sharedassets4.assets:971	FireIdleLoop	FireIdleLoop	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:972	sharedassets4.assets:972	IMPACT_Wood_Plank_On_Wood_Pile_04_Multiple_mono	IMPACT_Wood_Plank_On_Wood_Pile_04_Multiple_mono	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:973	sharedassets4.assets:973	Asylum_Deep_Cinematic_Horror_Whoosh_1	Asylum_Deep_Cinematic_Horror_Whoosh_1	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:974	sharedassets4.assets:974	Asylum_Echo_Anvil_Hit	Asylum_Echo_Anvil_Hit	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:975	sharedassets4.assets:975	Hit_Wood 06	Hit_Wood 06	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:976	sharedassets4.assets:976	Asylum_Talking_Ghosts_Woosh_3	Asylum_Talking_Ghosts_Woosh_3	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:977	sharedassets4.assets:977	Dark Fantasy Studio- Blood on snow (seamless)	Dark Fantasy Studio- Blood on snow (seamless)	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:978	sharedassets4.assets:978	WOOD_PLANK3	WOOD_PLANK3	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:979	sharedassets4.assets:979	etfx_explosion_lightning	etfx_explosion_lightning	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:980	sharedassets4.assets:980	Demonic_Portal_loop	Demonic_Portal_loop	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:981	sharedassets4.assets:981	Asylum_Zombie_Gasp_Hit	Asylum_Zombie_Gasp_Hit	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:982	sharedassets4.assets:982	Hit_Wood 04	Hit_Wood 04	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:983	sharedassets4.assets:983	WOOD_PLANK2	WOOD_PLANK2	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:984	sharedassets4.assets:984	Asylum_Horror_Cinematic_Whoosh_2	Asylum_Horror_Cinematic_Whoosh_2	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:985	sharedassets4.assets:985	Ayslum_Double_Edged_Woosh	Ayslum_Double_Edged_Woosh	True	True	True	True	0.999999	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:986	sharedassets4.assets:986	Asylum_Stroke_Of_Midnight_Hit	Asylum_Stroke_Of_Midnight_Hit	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:987	sharedassets4.assets:987	door_A_creak_04	door_A_creak_04	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:988	sharedassets4.assets:988	Ambience_Horror_Classic_03	Ambience_Horror_Classic_03	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:989	sharedassets4.assets:989	Hit_Wood 05	Hit_Wood 05	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:990	sharedassets4.assets:990	Wood Impact Hard surface 2	Wood Impact Hard surface 2	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets4.assets:991	sharedassets4.assets:991	Asylum_Horror_Synth_Whoosh_2	Asylum_Horror_Synth_Whoosh_2	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets5.assets:119	sharedassets5.assets:119	SFX_FireSmall_L	SFX_FireSmall_L	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets5.assets:120	sharedassets5.assets:120	winter wind	winter wind	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets6.assets:385	sharedassets6.assets:385	Dark Empty LOOP	Dark Empty LOOP	True	True	True	True	1.000000	1.000000	forward	0
+october	identical FSB bank	sharedassets7.assets:302	sharedassets7.assets:302	dripping-water-in-cave-114694	dripping-water-in-cave-114694	True	True	True	True	0.999999	1.000000	forward	0
+december	identical FSB bank	resources.assets:1282	resources.assets:1340	footstep_wood_walk_01	footstep_wood_walk_01	True	True	True	True	1.000000	1.000000	forward	0
+december	waveform candidate only	resources.assets:1600	resources.assets:1341	footstep_metal_low_walk_05	mutant_rage_vocal_05	False	False	False	False	0.464545	0.152000	forward	1689.5
+december	waveform candidate only	resources.assets:1586	resources.assets:1342	footstep_concrete_walk_01	mutant_pain_vocal_01	False	False	False	False	-0.425526	0.312500	forward	611.5
+december	identical FSB bank	resources.assets:1285	resources.assets:1343	footstep_metal_low_walk_03	footstep_metal_low_walk_03	True	True	True	True	1.000000	1.000000	forward	0
+december	waveform candidate only	resources.assets:1286	resources.assets:1344	Short_zombie_dying_1_ElvenLabs	zombie_death_short_01	False	False	False	False	0.922361	1.000000	forward	0
+december	identical FSB bank	resources.assets:1287	resources.assets:1345	footstep_grass_walk_01	footstep_grass_walk_01	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1288	resources.assets:1346	Ghoul_Short & Raw 1	Ghoul_Short & Raw 1	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1290	resources.assets:1347	punch_heavy_huge_distorted_04	punch_heavy_huge_distorted_04	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1291	resources.assets:1348	RELOAD_Rechamber_Leaver_Action_stereo	RELOAD_Rechamber_Leaver_Action_stereo	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1293	resources.assets:1349	gun_shotgun_pickup_01	gun_shotgun_pickup_01	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1294	resources.assets:1350	footstep_concrete_run_18	footstep_concrete_run_18	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1295	resources.assets:1351	bullet_impact_body_thump_07	bullet_impact_body_thump_07	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1296	resources.assets:1352	footstep_gravel_run_02	footstep_gravel_run_02	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1297	resources.assets:1353	Torch Swing 6	Torch Swing 6	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1299	resources.assets:1354	STEPS Wood, Creaky, Walk 05	STEPS Wood, Creaky, Walk 05	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1300	resources.assets:1355	MetalHammer05 - Mono	MetalHammer05 - Mono	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1302	resources.assets:1356	Cock Revolver_01	Cock Revolver_01	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1303	resources.assets:1357	gun_pistol_cock_07	gun_pistol_cock_07	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1304	resources.assets:1358	punch_heavy_huge_distorted_01	punch_heavy_huge_distorted_01	True	True	True	True	1.000000	1.000000	forward	0
+december	waveform candidate only	resources.assets:1557	resources.assets:1359	footstep_concrete_run_03	Joseph_Let_Them_Come	False	False	False	False	-0.638250	0.130355	reverse	-117.5
+december	identical FSB bank	resources.assets:1308	resources.assets:1360	Shotgun Draw	Shotgun Draw	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1309	resources.assets:1361	footstep_concrete_run_04	footstep_concrete_run_04	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1310	resources.assets:1362	Pistol Holster	Pistol Holster	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1311	resources.assets:1363	Ghoul Long Scream 2	Ghoul Long Scream 2	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1314	resources.assets:1364	CASING_7-62_mm_Hard_Surface_RR2_mono	CASING_7-62_mm_Hard_Surface_RR2_mono	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1317	resources.assets:1365	Body Drop 1	Body Drop 1	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1318	resources.assets:1366	item_pickup_swipe_01	item_pickup_swipe_01	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1319	resources.assets:1367	footstep_concrete_walk_02	footstep_concrete_walk_02	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1320	resources.assets:1368	IMPACT_Bullet_Metal_01_mono	IMPACT_Bullet_Metal_01_mono	True	True	True	True	1.000000	1.000000	forward	0
+december	waveform candidate only	resources.assets:1320	resources.assets:1369	IMPACT_Bullet_Metal_01_mono	mutant_pain_vocal_03	False	False	False	False	-0.563500	0.233000	forward	566
+december	identical FSB bank	resources.assets:1324	resources.assets:1370	voice_female_b_effort_jump_action_04	voice_female_b_effort_jump_action_04	True	True	True	True	1.000000	1.000000	forward	0
+december	waveform candidate only	resources.assets:1456	resources.assets:1371	footstep_concrete_run_06	Joseph_Stand_With_Me	False	False	False	False	-0.680558	0.210593	reverse	21
+december	identical FSB bank	resources.assets:1329	resources.assets:1372	gun_machinegun_auto_heavy_shot_02	gun_machinegun_auto_heavy_shot_02	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1331	resources.assets:1373	Alien Hit_01	Alien Hit_01	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1332	resources.assets:1374	IMPACT_Bullet_Metal_08_mono	IMPACT_Bullet_Metal_08_mono	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1334	resources.assets:1375	ShotGun_Saiga12_Reload	ShotGun_Saiga12_Reload	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1335	resources.assets:1376	footstep_wood_run_03	footstep_wood_run_03	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1336	resources.assets:1377	Blacksmith hitting hammer 3	Blacksmith hitting hammer 3	True	True	True	True	1.000000	1.000000	forward	0
+december	waveform candidate only	resources.assets:1338	resources.assets:1378	Short_zombie_dying_3_ElvenLabs	zombie_death_short_03	False	False	False	False	0.983385	0.840909	forward	0
+december	identical FSB bank	resources.assets:1340	resources.assets:1379	gun_machinegun_auto_heavy_shot_01	gun_machinegun_auto_heavy_shot_01	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1341	resources.assets:1380	CASING_7-62_mm_Hard_Surface_RR1_mono	CASING_7-62_mm_Hard_Surface_RR1_mono	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1342	resources.assets:1381	footstep_grass_run_04	footstep_grass_run_04	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1344	resources.assets:1382	magic_flame_of_light_03	magic_flame_of_light_03	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1345	resources.assets:1383	whoosh_swish_high_big_01	whoosh_swish_high_big_01	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1347	resources.assets:1384	gun_machinegun_auto_heavy_shot_05	gun_machinegun_auto_heavy_shot_05	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1349	resources.assets:1385	footstep_concrete_walk_18	footstep_concrete_walk_18	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1350	resources.assets:1386	footstep_dirt_walk_run_08	footstep_dirt_walk_run_08	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1351	resources.assets:1387	Zombie_12 - Aggressive	Zombie_12 - Aggressive	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1354	resources.assets:1388	STEPS Wood, Creaky, Walk 04	STEPS Wood, Creaky, Walk 04	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1355	resources.assets:1389	STEPS Wood, Creaky, Walk 01	STEPS Wood, Creaky, Walk 01	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1357	resources.assets:1390	Heavy sword woosh 10	Heavy sword woosh 10	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1358	resources.assets:1391	Pistol Draw	Pistol Draw	True	True	True	True	1.000000	1.000000	forward	0
+december	waveform candidate only	sharedassets4.assets:952	resources.assets:1392	Hit_Wood 03	mutant_rage_vocal_07	False	False	False	False	0.406019	0.271500	forward	1457
+december	identical FSB bank	resources.assets:1360	resources.assets:1393	footstep_dirt_walk_run_05	footstep_dirt_walk_run_05	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1363	resources.assets:1394	gun_revolver_pistol_shot_04	gun_revolver_pistol_shot_04	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1365	resources.assets:1395	BigBluntingImpact - Mono	BigBluntingImpact - Mono	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1366	resources.assets:1396	Ghoul Guttural Growl	Ghoul Guttural Growl	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1367	resources.assets:1397	Zombie_7	Zombie_7	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1368	resources.assets:1398	unsheathe_sword_with_ringout	unsheathe_sword_with_ringout	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1369	resources.assets:1399	M107A1_OneShot_1	M107A1_OneShot_1	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1372	resources.assets:1400	Alien Death_02	Alien Death_02	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1373	resources.assets:1401	Fire bolt 2	Fire bolt 2	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1376	resources.assets:1402	MARTIAL_ARTS_Kick_Punch_RR6_mono	MARTIAL_ARTS_Kick_Punch_RR6_mono	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1377	resources.assets:1403	Revolver Holster	Revolver Holster	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1378	resources.assets:1404	footstep_metal_low_walk_02	footstep_metal_low_walk_02	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1379	resources.assets:1405	SWORD_Hit_Armor_Hard_RR6_mono	SWORD_Hit_Armor_Hard_RR6_mono	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1380	resources.assets:1406	bullet_impact_metal_light_03	bullet_impact_metal_light_03	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1381	resources.assets:1407	voice_female_a_breath_run_loop	voice_female_a_breath_run_loop	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1383	resources.assets:1408	footstep_metal_low_walk_01	footstep_metal_low_walk_01	True	True	True	True	1.000000	1.000000	forward	0
+december	waveform candidate only	sharedassets3.assets:31	resources.assets:1409	deep_ui_notification_ElevenLabs	one_armed_mutant_claw_sweep	False	False	False	False	0.419204	0.553691	forward	665
+december	identical FSB bank	resources.assets:1385	resources.assets:1410	IMPACT_Bullet_Metal_06_mono	IMPACT_Bullet_Metal_06_mono	True	True	True	True	1.000000	1.000000	forward	0
+december	identical encoded frames	resources.assets:1386	resources.assets:1411	CinmaticWoosh_reversed_customized_Elevenlabs	cinematic_reverse_sweep	False	False	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1387	resources.assets:1412	gun_machinegun_auto_heavy_shot_04	gun_machinegun_auto_heavy_shot_04	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1388	resources.assets:1413	Ghoul_Short & Raw 6	Ghoul_Short & Raw 6	True	True	True	True	1.000000	1.000000	forward	0
+december	waveform candidate only	sharedassets1.assets:388	resources.assets:1414	gun_machinegun_auto_heavy_shot_00_last_with_tail_01	sword_guard_break	False	False	False	False	0.387311	0.809763	forward	297.5
+december	identical FSB bank	resources.assets:1389	resources.assets:1415	gun_pistol_dry_fire_06	gun_pistol_dry_fire_06	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1390	resources.assets:1416	voice_male_b_hurt_pain_set_5_15	voice_male_b_hurt_pain_set_5_15	True	True	True	True	1.000000	1.000000	forward	0
+december	waveform candidate only	resources.assets:1624	resources.assets:1417	Rock 2	mutant_death_vocal_03	False	False	False	False	-0.268489	0.407542	forward	1060.5
+december	identical FSB bank	resources.assets:1392	resources.assets:1418	gun_revolver_pistol_cylinder_close_03	gun_revolver_pistol_cylinder_close_03	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1393	resources.assets:1419	footstep_sand_slide_04	footstep_sand_slide_04	True	True	True	True	1.000000	1.000000	forward	0
+december	waveform candidate only	resources.assets:1421	resources.assets:1420	footstep_wood_walk_03	Joseph_Here_We_Stand	False	False	False	False	0.753965	0.118910	forward	755.5
+december	identical FSB bank	resources.assets:1394	resources.assets:1421	Hit_Wood 02	Hit_Wood 02	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1395	resources.assets:1422	PostEffect2	PostEffect2	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1396	resources.assets:1423	Ghoul Long Scream 1	Ghoul Long Scream 1	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1397	resources.assets:1424	footstep_grass_walk_03	footstep_grass_walk_03	True	True	True	True	1.000000	1.000000	forward	0
+december	waveform candidate only	resources.assets:1398	resources.assets:1425	Short_zombie_dying_4_ElvenLabs	zombie_death_short_04	False	False	False	False	0.939767	1.000000	forward	0
+december	waveform candidate only	resources.assets:1399	resources.assets:1426	Short_zombie_dying_2_ElvenLabs	zombie_death_short_02	False	False	False	False	0.944972	0.814773	forward	0
+december	identical FSB bank	resources.assets:1400	resources.assets:1427	Torch Swing 1	Torch Swing 1	True	True	True	True	1.000000	1.000000	forward	0
+december	waveform candidate only	resources.assets:1314	resources.assets:1428	CASING_7-62_mm_Hard_Surface_RR2_mono	sword_guard_clash_01	False	False	False	False	-0.521391	0.579698	forward	111.5
+december	identical FSB bank	resources.assets:1403	resources.assets:1429	Rock 7	Rock 7	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1405	resources.assets:1430	footstep_dirt_walk_run_07	footstep_dirt_walk_run_07	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1406	resources.assets:1431	SWORD_Hit_Armor_Hard_RR7_mono	SWORD_Hit_Armor_Hard_RR7_mono	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1407	resources.assets:1432	footstep_wood_land_v2_01	footstep_wood_land_v2_01	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1408	resources.assets:1433	Glass 1	Glass 1	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1411	resources.assets:1434	gun_machinegun_auto_heavy_reload_02	gun_machinegun_auto_heavy_reload_02	True	True	True	True	1.000000	1.000000	forward	0
+december	waveform candidate only	resources.assets:1592	resources.assets:1435	gun_revolver_pistol_cylinder_open_01	sanctuary_activation	False	False	False	False	-0.486187	0.199669	forward	947.5
+december	identical FSB bank	resources.assets:1412	resources.assets:1436	gun_machinegun_auto_heavy_shot_03	gun_machinegun_auto_heavy_shot_03	True	True	True	True	1.000000	1.000000	forward	0
+december	waveform candidate only	resources.assets:1639	resources.assets:1437	CASING_7-62_mm_Hard_Surface_RR3_mono	metal_projectile_ricochet_02	False	False	False	False	-0.365857	0.677500	forward	236
+december	identical FSB bank	resources.assets:1415	resources.assets:1438	Fire bolt 3	Fire bolt 3	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1417	resources.assets:1439	gun_rifle_grab_pickup_01	gun_rifle_grab_pickup_01	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1418	resources.assets:1440	UTS15_manipulated	UTS15_manipulated	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1420	resources.assets:1441	voice_male_b_hurt_pain_set_5_16	voice_male_b_hurt_pain_set_5_16	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1421	resources.assets:1442	footstep_wood_walk_03	footstep_wood_walk_03	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1422	resources.assets:1443	Plastic Foley Impact 1	Plastic Foley Impact 1	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1423	resources.assets:1444	gun_revolver_pistol_shot_01	gun_revolver_pistol_shot_01	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1426	resources.assets:1445	Alien Growl_04	Alien Growl_04	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1427	resources.assets:1446	Zombie_2 - Growl	Zombie_2 - Growl	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1428	resources.assets:1447	AR Draw	AR Draw	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1429	resources.assets:1448	gun_revolver_pistol_shot_03	gun_revolver_pistol_shot_03	True	True	True	True	1.000000	1.000000	forward	0
+december	waveform candidate only	sharedassets2.assets:18	resources.assets:1449	Asylum_Double_Edged_Woosh_Edited	sword_guard_clash_02	False	False	False	False	-0.534003	0.777466	forward	-115
+december	identical FSB bank	resources.assets:1431	resources.assets:1450	gun_machinegun_auto_heavy_shot_06	gun_machinegun_auto_heavy_shot_06	True	True	True	True	1.000000	1.000000	forward	0
+december	identical encoded frames	resources.assets:1432	resources.assets:1451	footstep_wood_very_loud_3_Elevenlabs	heavy_wood_step_03	False	False	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1434	resources.assets:1452	AR Holster	AR Holster	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1435	resources.assets:1453	Rock 8	Rock 8	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1440	resources.assets:1454	Shotgun Holster	Shotgun Holster	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1441	resources.assets:1455	footstep_concrete_run_01	footstep_concrete_run_01	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1443	resources.assets:1456	Male running loop (Brething) 3	Male running loop (Brething) 3	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1444	resources.assets:1457	Zombie_11 - Aggressive	Zombie_11 - Aggressive	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1445	resources.assets:1458	M134 Rotate [END]	M134 Rotate [END]	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1446	resources.assets:1459	Glass 7	Glass 7	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1447	resources.assets:1460	Ghoul_Short & Raw 12	Ghoul_Short & Raw 12	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1449	resources.assets:1461	gun_machinegun_auto_heavy_shot_08	gun_machinegun_auto_heavy_shot_08	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1450	resources.assets:1462	Alien Death_01	Alien Death_01	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1451	resources.assets:1463	voice_male_b_effort_jump_09	voice_male_b_effort_jump_09	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1452	resources.assets:1464	FireExplosion4	FireExplosion4	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1453	resources.assets:1465	Shotgun_PumpEnd 01	Shotgun_PumpEnd 01	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1454	resources.assets:1466	bullet_impact_dirt_01	bullet_impact_dirt_01	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1455	resources.assets:1467	footstep_concrete_walk_20	footstep_concrete_walk_20	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1456	resources.assets:1468	footstep_concrete_run_06	footstep_concrete_run_06	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1457	resources.assets:1469	voice_male_b_hurt_pain_set_5_17	voice_male_b_hurt_pain_set_5_17	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1459	resources.assets:1470	bullet_impact_rock_07	bullet_impact_rock_07	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1460	resources.assets:1471	voice_male_b_effort_jump_08	voice_male_b_effort_jump_08	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1461	resources.assets:1472	Zombie_10 - Aggressive	Zombie_10 - Aggressive	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1462	resources.assets:1473	Body Drop 3	Body Drop 3	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1463	resources.assets:1474	Body Drop 4	Body Drop 4	True	True	True	True	1.000000	1.000000	forward	0
+december	waveform candidate only	resources.assets:1309	resources.assets:1475	footstep_concrete_run_04	Joseph_We_Stand	False	False	False	False	-0.712231	0.181876	reverse	504
+december	identical FSB bank	resources.assets:1465	resources.assets:1476	footstep_gravel_walk_13	footstep_gravel_walk_13	True	True	True	True	1.000000	1.000000	forward	0
+december	waveform candidate only	resources.assets:1597	resources.assets:1477	sword_impact_body	katana_body_strike_06	False	False	False	False	-0.469017	0.916485	forward	-20.5
+december	identical FSB bank	resources.assets:1468	resources.assets:1478	Alien Die!	Alien Die!	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1469	resources.assets:1479	footstep_metal_low_run_03	footstep_metal_low_run_03	True	True	True	True	1.000000	1.000000	forward	0
+december	waveform candidate only	resources.assets:1332	resources.assets:1480	IMPACT_Bullet_Metal_08_mono	mutant_pain_vocal_00	False	False	False	False	0.441466	0.660500	forward	339.5
+december	waveform candidate only	resources.assets:1597	resources.assets:1481	sword_impact_body	katana_body_strike_07	False	False	False	False	0.475187	0.826419	forward	-63
+december	identical FSB bank	resources.assets:1472	resources.assets:1482	IMPACT_Metal_Cling_Dual_Tone_mono	IMPACT_Metal_Cling_Dual_Tone_mono	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1473	resources.assets:1483	punch_heavy_huge_distorted_03	punch_heavy_huge_distorted_03	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1474	resources.assets:1484	Zombie_4 - Growl	Zombie_4 - Growl	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1475	resources.assets:1485	voice_male_b_effort_jump_02	voice_male_b_effort_jump_02	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1476	resources.assets:1486	etfx_explosion_rocket	etfx_explosion_rocket	True	True	True	True	1.000000	1.000000	forward	0
+december	waveform candidate only	resources.assets:1339	resources.assets:1487	[310007] Isabeau	sanctuary_sustain_03	False	False	False	False	0.231655	0.179479	forward	3938.5
+december	identical FSB bank	resources.assets:1479	resources.assets:1488	Ghoul_Short & Raw 11	Ghoul_Short & Raw 11	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1481	resources.assets:1489	voice_female_b_effort_jump_action_01	voice_female_b_effort_jump_action_01	True	True	True	True	1.000000	1.000000	forward	0
+december	waveform candidate only	resources.assets:1314	resources.assets:1490	CASING_7-62_mm_Hard_Surface_RR2_mono	mutant_rage_vocal_06	False	False	False	False	0.326415	0.342250	forward	1315.5
+december	identical FSB bank	resources.assets:1484	resources.assets:1491	Zombie_1 - Growl	Zombie_1 - Growl	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1485	resources.assets:1492	etfx_explosion_nuke	etfx_explosion_nuke	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1486	resources.assets:1493	footstep_grass_run_01	footstep_grass_run_01	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1487	resources.assets:1494	Asylum_Gore_Slash_2	Asylum_Gore_Slash_2	True	True	True	True	0.999999	1.000000	forward	0
+december	identical FSB bank	resources.assets:1489	resources.assets:1495	voice_female_b_hurt_pain_12	voice_female_b_hurt_pain_12	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1491	resources.assets:1496	Alien Attack_02	Alien Attack_02	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1492	resources.assets:1497	Glass 3	Glass 3	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1493	resources.assets:1498	Ghoul_Short & Raw 9	Ghoul_Short & Raw 9	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1494	resources.assets:1499	gun_machinegun_auto_heavy_shot_00_tail_only_01	gun_machinegun_auto_heavy_shot_00_tail_only_01	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1497	resources.assets:1500	bullet_impact_metal_heavy_01	bullet_impact_metal_heavy_01	True	True	True	True	1.000000	1.000000	forward	0
+december	waveform candidate only	resources.assets:1574	resources.assets:1501	SWORD_Hit_Armor_Hard_RR5_mono	metal_projectile_ricochet_04	False	False	False	False	-0.216051	0.766666	forward	308
+december	identical FSB bank	resources.assets:1499	resources.assets:1502	UTS15_reload_8	UTS15_reload_8	True	True	True	True	1.000000	1.000000	forward	0
+december	identical encoded frames	resources.assets:1501	resources.assets:1503	footstep_wood_very_loud_3_1_Elevenlabs	heavy_wood_step_03_alt	False	False	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1502	resources.assets:1504	footstep_grass_run_03	footstep_grass_run_03	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1503	resources.assets:1505	Alien Attack_03	Alien Attack_03	True	True	True	True	1.000000	1.000000	forward	0
+december	waveform candidate only	resources.assets:1314	resources.assets:1506	CASING_7-62_mm_Hard_Surface_RR2_mono	metal_projectile_ricochet_03	False	False	False	False	-0.222391	0.733681	forward	185
+december	identical FSB bank	resources.assets:1504	resources.assets:1507	Revolver Draw	Revolver Draw	True	True	True	True	1.000000	1.000000	forward	0
+december	waveform candidate only	sharedassets4.assets:982	resources.assets:1508	Hit_Wood 04	mutant_claw_impact_00	False	False	False	False	0.292397	0.816759	forward	328
+december	identical FSB bank	resources.assets:1506	resources.assets:1509	Asylum_Gore_Slash	Asylum_Gore_Slash	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1507	resources.assets:1510	M107A1_OneShot_2	M107A1_OneShot_2	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1508	resources.assets:1511	polygon_explosion_energynuke2	polygon_explosion_energynuke2	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1509	resources.assets:1512	Ghoul Screams 2	Ghoul Screams 2	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1511	resources.assets:1513	FIRE_Campfire_Active_Smooth_01_loop_mono	FIRE_Campfire_Active_Smooth_01_loop_mono	True	True	True	True	1.000000	1.000000	forward	0
+december	waveform candidate only	resources.assets:1512	resources.assets:1514	monster_claw_woosh_02_eleven_labs	mutant_claw_sweep_02	False	False	False	False	0.267890	0.992000	forward	16
+december	waveform candidate only	resources.assets:1355	resources.assets:1515	STEPS Wood, Creaky, Walk 01	katana_body_strike_09	False	False	False	False	-0.523554	0.475904	forward	183
+december	identical FSB bank	resources.assets:1516	resources.assets:1516	Alien Growl_03	Alien Growl_03	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1517	resources.assets:1517	M134 Rotate [LOOP]	M134 Rotate [LOOP]	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1518	resources.assets:1518	footstep_concrete_run_05	footstep_concrete_run_05	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1520	resources.assets:1519	footstep_concrete_walk_22	footstep_concrete_walk_22	True	True	True	True	1.000000	1.000000	forward	0
+december	waveform candidate only	resources.assets:1378	resources.assets:1520	footstep_metal_low_walk_02	katana_body_strike_08	False	False	False	False	0.511932	0.472785	forward	181.5
+december	identical FSB bank	resources.assets:1521	resources.assets:1521	footstep_snow_land_03	footstep_snow_land_03	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1522	resources.assets:1522	Gun_LoadCartridge 01	Gun_LoadCartridge 01	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1523	resources.assets:1523	IMPACT_Bullet_Metal_07_mono	IMPACT_Bullet_Metal_07_mono	True	True	True	True	1.000000	1.000000	forward	0
+december	waveform candidate only	resources.assets:1563	resources.assets:1524	M107A1_OneShot_4	mutant_rage_vocal_04	False	False	False	False	0.216161	0.783690	forward	404.5
+december	identical FSB bank	resources.assets:1526	resources.assets:1525	voice_male_b_hurt_pain_set_3_03	voice_male_b_hurt_pain_set_3_03	True	True	True	True	1.000000	1.000000	forward	0
+december	waveform candidate only	sharedassets3.assets:31	resources.assets:1526	deep_ui_notification_ElevenLabs	mutant_claw_sweep_01	False	False	False	False	0.352612	0.513889	forward	717.5
+december	identical FSB bank	resources.assets:1529	resources.assets:1527	Shotgun1_Shoot 02	Shotgun1_Shoot 02	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1530	resources.assets:1528	gun_machinegun_auto_heavy_shot_07	gun_machinegun_auto_heavy_shot_07	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1533	resources.assets:1529	Shotgun_PumpStart 01	Shotgun_PumpStart 01	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1535	resources.assets:1530	PortalIn	PortalIn	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1536	resources.assets:1531	footstep_wood_run_04	footstep_wood_run_04	True	True	True	True	1.000000	1.000000	forward	0
+december	waveform candidate only	resources.assets:1639	resources.assets:1532	CASING_7-62_mm_Hard_Surface_RR3_mono	zombie_scream_intense_04	False	False	False	False	0.306232	0.300245	forward	1427.5
+december	identical FSB bank	resources.assets:1538	resources.assets:1533	footstep_concrete_walk_21	footstep_concrete_walk_21	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1539	resources.assets:1534	footstep_metal_low_run_04	footstep_metal_low_run_04	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1540	resources.assets:1535	Alien Death_04	Alien Death_04	True	True	True	True	1.000000	1.000000	forward	0
+december	identical encoded frames	resources.assets:1542	resources.assets:1536	Back_v1_Elevenlabs	bruno_stomp_battle_cry	False	False	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1543	resources.assets:1537	footstep_wood_run_02	footstep_wood_run_02	True	True	True	True	1.000000	1.000000	forward	0
+december	waveform candidate only	resources.assets:1472	resources.assets:1538	IMPACT_Metal_Cling_Dual_Tone_mono	mutant_death_vocal_02	False	False	False	False	0.267136	0.428804	forward	529.5
+december	waveform candidate only	sharedassets2.assets:18	resources.assets:1539	Asylum_Double_Edged_Woosh_Edited	sword_guard_clash_03	False	False	False	False	0.502475	0.776857	forward	-186.5
+december	identical FSB bank	resources.assets:1547	resources.assets:1540	Ghoul_Short & Raw 15	Ghoul_Short & Raw 15	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1548	resources.assets:1541	footstep_concrete_land_10	footstep_concrete_land_10	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1549	resources.assets:1542	Bloody Axe Impact 9	Bloody Axe Impact 9	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1550	resources.assets:1543	gun_machinegun_auto_heavy_reload_01	gun_machinegun_auto_heavy_reload_01	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1551	resources.assets:1544	Glass 4	Glass 4	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1552	resources.assets:1545	footstep_concrete_walk_05	footstep_concrete_walk_05	True	True	True	True	1.000000	1.000000	forward	0
+december	waveform candidate only	resources.assets:1639	resources.assets:1546	CASING_7-62_mm_Hard_Surface_RR3_mono	metal_projectile_ricochet_01	False	False	False	False	-0.312417	0.677500	forward	182.5
+december	identical FSB bank	resources.assets:1553	resources.assets:1547	SWORD_Hit_Armor_Hard_RR8_mono	SWORD_Hit_Armor_Hard_RR8_mono	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1554	resources.assets:1548	gun_revolver_pistol_shot_02	gun_revolver_pistol_shot_02	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1556	resources.assets:1549	STEPS Wood, Creaky, Walk 03	STEPS Wood, Creaky, Walk 03	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1557	resources.assets:1550	footstep_concrete_run_03	footstep_concrete_run_03	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1558	resources.assets:1551	gun_semi_auto_rifle_dry_fire_02	gun_semi_auto_rifle_dry_fire_02	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1559	resources.assets:1552	Torch Swing 3	Torch Swing 3	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1560	resources.assets:1553	footstep_wood_walk_04	footstep_wood_walk_04	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1561	resources.assets:1554	footstep_wood_walk_02	footstep_wood_walk_02	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1562	resources.assets:1555	footstep_concrete_walk_04	footstep_concrete_walk_04	True	True	True	True	1.000000	1.000000	forward	0
+december	waveform candidate only	resources.assets:1294	resources.assets:1556	footstep_concrete_run_18	katana_slash_sweep_02	False	False	False	False	0.532574	0.187748	forward	343
+december	identical FSB bank	resources.assets:1563	resources.assets:1557	M107A1_OneShot_4	M107A1_OneShot_4	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1564	resources.assets:1558	EXPLOSION_Medium_Blast_Scatter_Debris_stereo	EXPLOSION_Medium_Blast_Scatter_Debris_stereo	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1565	resources.assets:1559	footstep_wood_land_03	footstep_wood_land_03	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1566	resources.assets:1560	Sword Stab (Flesh) 5	Sword Stab (Flesh) 5	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1567	resources.assets:1561	RELOAD_Eject_Leaver_Action_stereo	RELOAD_Eject_Leaver_Action_stereo	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1568	resources.assets:1562	footstep_gravel_walk_08	footstep_gravel_walk_08	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1569	resources.assets:1563	SWORD_Hit_Armor_Hard_RR3_mono	SWORD_Hit_Armor_Hard_RR3_mono	True	True	True	True	1.000000	1.000000	forward	0
+december	waveform candidate only	resources.assets:1639	resources.assets:1564	CASING_7-62_mm_Hard_Surface_RR3_mono	zombie_scream_intense_01	False	False	False	False	0.282522	0.282292	forward	1715.5
+december	identical FSB bank	resources.assets:1571	resources.assets:1565	voice_male_b_hurt_pain_set_3_02	voice_male_b_hurt_pain_set_3_02	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1574	resources.assets:1566	SWORD_Hit_Armor_Hard_RR5_mono	SWORD_Hit_Armor_Hard_RR5_mono	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1575	resources.assets:1567	Zombie_14 - Aggressive	Zombie_14 - Aggressive	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1577	resources.assets:1568	Revolver Ejection Bullets	Revolver Ejection Bullets	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1578	resources.assets:1569	Ghoul_Short & Raw 10	Ghoul_Short & Raw 10	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1579	resources.assets:1570	Sword Stab (Flesh) 1	Sword Stab (Flesh) 1	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1580	resources.assets:1571	fear_confuse_horror_spell_02	fear_confuse_horror_spell_02	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1582	resources.assets:1572	footstep_concrete_walk_12	footstep_concrete_walk_12	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1583	resources.assets:1573	Alien Attack_01	Alien Attack_01	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1584	resources.assets:1574	footstep_concrete_walk_16	footstep_concrete_walk_16	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1585	resources.assets:1575	Zombie_15 - Aggressive	Zombie_15 - Aggressive	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1586	resources.assets:1576	footstep_concrete_walk_01	footstep_concrete_walk_01	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1588	resources.assets:1577	voice_male_b_death_torture_13_modified	voice_male_b_death_torture_13_modified	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1589	resources.assets:1578	Shotgun1_Shoot 01	Shotgun1_Shoot 01	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1590	resources.assets:1579	footstep_concrete_land_v2_02	footstep_concrete_land_v2_02	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1591	resources.assets:1580	voice_male_b_effort_jump_01	voice_male_b_effort_jump_01	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1592	resources.assets:1581	gun_revolver_pistol_cylinder_open_01	gun_revolver_pistol_cylinder_open_01	True	True	True	True	1.000000	1.000000	forward	0
+december	identical encoded frames	resources.assets:1593	resources.assets:1582	CinematicSlowingWoosh_Elevenlabs	cinematic_slowdown_sweep	False	False	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1594	resources.assets:1583	footstep_grass_walk_02	footstep_grass_walk_02	True	True	True	True	1.000000	1.000000	forward	0
+december	identical encoded frames	resources.assets:1596	resources.assets:1584	monster_footstep_00_eleven_labs	heavy_creature_step_00	False	False	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1597	resources.assets:1585	sword_impact_body	sword_impact_body	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1598	resources.assets:1586	Zombie_13 - Aggressive	Zombie_13 - Aggressive	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1599	resources.assets:1587	MARTIAL_ARTS_Kick_Punch_RR5_mono	MARTIAL_ARTS_Kick_Punch_RR5_mono	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1600	resources.assets:1588	footstep_metal_low_walk_05	footstep_metal_low_walk_05	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1601	resources.assets:1589	Rock 6	Rock 6	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1603	resources.assets:1590	Fire bolt 15	Fire bolt 15	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1605	resources.assets:1591	Shotgun1_ShootTail 01	Shotgun1_ShootTail 01	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1606	resources.assets:1592	M107A1_OneShot_3	M107A1_OneShot_3	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1607	resources.assets:1593	Torch Swing 2	Torch Swing 2	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1608	resources.assets:1594	M134 Rotate [START]	M134 Rotate [START]	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1609	resources.assets:1595	Drinking 9	Drinking 9	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1610	resources.assets:1596	Zombie_6	Zombie_6	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1611	resources.assets:1597	footstep_gravel_run_05	footstep_gravel_run_05	True	True	True	True	1.000000	1.000000	forward	0
+december	waveform candidate only	sharedassets4.assets:947	resources.assets:1598	Heartbeat SINGLE 1	katana_body_strike_05	False	False	False	False	-0.362464	0.954500	forward	45.5
+december	identical FSB bank	resources.assets:1612	resources.assets:1599	footstep_dirt_walk_run_03	footstep_dirt_walk_run_03	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1614	resources.assets:1600	footstep_grass_run_02	footstep_grass_run_02	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1615	resources.assets:1601	voice_female_b_death_torture_05_modified	voice_female_b_death_torture_05_modified	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1616	resources.assets:1602	footstep_concrete_run_21	footstep_concrete_run_21	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1617	resources.assets:1603	footstep_grass_walk_04	footstep_grass_walk_04	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1618	resources.assets:1604	footstep_wood_run_01	footstep_wood_run_01	True	True	True	True	1.000000	1.000000	forward	0
+december	waveform candidate only	resources.assets:1597	resources.assets:1605	sword_impact_body	katana_heavy_slash_sweep_01	False	False	False	False	0.445253	0.548503	forward	349.5
+december	identical FSB bank	resources.assets:1620	resources.assets:1606	Sword Stab (Flesh) 6	Sword Stab (Flesh) 6	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1622	resources.assets:1607	footstep_metal_low_run_02	footstep_metal_low_run_02	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1623	resources.assets:1608	Explosion W Sweep_01	Explosion W Sweep_01	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1624	resources.assets:1609	Rock 2	Rock 2	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1625	resources.assets:1610	Zombie_3 - Growl	Zombie_3 - Growl	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1629	resources.assets:1611	voice_female_b_hurt_pain_13	voice_female_b_hurt_pain_13	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1631	resources.assets:1612	Game Kick 4	Game Kick 4	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1632	resources.assets:1613	footstep_metal_low_run_01	footstep_metal_low_run_01	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1633	resources.assets:1614	voice_male_b_hurt_pain_set_3_01	voice_male_b_hurt_pain_set_3_01	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1634	resources.assets:1615	Fire bolt 1	Fire bolt 1	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1637	resources.assets:1616	Alien Aggro_01	Alien Aggro_01	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1638	resources.assets:1617	voice_female_b_effort_jump_action_10	voice_female_b_effort_jump_action_10	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1639	resources.assets:1618	CASING_7-62_mm_Hard_Surface_RR3_mono	CASING_7-62_mm_Hard_Surface_RR3_mono	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1640	resources.assets:1619	footstep_gravel_land_11	footstep_gravel_land_11	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1641	resources.assets:1620	footstep_wood_land_v2_05	footstep_wood_land_v2_05	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1643	resources.assets:1621	stomp4	stomp4	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1645	resources.assets:1622	voice_male_b_effort_jump_03	voice_male_b_effort_jump_03	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1646	resources.assets:1623	gun_semi_auto_rifle_cock_01	gun_semi_auto_rifle_cock_01	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1647	resources.assets:1624	Whispering_SHORT_LOOP	Whispering_SHORT_LOOP	True	True	True	True	1.000000	1.000000	forward	0
+december	waveform candidate only	resources.assets:1417	resources.assets:1625	gun_rifle_grab_pickup_01	zombie_scream_intense_02	False	False	False	False	0.344962	0.171458	forward	1942
+december	identical FSB bank	resources.assets:1649	resources.assets:1626	Hit_Wood 01	Hit_Wood 01	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1651	resources.assets:1627	Zombie_8	Zombie_8	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1652	resources.assets:1628	Game Kick 3	Game Kick 3	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1653	resources.assets:1629	voice_female_b_hurt_pain_11	voice_female_b_hurt_pain_11	True	True	True	True	1.000000	1.000000	forward	0
+december	waveform candidate only	resources.assets:1314	resources.assets:1630	CASING_7-62_mm_Hard_Surface_RR2_mono	katana_slash_sweep_03	False	False	False	False	-0.369784	0.695865	forward	404.5
+december	waveform candidate only	resources.assets:1639	resources.assets:1631	CASING_7-62_mm_Hard_Surface_RR3_mono	zombie_scream_intense_03	False	False	False	False	0.368020	0.345402	forward	1139
+december	identical FSB bank	resources.assets:1655	resources.assets:1632	Male running loop (Brething) 1	Male running loop (Brething) 1	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	resources.assets:1658	resources.assets:1633	Zombie_22 - Growl	Zombie_22 - Growl	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets1.assets:387	sharedassets1.assets:401	5-Dark Fantasy Studio- Hope is gone (seamless)	5-Dark Fantasy Studio- Hope is gone (seamless)	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets1.assets:388	sharedassets1.assets:402	gun_machinegun_auto_heavy_shot_00_last_with_tail_01	gun_machinegun_auto_heavy_shot_00_last_with_tail_01	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets1.assets:389	sharedassets1.assets:403	Asylum_Bass_Deep_Drum_Impact_2_Organic	Asylum_Bass_Deep_Drum_Impact_2_Organic	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets1.assets:390	sharedassets1.assets:404	Asylum_Strange_Phases_Hit	Asylum_Strange_Phases_Hit	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets2.assets:18	sharedassets2.assets:28	Asylum_Double_Edged_Woosh_Edited	Asylum_Double_Edged_Woosh_Edited	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets2.assets:19	sharedassets2.assets:29	Writing on map 2	Writing on map 2	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets2.assets:20	sharedassets2.assets:30	18-Dark Fantasy Studio- Dark secret (seamless)	18-Dark Fantasy Studio- Dark secret (seamless)	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets3.assets:29	sharedassets3.assets:41	Asylum_Drone_Hit	Asylum_Drone_Hit	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets3.assets:30	sharedassets3.assets:42	Asylum_Tension_Cinematic_Suspense_Impact_3	Asylum_Tension_Cinematic_Suspense_Impact_3	True	True	True	True	0.999999	1.000000	forward	0
+december	identical encoded frames	sharedassets3.assets:31	sharedassets3.assets:43	deep_ui_notification_ElevenLabs	ui_item_ready_cue	False	False	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:945	sharedassets4.assets:945	Whispering LOOP	Whispering LOOP	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:946	sharedassets4.assets:946	Asylum_Talking_Ghosts_Woosh_4	Asylum_Talking_Ghosts_Woosh_4	True	True	True	True	0.999999	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:947	sharedassets4.assets:947	Heartbeat SINGLE 1	Heartbeat SINGLE 1	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:948	sharedassets4.assets:948	DOOR_Metal_Door_Locked_Try_Open_Slight_Gap_stereo	DOOR_Metal_Door_Locked_Try_Open_Slight_Gap_stereo	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:949	sharedassets4.assets:949	The Ceramic Vase Breaks Sound	The Ceramic Vase Breaks Sound	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:950	sharedassets4.assets:950	mystic_shoot_lightning2	mystic_shoot_lightning2	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:951	sharedassets4.assets:951	Wood Impact Hard surface 9	Wood Impact Hard surface 9	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:952	sharedassets4.assets:952	Hit_Wood 03	Hit_Wood 03	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:953	sharedassets4.assets:953	Demonic_Portal_end	Demonic_Portal_end	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:954	sharedassets4.assets:954	electric_sparks_lightning_out	electric_sparks_lightning_out	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:955	sharedassets4.assets:955	Asylum_Dense_Harp_Hit	Asylum_Dense_Harp_Hit	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:956	sharedassets4.assets:956	Asylum_Metal_Whoosh_1	Asylum_Metal_Whoosh_1	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:957	sharedassets4.assets:957	Asylum_Deep_Crunch_Hit	Asylum_Deep_Crunch_Hit	True	True	True	True	0.999999	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:958	sharedassets4.assets:958	WOOD_PLANK1	WOOD_PLANK1	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:959	sharedassets4.assets:959	FireExplosion2	FireExplosion2	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:960	sharedassets4.assets:960	Wood Light 6	Wood Light 6	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:961	sharedassets4.assets:961	Asylum_Horror_Synth_Whoosh_1	Asylum_Horror_Synth_Whoosh_1	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:962	sharedassets4.assets:962	Asylum_Fast_Spectre_Woosh_2	Asylum_Fast_Spectre_Woosh_2	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:963	sharedassets4.assets:963	DOOR_Indoor_Wood_Close_stereo	DOOR_Indoor_Wood_Close_stereo	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:964	sharedassets4.assets:964	Asylum_Deep_Breath_Slam_2	Asylum_Deep_Breath_Slam_2	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:965	sharedassets4.assets:965	FireGasLoop	FireGasLoop	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:966	sharedassets4.assets:966	Asylum_Enemy_In_the_Dark_Hit	Asylum_Enemy_In_the_Dark_Hit	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:967	sharedassets4.assets:967	315918__bevibeldesign__electric-zap	315918__bevibeldesign__electric-zap	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:968	sharedassets4.assets:968	Asylum_Deep_Breath_Slam_1	Asylum_Deep_Breath_Slam_1	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:969	sharedassets4.assets:969	Asylum_Deep_Door_Slam	Asylum_Deep_Door_Slam	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:970	sharedassets4.assets:970	DOOR_Indoor_Wood_Open_stereo	DOOR_Indoor_Wood_Open_stereo	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:971	sharedassets4.assets:971	FireIdleLoop	FireIdleLoop	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:972	sharedassets4.assets:972	IMPACT_Wood_Plank_On_Wood_Pile_04_Multiple_mono	IMPACT_Wood_Plank_On_Wood_Pile_04_Multiple_mono	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:973	sharedassets4.assets:973	Asylum_Deep_Cinematic_Horror_Whoosh_1	Asylum_Deep_Cinematic_Horror_Whoosh_1	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:974	sharedassets4.assets:974	Asylum_Echo_Anvil_Hit	Asylum_Echo_Anvil_Hit	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:975	sharedassets4.assets:975	Hit_Wood 06	Hit_Wood 06	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:976	sharedassets4.assets:976	Asylum_Talking_Ghosts_Woosh_3	Asylum_Talking_Ghosts_Woosh_3	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:977	sharedassets4.assets:977	Dark Fantasy Studio- Blood on snow (seamless)	Dark Fantasy Studio- Blood on snow (seamless)	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:978	sharedassets4.assets:978	WOOD_PLANK3	WOOD_PLANK3	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:979	sharedassets4.assets:979	etfx_explosion_lightning	etfx_explosion_lightning	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:980	sharedassets4.assets:980	Demonic_Portal_loop	Demonic_Portal_loop	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:981	sharedassets4.assets:981	Asylum_Zombie_Gasp_Hit	Asylum_Zombie_Gasp_Hit	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:982	sharedassets4.assets:982	Hit_Wood 04	Hit_Wood 04	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:983	sharedassets4.assets:983	WOOD_PLANK2	WOOD_PLANK2	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:984	sharedassets4.assets:984	Asylum_Horror_Cinematic_Whoosh_2	Asylum_Horror_Cinematic_Whoosh_2	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:985	sharedassets4.assets:985	Ayslum_Double_Edged_Woosh	Ayslum_Double_Edged_Woosh	True	True	True	True	0.999999	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:986	sharedassets4.assets:986	Asylum_Stroke_Of_Midnight_Hit	Asylum_Stroke_Of_Midnight_Hit	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:987	sharedassets4.assets:987	door_A_creak_04	door_A_creak_04	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:988	sharedassets4.assets:988	Ambience_Horror_Classic_03	Ambience_Horror_Classic_03	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:989	sharedassets4.assets:989	Hit_Wood 05	Hit_Wood 05	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:990	sharedassets4.assets:990	Wood Impact Hard surface 2	Wood Impact Hard surface 2	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets4.assets:991	sharedassets4.assets:991	Asylum_Horror_Synth_Whoosh_2	Asylum_Horror_Synth_Whoosh_2	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets5.assets:119	sharedassets5.assets:119	SFX_FireSmall_L	SFX_FireSmall_L	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets5.assets:120	sharedassets5.assets:120	winter wind	winter wind	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets6.assets:385	sharedassets6.assets:385	Dark Empty LOOP	Dark Empty LOOP	True	True	True	True	1.000000	1.000000	forward	0
+december	identical FSB bank	sharedassets7.assets:302	sharedassets7.assets:302	dripping-water-in-cave-114694	dripping-water-in-cave-114694	True	True	True	True	0.999999	1.000000	forward	0

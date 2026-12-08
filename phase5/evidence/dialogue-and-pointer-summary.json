@@ -1,0 +1,12 @@
+{
+  "october_numbered_dialogue_clip_records": 100,
+  "december_numbered_dialogue_clip_records": 0,
+  "october_numbered_exact_pcm_matches": 0,
+  "new_named_joseph_clip_records": 4,
+  "priority_aligned_pointer_candidates": 116,
+  "priority_pointer_classification_counts": {
+    "aligned byte candidate": 63,
+    "game script serialized field candidate": 53
+  },
+  "priority_pointer_candidates_outside_corresponding_components": 0
+}

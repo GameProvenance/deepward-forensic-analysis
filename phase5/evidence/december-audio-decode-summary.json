@@ -1,0 +1,21 @@
+{
+  "clips": 355,
+  "decoded": 355,
+  "codecs": {
+    "PCM16LE": 236,
+    "Vorbis": 69,
+    "IMA ADPCM": 50
+  },
+  "vorbis_setup_ids": {
+    "0x6d39bf3e": 59,
+    "0xd6e0bbd4": 4,
+    "0x8c957fd1": 3,
+    "0x69ef6302": 1,
+    "0xa4f666fc": 1,
+    "0xbe82e3b1": 1
+  },
+  "decode_errors": [],
+  "decoded_short": [],
+  "name_provenance_candidates": [],
+  "raw_marker_clips": 0
+}

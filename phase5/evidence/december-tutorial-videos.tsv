@@ -1,0 +1,7 @@
+container	path_id	object_offset	name	unity_source	rate	frames	format	resource	offset	bytes	sha256
+resources.assets	1761	0x74b2070	Video_Squad	Assets/Resources/Videos/Tutorial/Video_Squad.m4v	30.0	603	1	resources.resource	0x35852a0	23183276	715ec4dada94080b320a39e674f4e8a88e4f90dea9a5b204108bca15f5336127
+resources.assets	1762	0x74b2120	Video_Sanity	Assets/Resources/Videos/Tutorial/Video_Sanity.m4v	30.0	523	1	resources.resource	0x4ba1250	20514390	e410b3400f1bb46f6d1ddd0e8e9638789ed3147bfec7604fe4f562f454d5c0a3
+resources.assets	1763	0x74b21d0	Video_Healing	Assets/Resources/Videos/Tutorial/Video_Healing.m4v	30.0	249	1	resources.resource	0x5f318b0	9812012	067e2a4588e92c5391f64ef8416b210e5417979a96826d800348877f46129f25
+resources.assets	1764	0x74b2290	Video_Traps	Assets/Resources/Videos/Tutorial/Video_Traps.m4v	30.0	409	1	resources.resource	0x688d0e0	16870548	4592056b3eb2d3d028be5185bca3ddb953db8b1ffc14641d6bf97f82084f81f6
+resources.assets	1765	0x74b2340	Video_SlideSprint	Assets/Resources/Videos/Tutorial/Video_SlideSprint.m4v	30.0	370	1	resources.resource	0x78a3d80	14831941	3186c2fbe620d5f38b7d7b63a177bb6bdffeaa2132b79dc1693ede679afadb32
+resources.assets	1766	0x74b2400	Video_Boosters	Assets/Resources/Videos/Tutorial/Video_Boosters.m4v	30.0	350	1	resources.resource	0x86c8ed0	14367711	801d52a09b21d3c8c8b64e3c54ede822856077f12a52366c4cf90dda2878cee4

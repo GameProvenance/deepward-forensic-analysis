@@ -1,0 +1,26 @@
+{
+  "settings_anchor_signatures": 544,
+  "settings_anchor_signature_counts_unchanged": 544,
+  "settings_anchor_signature_counts_changed": 0,
+  "october_full_scan_terms": {
+    "gguf": 15,
+    "c2pa": 9,
+    "eleven_labs": 14,
+    "elvenlabs": 4,
+    "elevenlabs": 10,
+    "compilergeneratedattribute": 2,
+    ".cursor": 16,
+    "generatedcodeattribute": 1,
+    "unity.ai.assistant": 2,
+    "generated with": 1
+  },
+  "december_full_scan_terms": {
+    "compilergeneratedattribute": 2,
+    ".cursor": 16,
+    "generatedcodeattribute": 1,
+    "unity.ai.assistant": 2,
+    "gguf": 15,
+    "generated with": 1,
+    "c2pa": 8
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "october": {
+    "textures": 1387,
+    "texture_storage": {
+      "inline": 60,
+      "streamed": 1327
+    },
+    "video_clips": 6
+  },
+  "december": {
+    "textures": 1461,
+    "texture_storage": {
+      "inline": 60,
+      "streamed": 1401
+    },
+    "video_clips": 6
+  },
+  "texture_comparison": {
+    "unchanged payloads": 1331,
+    "changed payloads or import": 31,
+    "added in container": 72,
+    "removed from container": 3
+  },
+  "assemblies": {
+    "october": 122,
+    "december": 125,
+    "added": 3,
+    "removed": 0
+  },
+  "types": {
+    "october": 2113,
+    "december": 2129,
+    "added": 41,
+    "removed": 25
+  },
+  "methods": {
+    "october": 13482,
+    "december": 13723,
+    "added": 442,
+    "removed": 201
+  },
+  "project-fields": {
+    "october": 12293,
+    "december": 12547,
+    "added": 402,
+    "removed": 148
+  },
+  "selected_mono_behaviour_records": {
+    "october": 455,
+    "december": 464,
+    "delta_groups": 51
+  }
+}

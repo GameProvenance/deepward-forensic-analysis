@@ -1,0 +1,46 @@
+{
+  "october": {
+    "depot_id": 5140531,
+    "manifest_id": 7052439152766848998,
+    "names_encrypted": false,
+    "creation_time_utc": "2026-10-25T16:49:06+00:00",
+    "manifest_sha256": "fece4f91ffed58506468400e4877011bac410a3d4312ae79a6208ead2998eb92",
+    "steam_app": 5140530,
+    "observed_counts": {
+      "directory": 15,
+      "file": 82
+    },
+    "observed_bytes": 6379871621,
+    "manifest_status": {
+      "OK": 97
+    },
+    "original_sha256_status": {
+      "OK": 82
+    },
+    "comparison_source": "verified depot",
+    "download_completed_local_times": [
+      "2026-12-03 11:47:17"
+    ]
+  },
+  "december": {
+    "depot_id": 5140531,
+    "manifest_id": 6350116813395597530,
+    "names_encrypted": false,
+    "creation_time_utc": "2026-12-06T09:20:34+00:00",
+    "manifest_sha256": "98d37a9367ce13d2893cfb57388e303a92936e6962acac3c894db9a0847c4fb2",
+    "steam_app": 5140530,
+    "observed_counts": {
+      "directory": 15,
+      "file": 82
+    },
+    "observed_bytes": 6309520654,
+    "manifest_status": {
+      "OK": 97
+    },
+    "original_sha256_status": {},
+    "comparison_source": "verified depot",
+    "download_completed_local_times": [
+      "2026-12-08 12:08:45"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "october_records": 442,
+  "december_records": 355,
+  "waveform_pairs": 156910,
+  "waveform_pcm_pair_controls": {
+    "pairs": 312,
+    "minimum_forward_r": 0.999999
+  },
+  "joins": {
+    "same_name": {
+      "october_records": 305,
+      "december_records": 305,
+      "pairs": 305
+    },
+    "same_bank": {
+      "october_records": 305,
+      "december_records": 305,
+      "pairs": 305
+    },
+    "same_encoded_frames": {
+      "october_records": 312,
+      "december_records": 312,
+      "pairs": 312
+    },
+    "same_pcm": {
+      "october_records": 312,
+      "december_records": 312,
+      "pairs": 312
+    }
+  },
+  "best_join_by_side": {
+    "october": {
+      "waveform candidate only": 130,
+      "identical FSB bank": 305,
+      "identical encoded frames": 7
+    },
+    "december": {
+      "identical FSB bank": 305,
+      "waveform candidate only": 43,
+      "identical encoded frames": 7
+    }
+  },
+  "priority_speed_pairs": 9940,
+  "priority_classification_counts": {
+    "Replaced": 17,
+    "Re-encoded or modified": 4,
+    "Renamed with identical audio": 7
+  }
+}
